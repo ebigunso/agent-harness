@@ -17,4 +17,4 @@ State is one of: not yet; demonstrated (with how to observe); ready for the owne
 
 | Unit | State | What its closeout audit found |
 | --- | --- | --- |
-| `docs/coding-agent/plans/active/what-is-written-earns-its-place-plan.md` | draft | |
+| `docs/coding-agent/plans/active/what-is-written-earns-its-place-plan.md` | in progress | |

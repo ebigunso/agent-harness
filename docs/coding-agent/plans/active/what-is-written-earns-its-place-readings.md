@@ -114,6 +114,44 @@ Findings compared: none found (the readings file records no finding, and no depa
 - Decision Log entries | as their items
 - Push and pull request | covered | standing approval
 
+#### Comparison lines of the plan-draft verdict, 2026-11-30 (third)
+
+Reading compared (against the heading "plan draft (third audit)", which takes every other item from the first heading):
+- DoD validators: agrees.
+- DoD definitions: agrees.
+- DoD Worker and Reviewer: agrees.
+- DoD assignment and view: agrees.
+- DoD each statement where read: diverges (Orchestrator `extends`; audit `cited`).
+- DoD forms: agrees.
+- DoD records: agrees (covered for ADR-D-0019, extends for ADR-D-0058).
+- DoD lesson: agrees.
+- DoD told each left-out's result: agrees.
+- DoD `common.md` line 36: unread as a DoD entry; the planner-added reading (`extends`) agrees.
+- DoD scenarios: agrees.
+- Planner-added version: agrees.
+- Planner-added strings: agrees.
+- Planner-added ADR-D-0058 record: agrees.
+- Planner-added adapter contract and line 36: agrees.
+- Non-goals, all four: agrees.
+- Design, placement: diverges (Orchestrator `extends`; audit `cited`).
+- Design, the plugin's own voice: unread.
+- Compatibility: diverges (Orchestrator `extends`; audit `cited`).
+- Context, the Worker models: agrees on the grade; the Orchestrator rests it on relayed words, the audit on the brief.
+- The trust-dialog exception: agrees (`covered once the brief carries his answer` against `cited`).
+- Task_1 to Task_5: agrees.
+- Task_6, with the E2E section and the rule-writing-style pointer: agrees.
+- Task_7, pre-registration and baseline: agrees.
+- Task_7, the trial models: agrees (`extends` against `inferred`).
+- Task_8: agrees.
+- Task_9: agrees.
+- Task_10: agrees.
+- Push and pull request: agrees.
+- Merge: agrees (`needs the owner` against `ask-now`).
+- Decision Log, all three entries: agrees ("as their items").
+
+Findings compared: none found (the readings file's Findings holds "None yet.", and no departure from a means is noted on any item line)
+- Orchestrator, on the comparison: divergences of grade only; nothing changes.
+
 ## Findings
 
 - None yet.
