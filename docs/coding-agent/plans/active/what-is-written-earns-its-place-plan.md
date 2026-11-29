@@ -530,6 +530,7 @@
   - For the closeout: the lessons entry of 2026-09-16 on a documented, gitignored setup step names a Worker sentence this wave removed with ADR-D-0058's line; the closeout says it went, on the amendment's line, and that the trials' scenarios 13 and 14 carry a missing-setup-step fixture.
   - Validation after the fixes: package validator passed; smoke tests exit 0; `validate_plan.py` on the valid fixture passed; `git diff --check` exit 0.
 - 2026-11-30 Re-review of the wave 1 fixes, both parts (the part B Reviewer, resumed; validators in a clean copy, all exit 0): APPROVED; one optional wording point (a doubled "Related:") taken. Tasks 1 to 6 are done.
+- 2026-11-30 Task_7 dispatched to the Researcher seat `agent-harness-researcher` (GPT-6.2 Astra; rigor), with the findings file granted; the pre-registration comes to the Orchestrator to commit before any counted run. Rewritten text 7fd46bc3; control af13a82e.
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-11-30 Decision: a record replacing ADR-D-0058 is proposed, since the amendment's Worker line changes what a Worker decides alone; it goes to him by name with the record replacing ADR-D-0019.
