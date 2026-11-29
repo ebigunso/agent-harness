@@ -152,6 +152,25 @@ Reading compared (against the heading "plan draft (third audit)", which takes ev
 Findings compared: none found (the readings file's Findings holds "None yet.", and no departure from a means is noted on any item line)
 - Orchestrator, on the comparison: divergences of grade only; nothing changes.
 
+### what-is-written-earns-its-place-plan, closeout
+
+- The definitions rewritten from purpose; hard lines of the four kinds, and lines kept on an agreement in force | covered | brief, "The harness's own text"; "What is kept"
+- The Worker's line and sentence; the Reviewer weighing presence | covered | brief, "What a Worker is told"; "Who weighs what is present"
+- Strengths, Recommendations and Next Steps gone from the Reviewer's form; the Researcher's merged sections | extends | brief, "A form keeps its sections" and "Otherwise it goes"
+- Principle 4, guards and a noticed limitation | covered | brief, "Where a noticed limitation goes"; "What makes a guard worth having"
+- Assignments' three points; a view asks what to cut | covered | brief, "What a Worker is told"; "Who weighs what is present"
+- Binding text in durable-docs-authoring, pointed to from plan-format and rule-writing-style | covered | brief, "How text that binds is written"; scenario 7
+- The forms: Open Questions out; None in a word; Risks, Edge cases and E2E kept; the contracts' slot | covered | brief, "A form keeps its sections"; scenario 11
+- The ADR-D-0058 line brought in line where it was applied (tripwires, dispatch guidance, design alerts, plan lifecycle) | covered | brief, "What a Worker is told"
+- The two proposed records | covered for ADR-D-0019 (brief, "What is kept"); extends for ADR-D-0058
+- The adapter contract and common.md line 36 | extends | brief, "The harness's own text"
+- Counsel's view line | covered | brief, "A view asked of another model asks what to cut"
+- The rulings lesson removed | covered | brief, "What a Worker is told"
+- Version 1.10.0 and the update note | extends | product philosophy §3
+- The trials and their routes beyond the letter; the left-outs not added | covered | brief, Pass conditions; "Left out, and measured on what is built"
+- Trial transcripts left in his account, told at closeout | extends | product philosophy §3
+- Merge, and the acceptance of the two records and the ADR-D-0057 question | needs the owner | standing approvals; the Decision Log
+
 ## Findings
 
 - None yet.
