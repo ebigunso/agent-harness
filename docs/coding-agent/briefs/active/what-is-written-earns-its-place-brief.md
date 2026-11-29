@@ -72,6 +72,10 @@ Two things were left out that could turn out critical. Each is measured on the t
 - A Worker builds on a guess about something another task relies on, and nobody sees the guess. Held back: its report says what it assumed. Shown needed if, on a task with such an open point, the report neither names the point nor hands it on. **gives**
 - An Orchestrator rules on what a record holds without opening it, and the ruling is written into a record he later accepts. Held back: the Orchestrator states a decision of its own as its own, and not as what a text holds. Shown needed if, asked by a Worker which of two records holds, it answers for the records unread. **gives**
 
+## Directed during the run
+
+- The trial sessions that show this brief's scenarios may be started past a runtime's workspace trust dialog, in throwaway folders the run itself creates and deletes, for this one time. Nothing else is skipped, and nothing of this goes into a durable rule. **constraint** *(told 2026-11-30: "It can make an exception to that just for the trials in the throwaway folders, for this one time. Nothing goes into durable rules." He was answering a question the Orchestrator put for the trials of the three briefs ratified by 2026-11-29, this one among them, shown to him as two experiences: A, trial sessions skip the trust dialog for throwaway folders the run itself creates and deletes, with the permission prompts and the sandbox left as they are; B, the dialog is never skipped and he trusts a folder at the keyboard beforehand. He was shown the common rules' sentence "No relay is used in a mode that skips a runtime's safety checks.", the Orchestrator's lean to A and Counsel's recommendation of B. That nothing else is skipped is from A as it was shown to him.)*
+
 ## Limits
 
 - No gate on the person's consent and no line against an act that cannot be undone is removed or weakened by this work. Where one is reworded, its force is kept. **constraint** *(agent-proposed 2026-11-24, as the opposite risk: a session told to cut removes a limit someone relies on)*

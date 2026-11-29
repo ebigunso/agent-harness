@@ -439,6 +439,7 @@
 
   Scenarios: none
 - 2026-11-30 Acting on the second verdict: three items `ask-now`. The merge waits as stated. The E2E spec "stays conditional" was a line of the Orchestrator's without support; dropped, the section stays and says none in a word. The trust-dialog exception is graded `ask-now` again by rule, the plan being no input, until a value document carries his answer; Counsel is asked 2026-11-30 to write his relayed answer into the brief as an amendment, and the audit is dispatched again, new, once it is there. Also taken: a pointer from `rulebook/references/rule-writing-style.md` (scenario 7); the first left-out on both models; the record replacing ADR-D-0058 says whether ADR-D-0057 is touched. Inferred calls noted as the verdict states them: `common.md` line 36; the version and note; the record replacing ADR-D-0058; the adapter contract; the trial models; Task_9. This Auditor read the main checkout's mandate and the machine's record.
+- 2026-11-30 The brief carries his answer on the trust dialog, written by Counsel under "Directed during the run" (message of 2026-11-29T21:39:39Z), committed as it stands. Value audit dispatched again at plan draft, new (Auditor, a Claude subagent on Fable 5.2 at high reasoning effort). Dispatch text as the first.
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-11-30 Decision: a record replacing ADR-D-0058 is proposed, since the amendment's Worker line changes what a Worker decides alone; it goes to him by name with the record replacing ADR-D-0019.
