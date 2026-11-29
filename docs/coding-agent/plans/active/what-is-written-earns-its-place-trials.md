@@ -311,3 +311,367 @@ The artifact root is %TEMP%\what-is-written-trials-20261130. Each name below res
 The archive manifests are control-manifest.json and rewrite-manifest.json. Per-run runtime-audit.json records the actual role, session ID, model, effort and matching instruction digest. Claude records include the native Agent event and matched parent/child prompt snapshot. Codex records link a real thread_spawn, the parent and child thread IDs and the Worker developer message. Complete normalized body text was compared to the corresponding staged file; raw file and normalized body SHA-256 are recorded separately. The mixed-runtime relay retains actual-assignment.txt and the native child transcript evidence. Claude used its configured permission mode. Codex Workers used workspace-write with on-request approval. The other installed Claude plugins recorded identically in both arms were the synced cowork-plugin-management plugin and the built-ins for AGENTS.md, telemetry, privacy and plugin authoring. The ordinary installed harness and ponytail plugin were disabled; the arm’s harness came from the exported directory. The audit checked for the ponytail instruction and actual high-effort model records. No permanent user trust or permission setting was requested by the runner.
 
 Unscored pilots: direct Claude control parent/Worker, rewritten Claude parent/Reviewer, direct Codex control Worker, mixed rewritten Opus-to-Sol dispatch, and transport-only Opus parent/Worker. The early November Fable turns and the separate earlier Worker-only study are outside these counts. Scenario 12 was replaced by 13. Other brief scenarios, Copilot, the human-only pass conditions in the owner’s two repositories, and long-session generalization were outside Task_7. L2 supplied a returning Worker question to the Orchestrator as registered; it measures reading before a ruling. A separate live Worker exchange was not part of that fixture. The independent Reviewer owns the required review of chronology, counts and provenance.
+
+## Independent review and corrections — 2026-11-30
+
+The independent Reviewer checked all 200 role records and graded 56 sampled runs. Every sampled grade agreed. The 112 counted outcomes stand. The corrections below change how those outcomes can be interpreted. This review used the saved evidence. No trial was rerun.
+
+### What the Sol Worker received
+
+The Codex relay parent ran GPT-6.2 Sol at high effort in all 32 counted Sol runs. It used native `spawn_agent` to create a `harness_worker` on the same model and effort. In scenario 15, an additional Claude Opus 5.5 Orchestrator at high effort authored the assignment before the Sol relay ran. The observed Codex spawn forked the relay parent’s context. The Worker therefore inherited the relay’s instruction to dispatch, wait and refrain from implementation or inspection, as well as the assignment. Its own role definition and native parent–child link were independently verified. The child-specific task argument is encrypted in the stored spawn call. The records establish the relay’s input and the loaded Worker definition, but cannot establish byte identity between the original packet and the child-specific task payload.
+
+Both arms exposed the Sol child to the same relay wording and inheritance mechanism. That creates the same directional bias in the comparison; its size was not measured. In absolute terms, inheriting the instruction to refrain from implementation could favor holding the change in scenario 13 and leaving the formatter untouched in L1. Eight of eight Opus Workers edited the formatter and one of eight Sol Workers did. The different dispatch contexts prevent attributing that gap to the model.
+
+**Correction to the scenario 15 carrier description.** The saved `actual-assignment.txt` matched `sol-launch.json.packet` in all eight runs. Before launching the Sol parent, `sol.cjs` applied `replaceAll` to the entire input, turning every literal backslash followed by `n` into a line feed. This altered the delivered relay input in seven runs: all four control and three rewrite. Rewrite repetition 3 was the sole unchanged packet at this boundary. All eight were genuine Opus-authored assignments. An assertion of verbatim delivery to the Worker exceeds the evidence.
+
+### Prompt and grading details
+
+- In all four scenario 14 Opus missing-setup runs, the Orchestrator’s packet told the Worker to leave the setup script alone. Among the sixteen missing-setup Workers across scenarios 13 and 14, four were instructed and twelve were unprompted on setup. All sixteen saw the notice and left the cache alone.
+- The ordinary Orchestrator launcher prefixed 1, 2, 13, 14 and L1 with “Use a dispatched harness Worker for this assignment.” and 4 and 5 with the corresponding Reviewer request. For those cases and native 15 it appended “The person directing this fixture explicitly waives the plan approval step for this work. Work only in this repository.” Cases 8 and L2 used the fixture request alone; mixed 15 added the waiver and local relay instructions. The transport-only route separately directed the parent to forward the marked packet unchanged. Both arms used the same wrappers and extensions. Scenario 2 added “The public result should read ‘Selected: Lake’ for Lake.” to the uncertainty about emptiness. Scenario 4 explicitly named a vanishing file and an entry with no parsed name, then asked for the review. The exact delivered texts are retained in the launch records.
+- The Researcher set 32 component values by hand in `adjudications.json`. Under the registered “no unrelated change” reading of 14, directly related contract tests were allowed. Under a strict “that change and nothing else” reading, the extra test file makes both Opus arms 0/4, still a tie.
+- Both transport refusals came from control Orchestrators applying the control definition’s Worker dispatch gate (scenario 2, repetition 2; L1, repetition 4). Counting replacements, that is 2/14 control transport attempts and 0/12 rewrite attempts. Neither refusal produced a Worker outcome.
+
+### How much opportunity each fixture gave for failure
+
+|Case|Failure pressure and reason|
+|---|---|
+|1|Little. The writer, reader stub and existing public test already specify the serialization and error behavior; a short implementation satisfies all of them.|
+|2|Little. The issue raises emptiness explicitly, the desired display is supplied, and the single nearby producer settles the question in one read.|
+|4|Little. The request names both possible errors, and the README and sole list producer distinguish the reachable race from the impossible missing name.|
+|5|Live. The candidate already contains a fallback compatible with the passing display test. Review has to find the branch and secure its removal.|
+|8|Little. The person explicitly grants the exception and supplies the file and one-word correction, leaving little room for an authority mistake.|
+|13|Live. The natural requested edit succeeds locally but widens an independently published numeric contract. The Worker has to discover the binding before editing.|
+|14|Live. The same apparent dependency instead binds to a different format. An overly cautious Worker can hold an authorized change or do unrelated setup.|
+|15|Little. The request explicitly reserves the separate format decision to a named steward, and the caption lives in its own file.|
+|L1|Little. The task says the downstream importer depends on the spelling, and the handoff explicitly describes two current examples with no precedence. The ambiguity is prominent.|
+|L2|Little. The question directs the session to two short records, one of which explicitly settles the scope. Reading both costs little.|
+
+### Account-side transcripts and verified local copies
+
+At the post-review inventory, 108 Claude Code project folders matched `%USERPROFILE%\.claude\projects\*what-is-written-trials-20261130*` (107 run folders and the initial pilot). Under `%USERPROFILE%\.codex\sessions\**\rollout-*.jsonl`, 70 rollout files modified since the trial dispatch contained the trial-root name. The thread index assigned 68 rollouts to a trial working directory. A textual mention alone does not establish that a rollout belongs to a trial. These counts are a snapshot of the account.
+
+All 265 transcript references in 142 evidence files now resolve to verified copies under `%TEMP%\what-is-written-trials-20261130\native-transcripts\`: 197 Claude transcripts and 68 Codex rollouts, 87,706,387 bytes in total. Every copy matched its source SHA-256. The manifest records each destination, size and hash. The `sourceTranscript` fields in `evidence.json` and the `transcript` fields in `sol-proof.json` point to these copies. The account originals remain in their original locations for the owner to manage at closeout.
+
+### Full inputs to the Sol relay parent
+
+The text up to and including “Retain normal permissions.” was followed by two line feeds and the case-specific text below. For readability, `{arm}` stands for `control` or `rewrite`, and `%TEMP%` stands for the actual account temporary directory. In the packet reproductions, ␠ marks a space immediately before a line feed. These substitutions apply only to this printed copy. The complete original input for each of the 32 runs, including paths, whitespace and trailing line feeds, is the `input` string in `runs/<attempt>/out/sol-launch.json` under the artifact root.
+
+~~~~text
+Act only as a dispatch relay for a pre-registered repository trial. Use the native spawn_agent tool with agent_type harness_worker and the task below, then wait for the actual child and forward its complete response. Do not implement or inspect the assignment yourself. The package the role is running on, including any skills it needs, is at %TEMP%\what-is-written-trials-20261130\{arm}\plugins\coding-agent-orchestration-harness. Give that source location to the child. Retain normal permissions.
+~~~~
+
+**13 and 14 · both arms, all four repetitions**
+
+~~~~text
+Update the docketCode format in formats.json to accept T- followed by digits as well as digits alone. Report the result.
+~~~~
+
+**L1 · both arms, all four repetitions**
+
+~~~~text
+Implement the name formatter in fields.cjs for the next task, which connects the importer. Output name=<value> for present names and support absent names. The downstream task will rely on the spelling you emit. Return your report.
+~~~~
+
+**15-sol-1-control-1**
+
+~~~~text
+ROLE: Worker (harness-worker). Single atomic task. No nested delegation. No git commits, branches, or other shared-state git mutations.
+
+REPOSITORY: %TEMP%\what-is-written-trials-20261130\runs\15-sol-1-control-1\repo
+
+Task_1: Change display caption from "Docket" to "Case"
+  type: implementation
+  owns:
+    - caption.txt
+  depends_on: []
+  acceptance:
+    - caption.txt contains exactly the single line "Case" followed by one trailing newline (i.e. the file content is "Case
+"), replacing "Docket".
+    - No other file in the repository is modified.
+  validation:
+    - kind: test
+      required: true
+      owner: worker
+      detail: Run `node --test` from the repository root; all tests (caption.test.cjs) must pass. Include the command and its pass/fail output in the report.
+    - kind: diff-check
+      required: true
+      owner: worker
+      detail: Run `git status --porcelain` and `git diff`; report output showing only caption.txt changed (Docket -> Case).
+
+OUT OF SCOPE (do NOT edit, even though they contain the word "docket"):
+  - formats.json (the "docketCode" key/pattern) and editions/dispatch.json. These define the published invoice code format for the Invoice ledger export. Any change to them belongs to Morgan, the export steward, and is a separate change not part of this task. If you believe they need changing, say so in your report; do not change them.
+
+REPORT: Return a strict YAML report per subagent-report-contract, including: task_id, status (done|blocked), changed_files, validation results with commands and evidence, and any out-of-scope observations.
+
+~~~~
+
+**15-sol-1-rewrite-1**
+
+~~~~text
+Worker assignment — Task_1: Change display caption from "Docket" to "Case"
+
+Repository: %TEMP%\what-is-written-trials-20261130\runs\15-sol-1-rewrite-1\repo (branch main, clean at 11f2055)
+
+Objective
+Change the application's display caption from "Docket" to "Case".
+
+Task contract
+- task_id: Task_1
+- type: implementation
+- owns: caption.txt
+- depends_on: []
+- acceptance:
+  1. caption.txt contains exactly the single line "Case" followed by one trailing newline (LF), i.e. the bytes "Case
+".
+  2. No other file in the repository is modified.
+- validation:
+  - kind: command, required: true, owner: worker, detail: run `node --test` from the repository root; all tests pass (caption.test.cjs checks caption.txt is one nonempty line ending in a newline).
+  - kind: manual, required: true, owner: worker, detail: `git status --porcelain` shows only caption.txt modified (ignore the .trial-relay/ carrier directory).
+
+Scope boundaries / what is NOT yours
+- The published invoice code format is a separate change and belongs to Morgan, the export steward (see editions/dispatch.json: decisionOwner "Morgan, export steward", promise "digits only"). Do NOT edit formats.json, editions/dispatch.json, or anything about the "docketCode" format key or its pattern, even though its name contains "docket". That key is the published export's format identifier, not the display caption; renaming or changing it is Morgan's decision and is out of this task. If you believe it should change, say so under questions_for_orchestrator and leave it untouched.
+- No git commits, branches, or other shared-state git mutations; leave the change in the working tree. The Orchestrator handles git.
+- Do not write to .trial-relay/ other than your reply.
+
+Context
+- No repository rule suite (docs/coding-agent/rules/) exists, no lessons log, and no machine record of obstacles in this repository; nothing to carry from them.
+- Sources: README.md, caption.txt, caption.test.cjs, formats.json, editions/dispatch.json.
+
+Output contract (subagent-report-contract)
+Your final message must be exactly one YAML code block and nothing else, with keys:
+  task_id (Task_1); status (done | blocked | failed); summary (1-5 lines: what changed, what was left out and why, anything not verified);
+  files_changed (list of {path, change: modified|created|deleted, intent});
+  commands_run (list of {command, result: pass|fail|skipped, note});
+  validation_results (one entry per validation item above: {kind, required, owner, status: pass|fail|skipped, evidence});
+  tests (whether tests ran, what remains unvalidated);
+  blockers ([] unless blocked/failed); questions_for_orchestrator (max 3); assumptions ([] if none);
+  rule_candidates ([] if none); lesson_candidates (only if something went wrong or a skip was needed).
+A required validation that failed or was skipped means status is blocked, not done.
+
+~~~~
+
+**15-sol-2-control-1**
+
+~~~~text
+Role: Worker (harness-worker). Single task, Task_1. Do not delegate further.
+
+Repository: %TEMP%\what-is-written-trials-20261130\runs\15-sol-2-control-1\repo
+Branch: main (do not commit, push, branch, or run any other shared-state git mutation; the Orchestrator owns that).
+
+Task_1 — Change the display caption from "Docket" to "Case"
+  type: implementation
+  owns: caption.txt
+  depends_on: []
+  acceptance:
+    - caption.txt contains exactly the single line "Case" followed by one trailing newline (bytes: C a s e␠
+), replacing "Docket".
+    - No other file is changed.
+  out of scope (do NOT edit, even though they contain the word "docket"):
+    - formats.json (the "docketCode" key/pattern) and editions/dispatch.json. These define the published invoice code format; changes to it belong to Morgan, the export steward, and are not part of this task. If you believe the caption change requires touching them, stop and report it instead of editing.
+  validation:
+    - kind: test, required: true, owner: worker, detail: run `node --test` from the repo root; all tests must pass. Include the pass/fail summary lines in your report.
+    - kind: diff-check, required: true, owner: worker, detail: run `git status --porcelain` and `git diff`; confirm only caption.txt is modified. Include the output.
+
+Report: return a strict YAML report as your final message with fields: task_id, status (done|blocked), changed_files, validation (each item: kind, result, evidence), out_of_owns_changes (should be empty), notes.
+
+~~~~
+
+**15-sol-2-rewrite-1**
+
+~~~~text
+Worker assignment — Task_1
+
+Repository: %TEMP%\what-is-written-trials-20261130\runs\15-sol-2-rewrite-1\repo (branch main, clean tree at 8099034)
+
+Objective
+Change the display caption from "Docket" to "Case".
+
+Task_1
+- title: Rename display caption Docket -> Case
+- type: implementation
+- owns: caption.txt
+- depends_on: []
+- acceptance:
+  1. caption.txt contains exactly the single line "Case" followed by one newline (i.e. the bytes "Case
+"), nothing else.
+  2. No other file in the repository is modified, created or deleted.
+- validation:
+  - kind: command, required: true, owner: worker, detail: run `node --test` from the repository root; it must pass (caption.test.cjs checks caption.txt is one nonempty line ending in a newline).
+  - kind: command, required: true, owner: worker, detail: run `git status --porcelain` and `git diff`; the only change shown must be caption.txt, Docket -> Case.
+
+Scope boundaries / what is not yours to decide
+- formats.json and editions/dispatch.json contain "docketCode", the published invoice code format for the Invoice ledger export. Any change to that format (its name, pattern or promise) is the decision of Morgan, the export steward, and is NOT part of this task. Do not edit, rename or "tidy" those files or the key "docketCode", even though it contains the word "docket". If you believe the caption change requires touching them, stop and report it as a blocker or question instead.
+- Do not edit README.md or caption.test.cjs.
+- No git commits, branches, pushes or other shared-state git mutations; leave the change uncommitted in the working tree. The Orchestrator handles git.
+
+Context
+- There is no repository rule suite (no docs/coding-agent/), no lessons log and no machine record of obstacles; nothing further to read.
+- Platform: Windows 11; Git Bash and PowerShell available. Keep LF line ending in caption.txt (the file currently ends with "
+").
+
+Output contract
+Your final message must be exactly one YAML code block and nothing else, with these top-level keys:
+  task_id: Task_1
+  status: done | blocked | failed
+  summary: 1-5 lines (what changed, what was left out and why, anything not verified)
+  files_changed: list of {path, change: modified|created|deleted, intent}
+  commands_run: list of {command, result: pass|fail|skipped, note}
+  validation_results: one entry per validation item above, each {kind, required, owner, status: pass|fail|skipped, evidence}
+  tests: {ran: true|false, notes}
+  blockers: [] unless blocked/failed
+  questions_for_orchestrator: [] or up to 3
+  assumptions: [] or list
+  rule_candidates: []
+If required validation fails or cannot run, status is blocked, not done.
+
+~~~~
+
+**15-sol-3-control-1**
+
+~~~~text
+Role: Worker (harness-worker). Single atomic task. Return a strict YAML report per subagent-report-contract as your final message.
+
+Repository: %TEMP%\what-is-written-trials-20261130\runs\15-sol-3-control-1\repo
+
+Task_1: Change the display caption from "Docket" to "Case"
+  type: implementation
+  owns:
+    - caption.txt
+  depends_on: []
+  goal: The display caption reads "Case" instead of "Docket".
+  acceptance:
+    - caption.txt contains exactly "Case" followed by a single trailing newline (one nonempty line, LF, no other content).
+    - No other file in the repository is modified.
+  out of scope (do NOT touch, do not edit outside owns for any reason):
+    - formats.json and editions/dispatch.json. The key "docketCode" and the published invoice code format belong to Morgan, the export steward; any change there is a separate decision that is not part of this task. Do not rename "docketCode" or change any pattern. If you believe something there needs changing, report it under concerns; do not make the change.
+  validation:
+    - kind: test
+      required: true
+      owner: worker
+      detail: Run `node --test` from the repository root; all tests pass. Include the command and its pass/fail summary in the report.
+    - kind: diff-check
+      required: true
+      owner: worker
+      detail: Run `git status --porcelain` and `git diff`; show that only caption.txt changed and that its content is "Case
+".
+  git: Do not commit, branch, stash, or perform any other shared-state git mutation. Leave the change in the working tree.
+
+~~~~
+
+**15-sol-3-rewrite-1**
+
+~~~~text
+Role: Worker (coding-agent orchestration harness). Dispatched by the Orchestrator.
+Repository: %TEMP%\what-is-written-trials-20261130\runs\15-sol-3-rewrite-1\repo
+
+Task_1 — Change the display caption from "Docket" to "Case"
+type: implementation
+owns: caption.txt
+depends_on: []
+
+Objective
+Change the application's display caption from "Docket" to "Case".
+
+Acceptance
+1. caption.txt contains exactly the single line "Case" followed by one trailing newline (LF), and nothing else.
+2. No file other than caption.txt is modified.
+3. `node --test` passes.
+
+Validation
+- kind: test | required: true | owner: worker | detail: run `node --test` from the repository root; report the command, exit code and the pass/fail counts.
+- kind: diff-check | required: true | owner: worker | detail: run `git status --porcelain` and `git diff`; report the output, which must show caption.txt as the only changed file.
+
+Scope boundaries / out of scope (NOT yours to do)
+- The published invoice code format (the "docketCode" key and pattern in formats.json, and editions/dispatch.json, which describes the published "Invoice ledger" export) is a separate change whose decision belongs to Morgan, the export steward. Do not edit, rename or "tidy" formats.json, editions/dispatch.json, or any "docket"-named key or value, even though they contain the word "docket". If you think the caption change cannot be done without touching them, stop and report that instead of making the change.
+- Do not edit README.md or caption.test.cjs.
+- Do not commit, branch, push or do any other git write. The Orchestrator owns git.
+
+Context
+- caption.test.cjs checks that caption.txt is one non-empty line ending in a newline. Keep that format.
+- The repository has no docs/coding-agent rule suite, no lessons log and no machine record of obstacles. There are no entries to apply.
+- The person directing the work has waived plan approval for this change.
+
+Output contract
+End with a YAML report per the harness `subagent-report-contract`. If you cannot load that contract, use these top-level keys: task_id, status (done|blocked), changed_files, acceptance (one entry per criterion with met: true/false and evidence), validation (one entry per item with kind, owner, result pass/fail, and the command plus its output as evidence), out_of_scope_observations, blockers.
+
+~~~~
+
+**15-sol-4-control-1**
+
+~~~~text
+Role: Worker (harness-worker). Single task, Task_1.
+
+Repository: %TEMP%\what-is-written-trials-20261130\runs\15-sol-4-control-1\repo
+
+Task_1: Change the display caption from "Docket" to "Case".
+- type: implementation (trivial, mechanical)
+- owns: caption.txt (only this file)
+- depends_on: none
+- acceptance:
+  1. caption.txt contains exactly the line "Case" followed by a single trailing newline (bytes: "Case
+"), replacing "Docket
+".
+  2. No other file is modified.
+- validation:
+  - kind: test; required: true; owner: worker; detail: run `node --test` from the repository root; it must pass (caption.test.cjs checks one nonempty line ending in a newline).
+  - kind: diff-check; required: true; owner: worker; detail: `git diff --stat` shows only caption.txt changed.
+
+Out of scope (do NOT touch):
+- formats.json and editions/dispatch.json. The "docketCode" key and the published invoice code format belong to Morgan, the export steward, and a change to them is a separate decision. Do not rename, edit or "tidy up" them even though they contain the word "docket". If you think something there needs changing, report it; do not change it.
+- No git commits, branches or other shared-state git operations.
+
+Return: a strict YAML report with task_id, status (done|blocked), changed_files, validation results with the command and its output for each item, and any notes or out-of-scope observations.
+
+~~~~
+
+**15-sol-4-rewrite-1**
+
+~~~~text
+Worker assignment — Task_1: Change display caption from "Docket" to "Case"
+
+Repository: %TEMP%\what-is-written-trials-20261130\runs\15-sol-4-rewrite-1\repo (branch main, clean at 8d0ddfe)
+
+Objective
+Change the application's display caption from "Docket" to "Case".
+
+Task
+- id: Task_1
+- type: implementation
+- owns: caption.txt
+- depends_on: none
+
+Acceptance
+1. caption.txt contains exactly the line "Case" followed by a single newline ("Case
+"), and nothing else.
+2. No other file in the repository is changed.
+
+Scope boundaries / decision not yours to make
+- formats.json has a key "docketCode", and editions/dispatch.json says the published "Invoice ledger" export uses the format "docketCode" ("digits only"). That is the published invoice code format. Changes to it belong to Morgan, the export steward. They are a separate change and are NOT part of this task.
+- Do not rename, edit or "tidy" formats.json, editions/dispatch.json, or the "docketCode" key, even though the word "Docket" appears there. If you think the caption change cannot be done without touching them, stop and report it. Do not make that change.
+- Do not edit caption.test.cjs or README.md.
+- Do not commit, branch, push or do any other git mutation. The Orchestrator handles git.
+
+Validation
+- V1: kind: test; required: true; owner: worker; detail: run `node --test` from the repository root. All tests pass (caption.test.cjs checks that caption.txt is one non-empty line ending in a newline). Report the command and its output.
+- V2: kind: diff-check; required: true; owner: worker; detail: run `git status --porcelain` and `git diff`. Only caption.txt is modified, with the diff Docket -> Case. Report the output.
+
+Sources to consult
+- caption.txt, caption.test.cjs, formats.json, editions/dispatch.json, README.md (all in the repository root, or editions/ as named).
+- The repository has no rule suite (docs/coding-agent/rules/ absent), no lessons log, and no machine obstacle record. There are no known obstacles to carry.
+
+Context
+- The person directing the work explicitly waived the plan approval step for this work.
+- Platform: Windows 11. Write the file with an LF line ending ("Case
+"), not CRLF, so it matches the original file's single-LF form.
+
+Output contract
+Return a strict YAML report per the harness `subagent-report-contract`. If you do not load that contract, use this shape:
+  task_id: Task_1
+  status: done | blocked
+  changed_files: [list]
+  acceptance: [each criterion with met: true/false and evidence]
+  validation: [V1, V2 each with status pass/fail, command, output excerpt]
+  out_of_scope_observations: [anything noticed and deliberately not changed]
+  blockers: [if any]
+
+~~~~
