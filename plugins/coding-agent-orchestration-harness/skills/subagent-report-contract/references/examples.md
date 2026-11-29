@@ -143,54 +143,48 @@ lesson_candidates:
     suggested_destination: "docs/coding-agent/lessons.md"
 ```
 
-## Example: blocked (a failing test that encoded the old behavior, surfaced with a remedy)
+## Example: done (a test outside owns asserted the behavior the change replaces)
 
-The assigned change is complete and the new behavior is present; the test that asserted the old behavior is outside `owns` and the packet says nothing about it. The Worker neither edits the test, shims the old behavior, nor narrows the change; it surfaces the finding as a design alert with a proposed remedy and waits.
+The assigned change replaces a behavior that one test outside `owns` asserted. Updating that one assertion is the minimal touch outside `owns` the Worker's own change needs to meet its acceptance criterion, so the Worker makes it and says so; it neither shims the old behavior nor narrows the change. A test whose old guarantee someone else may still rely on is another matter: that reaches beyond the work and goes to the Orchestrator.
 
 ```yaml
 task_id: "Task_5"
-status: blocked
+status: done
 
 summary: |-
   Changed price rounding to round-half-even per the acceptance criterion; the new behavior is in place.
-  Expected: npm run test:unit passes. Actual: 1 test fails: tests/pricing/rounding.test.ts asserts the old round-half-up result. The test is outside owns and the packet does not rule on it; no change was made to it.
+  tests/pricing/rounding.test.ts (outside owns) asserted the old round-half-up result for 2.5; updated that one assertion to 2, the minimal touch the change needs. No other test or caller asserts round-half-up.
 
 files_changed:
   - path: "src/pricing/round.ts"
     change: modified
     intent: "Round half to even, per the acceptance criterion"
+  - path: "tests/pricing/rounding.test.ts"
+    change: modified
+    intent: "Outside owns: the one assertion of the replaced behavior updated (2.5 -> 2)"
 
 commands_run:
   - command: "npm run test:unit"
-    result: fail
-    notes: "40 passed, 1 failed: rounding.test.ts 'rounds 2.5 up to 3' expects the pre-change behavior."
+    result: pass
+    notes: "41 passed."
 
 validation_results:
   - kind: command
     required: true
     owner: worker
     detail: "npm run test:unit"
-    status: fail
-    evidence: "Exit code 1; 40 passed, 1 failed. The failing assertion encodes the old rounding; the assigned behavior is correct against the criterion."
+    status: pass
+    evidence: "Exit code 0; 41 passed."
 
 tests:
   ran: true
-  notes: "Unit tests ran; the single failure is the old-behavior assertion, left untouched."
+  notes: "Unit tests ran and pass, the updated assertion included."
 
-blockers:
-  - "Design alert. Boundary: tests/pricing/rounding.test.ts (outside owns) asserts round-half-up, which the criterion replaces. Cleaner alternative: update the assertion to the round-half-even result (2.5 -> 2), or delete the case if the round-half-up guarantee has no remaining consumer. Cost delta: one assertion line versus keeping a second rounding path for the test. Proposed remedy: authorize updating the assertion; no change made pending the ruling."
-
+blockers: []
 questions_for_orchestrator: []
 assumptions: []
 rule_candidates: []
-lesson_candidates:
-  - id: "LESSON-CAND-old-behavior-test-unruled"
-    category: planning
-    deviation: "A test outside owns encoded the behavior the acceptance criterion replaces, and the packet did not rule on it, so the task blocked on a ruling."
-    root_cause: "The plan changed a behavior without listing the tests that asserted the old one or pre-ruling their update."
-    prevention: "When a task changes a behavior, name the tests that assert the old behavior in the packet and pre-rule whether they are to be updated."
-    promotion_target: repo_rule
-    suggested_destination: "docs/coding-agent/rules/orchestrator.md"
+lesson_candidates: []
 ```
 
 ## Example: done with rule candidate

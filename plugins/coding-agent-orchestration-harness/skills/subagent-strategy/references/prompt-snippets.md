@@ -13,8 +13,8 @@ Context / Rationale (optional; only what steers decisions):
 - <any constraints/tradeoffs>
 
 Deliverables:
-- Validation / CI Notes (commands + workflows)
-- Plan-Fill Inputs: validation items for each Task_X (kind/required/owner/detail)
+- C) Validation and CI (commands + workflows)
+- D) Plan-fill inputs: validation items for each Task_X (kind/required/owner/detail)
 - Open questions a check within reach could not settle, up to 5, or none.
 
 Rules:
@@ -53,7 +53,7 @@ Context / Rationale (optional; only what steers decisions):
 
 Deliverables:
 - E2E/Visual Findings: flows, viewports, screenshots under the selected provider artifact root, console/network notes
-- Plan-Fill Inputs: Reviewer-owned E2E validation item + draft spec fields
+- D) Plan-fill inputs: Reviewer-owned E2E validation item + draft spec fields
 
 Rules:
 - Use the selected browser automation provider for browser automation.
