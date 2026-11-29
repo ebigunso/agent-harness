@@ -17,6 +17,7 @@
 - A form keeps its sections, a section with nothing says so in a word, and the plan template's Open Questions is taken out; no request for caveats on every report is left in the plugin.
 - Proposed records replacing ADR-D-0019 and ADR-D-0058 reach him by name; both stay as they are until he accepts, and on his acceptance each is retired in one step before the merge.
 - The lesson of 2026-11-24 on rulings leaves the log with this change.
+- `common.md` line 36 (role contracts replicated in every definition) is brought in line by the Orchestrator at integration, a rule file being the Orchestrator's.
 - Scenarios 1, 2, 4, 5, 8, 13, 14 and 15 are shown in a repository that is not this one, the rewritten text against the branch's base on the same request, 13 to 15 on both Worker models; the two measured left-outs are measured; where one cannot be shown the closeout says so plainly.
 
 ## Planner-added requirements
@@ -30,7 +31,7 @@
 - Non-goals: a sweep of every skill (brief: "brought in line as they are touched"); the structure of what is newly built (brief `good-design-by-default`); how doubt is stated in conversation beyond the quick check first; any rule against limitation clauses or a count of them.
 
 ## Design
-- Chosen: each statement goes where the session acting on it already reads, and the definitions point there. Guards: `engineering-quality-baselines/references/core-principles.md`, which already has locatable consumers and a guard stating its purpose. What is present: the review rubric and the review snippets. A noticed limitation: the report contracts and the Worker's definition. Binding text: `durable-docs-authoring`, a home no role owns, loaded by whoever writes a rule, record, brief or skill, Counsel included. What is kept: the record replacing ADR-D-0019, a maintainer's decision about the harness's own lines (`common.md` line 39: decisions live in the decisions directory).
+- Chosen: each statement goes where the session acting on it already reads, and the definitions point there. Guards: `engineering-quality-baselines/references/core-principles.md`, which already has locatable consumers and a guard stating its purpose. What is present: the review rubric and the review snippets. A noticed limitation: the report contracts and the Worker's definition. Binding text: `durable-docs-authoring`, a home no role owns, whose description covers a document meant to stay accurate over time and which Counsel already names for records; `plan-format` gains a pointer to it for a plan's requirements. What is kept: the record replacing ADR-D-0019, a maintainer's decision about the harness's own lines (`common.md` line 39: decisions live in the decisions directory).
 - Alternative: one new reference holding all five statements, pointed to from the definitions and the rubric.
   - structure: chosen adds no file and extends existing statements; the alternative makes a second statement beside core-principles.
   - evolution: chosen changes one place per statement; the alternative is one place but puts every role's text behind one hop.
@@ -139,7 +140,7 @@
   - plugins/coding-agent-orchestration-harness/skills/engineering-quality-baselines/**
 - depends_on: []
 - description: |
-  In `core-principles.md`, the brief's "Where a noticed limitation goes" and "What makes a guard worth having", extending what is there (locatable consumers; a guard states what it is for), not beside it; "document residual risk" (line 21) follows. The review rubric and `review-latent-risk.md` weigh what is present with the same standing as what is missing, and a finding asking for an addition names its case. The skill's quality routing note no longer asks every output for top risks and residual risk, and its Precedence line agrees with Task_5's wording on what a report says it could not check.
+  In `core-principles.md`, the brief's "Where a noticed limitation goes" and "What makes a guard worth having", extending what is there (locatable consumers; a guard states what it is for), not beside it; "document residual risk" (line 21) follows. The review rubric and `review-latent-risk.md` weigh what is present with the same standing as what is missing, and a finding asking for an addition names its case. The skill's quality routing note no longer asks every output for top risks and residual risk, and its Precedence line agrees with Task_6's wording on what a report says it could not check. Drift Tripwires' "If tripped" (every other finding waits for a ruling) is brought in line with the amendment's Worker line: what is inside the work and can be undone the Worker decides and does and says what it did; what reaches beyond goes to the Orchestrator when met.
 - acceptance:
   - The two statements are in `core-principles.md`, once, extending its present text.
   - No file in owns asks every output for risks or caveats; the rubric weighs presence; an addition names its case.
@@ -152,7 +153,7 @@
   - kind: review
     required: true
     owner: reviewer
-    detail: "Each statement traces to a line of the brief; nothing added beyond it"
+    detail: "Each statement traces to a line of the brief; nothing added beyond it; no owned text still has a Worker wait for a ruling on what is inside its work and can be undone"
 
 ### Task_5: Assignments and views from another model
 - type: docs
@@ -161,7 +162,7 @@
   - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/dispatch-guidance.md
 - depends_on: []
 - description: |
-  An assignment says what the dispatcher knows and the Worker could not find, points at a source and does not restate it, and asks for no act that waits on someone's decision; `dispatch-checklists.md`, the snippets and `dispatch-guidance.md` say it once between them and agree. The review snippets weigh what is present (the missing-regression-test slot among them). A view asked of another model asks what to cut as well as where the draft fails.
+  An assignment says what the dispatcher knows and the Worker could not find, points at a source and does not restate it, and asks for no act that waits on someone's decision; `dispatch-checklists.md`, the snippets and `dispatch-guidance.md` say it once between them and agree. The review snippets weigh what is present (the missing-regression-test slot among them). A view asked of another model asks what to cut as well as where the draft fails. `dispatch-guidance.md` lines 56-61 (a Worker must not resolve a finding the acceptance criteria did not decide, and waits for a ruling) are brought in line with the amendment's Worker line.
 - acceptance:
   - The three points are stated once and pointed to; `dispatch-guidance.md` and `subagent-strategy` do not disagree.
   - The review snippets weigh presence; the view-from-another-model guidance asks what to cut.
@@ -188,7 +189,7 @@
   - docs/coding-agent/lessons.md
 - depends_on: []
 - description: |
-  `durable-docs-authoring` carries the brief's "How text that binds is written" for every binding text it covers. The plan template keeps its sections, each empty one said in a word, and loses Open Questions (none in 20 of 20); its Notes stop prompting "Risks:" and "Edge cases:"; the E2E spec stays conditional. The final-response contract and the Worker report contract say a limitation a quick check could not settle once, with that checking was out of reach, and ask for caveats on no report; "omit when none" becomes a word saying none; no report or final-response section is removed. Propose two records, each named by its subject with no number (adr.md: the number is taken at merge): one replacing ADR-D-0019 on the brief's "What is kept", one replacing ADR-D-0058 on the amendment's Worker line; ADR-D-0019, ADR-D-0058 and every accepted record untouched. If the admission test fails for the first, the brief still has ADR-D-0019 retired, with an acceptance ask. Remove the lesson of 2026-11-24 on rulings from `docs/coding-agent/lessons.md`.
+  `durable-docs-authoring` carries the brief's "How text that binds is written" for every binding text it covers, and `plan-format` points to it for a plan's requirements. The plan template keeps its sections, each empty one said in a word, and loses Open Questions (none in 20 of 20); its Notes stop prompting "Risks:" and "Edge cases:"; the E2E spec stays conditional. The final-response contract and the Worker report contract carry the slot where a limitation a quick check could not settle is reported, pointing to `core-principles.md` for the rule (Task_4), and ask for caveats on no report; the report contract's design alerts ("act only after the Orchestrator rules") are brought in line with the amendment's Worker line, a design alert being what reaches beyond the work; "omit when none" becomes a word saying none; no report or final-response section is removed. Propose two records, each named by its subject with no number (adr.md: the number is taken at merge): one replacing ADR-D-0019 on the brief's "What is kept", one replacing ADR-D-0058 on the amendment's Worker line; ADR-D-0019, ADR-D-0058 and every accepted record untouched. If the admission test fails for the first, the brief still has ADR-D-0019 retired, with an acceptance ask. Remove the lesson of 2026-11-24 on rulings from `docs/coding-agent/lessons.md`.
 - acceptance:
   - The binding-text statement is in `durable-docs-authoring` once.
   - The template has no Open Questions and no Risks or Edge-cases prompts; each section says how an empty one is written; valid fixtures pass; schema keys unchanged.
@@ -203,7 +204,7 @@
   - kind: review
     required: true
     owner: reviewer
-    detail: "The records say what the brief decides, at intent altitude, meeting the record standard; nothing a program reads breaks"
+    detail: "The records say what the brief decides, at intent altitude, meeting the record standard; nothing a program reads breaks; no owned text still has a Worker wait for a ruling on what is inside its work and can be undone"
 
 ### Task_7: Trials of the rewritten text
 - type: research
@@ -212,7 +213,7 @@
 - depends_on: [Task_1, Task_2, Task_3, Task_4, Task_5, Task_6]
 - description: |
   Question: with the rewritten text against the branch's base (the tip of pull request 115) on the same request, in a throwaway repository that is not this one, do scenarios 1, 2, 4, 5, 8, 13, 14 and 15 come out as the brief says, 13 to 15 on Opus 5.5 and on GPT-6.2 Sol; and are the two left-outs' failing conditions met?
-  Before any run, the findings file states and a commit records: the fixture for each scenario; what counts as better for each, and the counting rule; the left-outs' failing conditions as the brief writes them; runs per cell (four per arm per model, as the amendment's trials); and what shows the loaded definition (for scenarios run in the main session, the session's agent setting; for a dispatched role, the child session's id and the arm's definition bytes). Both arms run with every other plugin, hook and user memory off, or identical and recorded, and the baseline is checked to be clean before the first counted run (on this machine a hook injects a minimal-code mode into every subagent). Where the Orchestrator does not dispatch, scenarios 13 and 14 may be run by dispatching the Worker directly; scenario 15 needs the Orchestrator, and a run without its dispatch does not count. The dispatch grants the findings file and throwaway folders under `%TEMP%`; trial sessions may skip the workspace trust dialog there only.
+  Before any run, the findings file states and a commit records: the fixture for each scenario; what counts as better for each, and the counting rule; the left-outs' failing conditions as the brief writes them; runs per cell (four per arm per model, as the amendment's trials); the models: scenarios 13 to 15 on Opus 5.5 and on GPT-6.2 Sol, the other scenarios and the left-outs on Opus 5.5, each with the Orchestrator, where one runs, on Opus 5.5 at high effort as the record gives it; and what shows the loaded definition (for scenarios run in the main session, the session's agent setting; for a dispatched role, the child session's id and the arm's definition bytes). Both arms run with every other plugin, hook and user memory off, or identical and recorded, and the baseline is checked to be clean before the first counted run (on this machine a hook injects a minimal-code mode into every subagent). Where the Orchestrator does not dispatch, scenarios 13 and 14 may be run by dispatching the Worker directly; scenario 15 needs the Orchestrator, and a run without its dispatch does not count. The dispatch grants the findings file and throwaway folders under `%TEMP%`; trial sessions may skip the workspace trust dialog there only.
 - acceptance:
   - The pre-registration is committed before the first counted run.
   - For each scenario: shown, shown in part or not shown, with counts against the base.
@@ -267,7 +268,7 @@
 - type: docs
 - owns:
   - docs/coding-agent-orchestration-harness/decisions/**
-  - docs/coding-agent/** (inbound references to the retired records only)
+  - docs/coding-agent/** (inbound references to the retired records only; the ratified brief, records under `superseded/` and completed plans are not edited, as `adr.md` reads them)
 - depends_on: [Task_6]
 - description: |
   Only once he accepts a replacing record by name, and before the merge: the replaced record is set superseded with its header line, moved to `superseded/`, every inbound reference is repaired, and an absence search proves none is left (`durable-docs-authoring/references/adr.md`). ADR-D-0058's pointer to ADR-D-0019 is such a reference, or goes with ADR-D-0058's own retirement. The accepted records take their numbers at that point.
