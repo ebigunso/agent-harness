@@ -194,6 +194,29 @@ Reading compared (against the heading "closeout"):
 
 Findings compared: none found (the readings file's Findings holds "None yet.", and no departure from a means is noted on any item line)
 
+#### Comparison lines of the second closeout verdict, 2026-11-30
+
+Reading compared (against the heading "closeout", written before the first closeout audit; no reading was written for this dispatch):
+- The definitions rewritten; hard lines of the four kinds and lines kept on an agreement in force: agrees.
+- The Worker's line and sentence; the Reviewer weighing presence: agrees.
+- Strengths, Recommendations and Next Steps gone; the Researcher's merged sections: diverges (Orchestrator `extends`; audit `cited`).
+- Principle 4: agrees.
+- Assignments' three points; a view asks what to cut: agrees.
+- Binding text: agrees.
+- The forms: agrees.
+- The ADR-D-0058 line where it was applied (tripwires, dispatch guidance, design alerts, plan lifecycle): agrees.
+- The two proposed records: agrees (covered for ADR-D-0019, extends for ADR-D-0058).
+- The adapter contract and `common.md` line 36: agrees.
+- Counsel's view line: agrees.
+- The rulings lesson removed: agrees.
+- Version 1.10.0 and the update note: agrees.
+- The trials and their routes beyond the letter; the left-outs not added: agrees for the trials and the left-outs; diverges for the routes beyond the letter (Orchestrator `covered`; audit `inferred`).
+- Trial transcripts left in his account, told at closeout: the Orchestrator read `extends`; this audit fixed no separate grade for it (it is noted on the trust-dialog line) and adds none now.
+- Merge, the acceptance of the two records and the ADR-D-0057 question: agrees for the merge. For the ADR-D-0057 question, diverges (Orchestrator `needs the owner`; audit `inferred`, marked `direction`). The acceptance of the two records is not an act of the run and has no item line.
+- Unread at this position: every plan item (read at plan draft only); the recast example and its ruling; the other rulings after the first closeout audit (nothing redone, the audit dispatched again, the fold, the minor fixes); the scoring of scenario 14; the Sol runs counted; the missing-prerequisite ruling; the forms kept in the definitions; the presence rule stated twice; the wave 1 review fixes; the research waiver; the `.github` marketplace touch; the second lessons entry; the trial models.
+
+Findings compared: none to compare (the readings file's Findings holds "None yet.", and no departure from a means is noted on any item line)
+
 ## Findings
 
 - None yet.
