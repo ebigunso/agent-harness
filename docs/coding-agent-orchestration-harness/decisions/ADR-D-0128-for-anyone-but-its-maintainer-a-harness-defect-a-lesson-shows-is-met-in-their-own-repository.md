@@ -38,7 +38,7 @@ Not covered: how a defect of the harness found in a target repository reaches th
 
 ## Validation
 
-The decision is broken where the harness's text tells the sessions of anyone but the harness's maintainer to write up a change to the harness and leave it to wait; or where, for anyone but the harness's maintainer, a defect of the harness that a lesson shows is not met within their own repository.
+The decision is broken where the harness's text tells the sessions of anyone but the harness's maintainer to write up a change to the harness and leave it to wait; or where, for anyone but the harness's maintainer, a defect of the harness that a lesson shows is not met within their own repository, other than by an edit the person explicitly decided (ADR-D-0127).
 
 ## Revisit When
 
