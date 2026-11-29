@@ -65,6 +65,55 @@ Reading compared:
 Findings compared: none found (the readings file records no finding, and no departure from a means is noted on any item line)
 - Orchestrator, on the comparison: where this file read `extends` the audit cited a line (the placement, the design, the compatibility stance); no item changes. The two `ask-now` items are acted on in the plan.
 
+#### Comparison lines of the plan-draft verdict, 2026-11-30 (second)
+
+Reading compared: the readings file has one plan-draft heading, written before the first audit ("as revised on the plan review"); no reading was written for the plan as it now stands, so the comparison is against that one.
+- DoD validators: agrees.
+- DoD definitions: agrees.
+- DoD Worker and Reviewer: agrees.
+- DoD assignment and view: agrees.
+- DoD each statement where read: diverges (Orchestrator `extends`; audit `cited`).
+- DoD forms: agrees.
+- DoD records: agrees (covered for ADR-D-0019, extends for ADR-D-0058).
+- DoD lesson: agrees.
+- DoD told at closeout of each left-out's result: unread.
+- DoD `common.md` line 36: unread as a DoD entry; the planner-added reading (`extends`) agrees.
+- DoD scenarios: agrees.
+- Planner-added version: agrees.
+- Planner-added strings: agrees.
+- Planner-added ADR-D-0058 record: agrees.
+- Planner-added adapter contract and line 36: agrees.
+- Non-goals, all four: unread.
+- Design: diverges (Orchestrator `extends`; audit `cited`).
+- Compatibility: diverges (Orchestrator `extends`; audit `cited`).
+- Context, the Worker models: agrees on the grade; the Orchestrator rests it on relayed words, the audit on the brief.
+- Context, the trust-dialog exception: diverges (Orchestrator `covered` on relayed words; audit `ask-now`).
+- Task_1 to Task_5: agrees.
+- Task_6 less the E2E line: agrees.
+- Task_6, the E2E spec stays conditional: diverges (Orchestrator `covered` within Task_1 to Task_6; audit `ask-now`).
+- Task_7 less the next line and the trust dialog: agrees.
+- Task_7, models for the left-outs and the other scenarios: diverges (Orchestrator `covered` within Task_7; audit `inferred`).
+- Task_8: agrees.
+- Task_9: agrees.
+- Task_10: agrees.
+- Rollback, push and pull request: unread.
+- Merge: agrees (`needs the owner` against `ask-now`).
+- Decision Log, all three entries: unread.
+
+Findings compared: none found (the readings file records no finding, and no departure from a means is noted on any item line)
+- Orchestrator, on the comparison: no item changes for the divergences of grade; the `ask-now` items are acted on in the plan.
+
+### what-is-written-earns-its-place-plan, plan draft (third audit)
+
+- As the heading above for every item, and: DoD, he is told each left-out's result | covered | brief, "He is told the result at closeout either way."
+- Non-goals, all four | covered | brief, Left out on purpose; "brought in line as they are touched"
+- Task_6, the E2E section kept and said none in a word | covered | brief, "A form keeps its sections."
+- Task_6, the rule-writing-style pointer | covered | brief, scenario 7
+- Task_7, the trial models | extends | brief, Pass conditions name both models for 13 to 15 only
+- The trust-dialog exception | covered once the brief carries his answer | his words of 2026-11-30, relayed
+- Decision Log entries | as their items
+- Push and pull request | covered | standing approval
+
 ## Findings
 
 - None yet.
