@@ -193,7 +193,7 @@
 - acceptance:
   - The binding-text statement is in `durable-docs-authoring` once.
   - The template has no Open Questions and no Risks or Edge-cases prompts; each section says how an empty one is written; valid fixtures pass; schema keys unchanged.
-  - Neither contract asks for caveats on every report.
+  - Neither contract asks for caveats on every report; the design alerts agree with the amendment's Worker line; `plan-format` points to `durable-docs-authoring` for a plan's requirements.
   - Two proposed records named by subject; no accepted record changed.
   - The lesson entry on rulings is gone; no other entry changes.
 - validation:
@@ -293,6 +293,9 @@
 ## Progress Log (append-only)
 - 2026-11-30 Research: the Researcher seat's report of 2026-11-30 (rigor and fact assembly, GPT-6.2 Sol); insight research waived: the brief states the design's substance, and the definitions are written by Workers from it.
 - 2026-11-30 Plan review (Reviewer, a Claude subagent on Opus 5.5 at high effort): NEEDS_REVISION. Findings: the shared statements were put in a home most of their readers never load, and "What is kept" would have widened into consumer text; the amendment's Worker line collides with accepted ADR-D-0058; the record was numbered against `adr.md` and its retirement had no task; the trials had no clean baseline and no committed pre-registration; the models assumption contradicted the record; caveat requests in owned files, `dispatch-guidance.md`, and "what went" had no task; minor points on the Compatibility stance, form decisions, read strings, the skills-maintenance clause, the adapter-contract rule, wave order and the findings file's grant. Revised as above on every finding; the Orchestrator also brings `common.md` line 36 (role contracts replicated in every definition) in line at integration, a rule file being the Orchestrator's.
+
+- 2026-11-30 Plan re-reviews (the same Reviewer): NEEDS_REVISION on one finding the revision made, ADR-D-0058's line still stated in three texts a Worker reads (Drift Tripwires, `dispatch-guidance.md` 56-61, the design alerts), with minor points; revised. Second re-review: APPROVED, with one minor point (Task_6's acceptance not naming the pointer and the design alerts), taken. Residual risk the review notes: the texts applying ADR-D-0058's line change before he accepts the replacing record; if he declines, they are reworked before anything merges.
+- 2026-11-30 Value audit dispatched at plan draft (Auditor, a Claude subagent on Fable 5.2 at high reasoning effort). Dispatch text, the machine's paths written relative to the working tree: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: plan draft. Plan: <working tree>/docs/coding-agent/plans/active/what-is-written-earns-its-place-plan.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/what-is-written-earns-its-place-brief.md. Changes since: none.`
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-11-30 Decision: a record replacing ADR-D-0058 is proposed, since the amendment's Worker line changes what a Worker decides alone; it goes to him by name with the record replacing ADR-D-0019.
