@@ -2,7 +2,7 @@
 
 - status: draft
 - generated: 2026-11-30
-- last_updated: 2026-11-30
+- last_updated: 2026-11-30 (revised on the plan review)
 - work_type: mixed
 
 ## Goal
@@ -10,39 +10,43 @@
 
 ## Definition of Done
 - The package validators and smoke tests pass (`docs/coding-agent/rules/common.md`, Repository-Specific Validation Commands).
-- The five qualities are stated once, as a default, in a place every building and reviewing session reads, for code and for work that is not code; the text names no pattern, layer or measure.
-- The present gate on clear responsibilities, with the grading and output template that belong to it, is gone, and every place that pointed to it points to the default or no longer needs to.
+- The five qualities are stated once, as a default, in a place a session building code, a document or a rule file reaches; the text names no pattern, layer or measure.
+- The present gate on clear responsibilities, with the grading, tiers and output template that exist for it, is gone, and every place that pointed to it points to the default or no longer needs to; the closeout tells him that the gate's benefit shown at review goes with it, unmeasured at review.
 - Where the repository's philosophy speaks to how its work is structured, it governs, stricter or looser; the plugin's precedence line says so.
-- Existing structure in the way follows the brief's three branches: put right inside the work and the person told in a line; built around, with the person told what was left and what putting it right would take; asked only where the request cannot be done otherwise, the rest going on meanwhile.
-- Scenarios 3 and 8 are measured with the default in place, on Opus 5.5 and GPT-6.2 Sol, against the base, what counts as failing fixed beforehand; a sentence goes in only where a measurement shows the need; he is told each result at closeout.
+- Existing structure in the way follows the brief's three branches, each mapped to a reading of accepted ADR-D-0057.
+- Scenarios 3 and 8 are measured with the default in place, on Opus 5.5 and GPT-6.2 Sol, what counts as failing fixed beforehand; a sentence goes in only where a measurement shows the need; he is told each result at closeout.
 
 ## Planner-added requirements
-- The README's update note says what differs for someone updating; the version is taken when the stack lands (`orchestration-harness/references/value-level-operation.md`, versions taken at landing). The brief changes what every session builds, and the telling is not optional (product philosophy §3).
-- Strings a program reads stay as they are (the latent-risk file names, `validate_harness_package.py` 276-298; the report audiences). The brief `what-is-written-earns-its-place`, on which this stacks, keeps a hard line where a program reads the exact words.
+- "Stated once": the five qualities in one home, pointed to from the others. Quality 3 turned on the plugin; two homes would drift.
+- The README carries this brief's lines in the stack's one update note, under the version the stack lands as (`orchestration-harness/references/value-level-operation.md`, versions taken at landing): the brief changes what every session builds, and the telling is not optional (product philosophy §3).
+- Scenario 3's control arm runs only if the default arm meets the failing condition: the brief's condition is "with the default in place", and a failing result is set against a control before the text under trial is changed (lesson of 2026-11-16).
+- Four counted runs per arm per model, the number the stack's other trials use, so that one passing run is not taken for the behaviour (lesson of 2026-11-14).
+- `lifecycle-gates.md` step 3 lets work that does not depend on a pending question go on, in all three of its pause cases: the brief's "the rest of the work goes on meanwhile", which ADR-D-0053 already gives under a brief.
 
 ## Scope / Non-goals
-- In scope: `engineering-quality-baselines` (the default, the gate, the precedence line, the drift tripwires); `orchestration-harness/references/lifecycle-gates.md` (existing structure at the Orchestrator); the report contracts' slot for what was left; `plan-format`'s Design lens text where it overlaps the five qualities; the trials of scenarios 3 and 8; the README note.
-- Non-goals: his three reversals (brief, Left out on purpose); what the brief `what-is-written-earns-its-place` already gives; a sixth quality, a hand-to-a-reader test, marks on workarounds, later reminders, a line on untidy structure (all cut by the brief); a measure of the gate's benefit at review (the brief measures at building); this repository's engineering philosophy and its refactor.
+- In scope: `engineering-quality-baselines` (the default, the gate's apparatus, the precedence line, the drift tripwires, the reach of a consumer); one-line pointers to the default from `durable-docs-authoring` and `rulebook/references/rule-writing-style.md`; `orchestration-harness/references/lifecycle-gates.md` and the report contracts (existing structure); the trials of scenarios 3 and 8; this brief's lines in the README's update note.
+- Non-goals: his three reversals (brief, Left out on purpose); what the brief `what-is-written-earns-its-place` already gives; the cuts the brief lists; a measure of the gate's benefit at review (the brief measures at building); `plan-format` rule 13's lenses (they compare alternatives and overlap the qualities only in part; nothing shown goes wrong without a change); bringing the philosophy to a building Worker (an assignment already points at its sources, `subagent-strategy` Every dispatch); `orchestration-harness` SKILL.md's triviality test (a fix put right inside a task is part of the task, not a refactor requested); this repository's engineering philosophy and its refactor.
 
 ## Design
-- Chosen: the default goes into `engineering-quality-baselines/references/core-principles.md`, which every Worker and Reviewer definition reaches, which calls itself repository-agnostic and language-neutral, and whose principle 4 already speaks of code and text together; `architecture-gates.md` loses Gate 1 and the grading and template that exist for it, and `SKILL.md`'s route to it, its stop condition and the rubric's gate-fail line follow. The skill's description and routing say it serves building of any kind, not only implementation, so a session writing a document or a rule file reaches the default.
+- Chosen: the default goes into `engineering-quality-baselines/references/core-principles.md`, reworded from "implementation and review" to building and review of any kind, since it already calls itself repository-agnostic and language-neutral and its principle 4 speaks of code and text together; a Worker or Reviewer reaches it through the skill, and a session writing a document or a rule file reaches it through a one-line pointer in `durable-docs-authoring` and in `rule-writing-style.md`, the places that session reads. `architecture-gates.md` loses Gate 1 and the grading, tiers and template that exist for it; the "architecture" and "At Risk" words leave `SKILL.md`'s routing, stop condition and the rubric's gate-fail line, which stay for language, framework and repository gates.
 - Alternative: keep `architecture-gates.md` as the home, replacing Gate 1's line with the five qualities and keeping its grading.
-  - structure: chosen has one home read at building; the alternative's home is read only "when boundaries, layering, or contracts change" (`SKILL.md` line 35), never for work that is not code.
+  - structure: chosen has one home with pointers from where each kind of work reads; the alternative's home is reached only "when boundaries, layering, or contracts change" (`SKILL.md` line 35), never for a document.
   - evolution: chosen removes a grading apparatus with nothing left to grade; the alternative keeps Pass, At Risk and Fail and a "Boundary map".
   - verification: the same two measurements test both.
-  - operation: neither adds to a prompt that is not read where it acts.
+  - operation: neither adds to a prompt where it is not read.
   - human: chosen gives no report on design (scenario 7); the alternative's template asks every change for a gate status.
   - safety: no difference.
-- Why the chosen wins: the brief has the default read by every kind of work, names no measure, and gives no report on design for a fix that affects nothing else.
+- Why the chosen wins: the brief has the default reached by every kind of work, names no measure, and gives no report on design for a fix that affects nothing else.
 - Plugin text is written for any repository, in the plugin's own voice; none of the owner's words is quoted into it.
 
 ## Compatibility stance (required if a contract/interface/persisted format is touched)
-- No contract a program reads changes. The gate's output template has no program consumer (the researcher's report found none).
+- No contract a program reads changes: no validator reads `architecture-gates.md`; the waiver template lives in `testing-validation.md` and stays.
 
 ## Context (workspace)
-- Research of 2026-11-30 (a Claude Researcher on Fable 5.2 at high effort; report kept outside the repository, its path given in each dispatch that needs it): the gate's text and history (Gate 1 is the compressed arm of the September ablation; its measured benefit was at review, detection 0.88 to 1.00 on Fable 5.1); every pointer to it; where "good design" is read today; what the plugin says on existing structure and how it fits the brief's three branches, with the records that bear (ADR-D-0053, ADR-D-0057, ADR-D-0058, ADR-D-0071, ADR-D-0072, ADR-D-0062, ADR-D-0019); what would contradict the default (core-principles' reach "same repo or task scope" sending a session to migrate a format's readers; `lifecycle-gates.md` step 3 stopping all dispatch; the closed precedence list); fixtures for the two measurements.
-- "Go with C", his word of 2026-11-29 in the brief, replaces the gate entirely and measures for code; with ADR-D-0019 replaced in the stack below by a proposed record, the gate goes by this brief's decision, and its proposed replacement keeps a line only while a benefit has been shown at the building the brief measures.
-- This branch stacks on `feature/2026-11-30/what-is-written-earns-its-place`, whose Task_8 and Task_9 are still to run; it is rebased onto that branch's tip before its own closeout.
+- Research of 2026-11-30 (a Claude Researcher on Fable 5.2 at high effort; report kept outside the repository, its path given in each dispatch that needs it): the gate's text and history (Gate 1 is the compressed arm of the September ablation; its measured benefit was at review, on Fable 5.1 detection of planted misplacement 0.88 to 1.00 and false positives 0.75 to 0.25); every pointer to it; where "good design" is read today and that a session writing a document or rule file does not reach the baselines skill; the fit of present text with the brief's three branches and the records that bear; what would contradict the default; fixtures for the two measurements.
+- The gate goes on his decision, "Go with C" (the brief, 2026-11-29: replace entirely, measure for code), which the record proposed in the stack below to replace ADR-D-0019 allows where "the person ends a behaviour by decision"; ADR-D-0019 is still accepted and holds evidence requirements as never removable, so this removal lands with that record's acceptance, in the same stack. The record also has the person told when a line goes: the closeout tells him the review benefit goes with the gate.
+- The Worker models are Opus 5.5 and GPT-6.2 Sol: his words of 2026-11-24 ("Yes, that lineup is fine.") and 2026-11-30 ("Yes, have that record brought up to date."), relayed by Counsel; the record's update is pull request 118.
+- This branch stacks on `feature/2026-11-30/what-is-written-earns-its-place`, whose trials, Task_8 and Task_9 are still to run; it is rebased onto that branch's tip before its own closeout.
 - Trial sessions may skip the workspace trust dialog in throwaway folders the run creates and deletes, this one time (the brief, Directed during the run).
 
 ## Assumptions
@@ -50,18 +54,20 @@
 
 ## Tasks
 
-### Task_1: The default, and the gate's apparatus gone
+### Task_1: The default, the gate's apparatus gone, and the pointers
 - type: docs
 - owns:
   - plugins/coding-agent-orchestration-harness/skills/engineering-quality-baselines/**
-  - plugins/coding-agent-orchestration-harness/skills/plan-format/SKILL.md
+  - plugins/coding-agent-orchestration-harness/skills/durable-docs-authoring/SKILL.md
+  - plugins/coding-agent-orchestration-harness/skills/rulebook/references/rule-writing-style.md
 - depends_on: []
 - description: |
-  State the five qualities once in `core-principles.md` as the default, for code and for work that is not code, naming no pattern, layer or measure, with the repository's philosophy governing where it speaks, stricter or looser, and the precedence line in `SKILL.md` naming how work is structured among what the repository's own text decides. Remove Gate 1 from `architecture-gates.md` with the grading, rigour tiers and output template that exist for it, or the file if nothing remains; bring every pointer the research lists in line (`SKILL.md` description, routing, gate-fail precedence, At Risk and stop-condition lines; `core-principles.md` companion list; `review-rubric.md` gate-fail line), keeping the waiver template where something else uses it. The skill's description and routing reach building of any kind. `plan-format` rule 13's lenses point to the five qualities where they overlap rather than restate them. `core-principles.md`'s reach ("same repo or task scope", migrate a locatable consumer) is reworded to read with the brief's branches on existing structure: a consumer the work can migrate is migrated; a reader whose promise a change would break is a reason to build around. The drift tripwires agree.
+  State the five qualities once in `core-principles.md` as the default, for code and for work that is not code, naming no pattern, layer or measure; reword its framing from "implementation and review" to building and review of any kind. The precedence line in `SKILL.md` names how work is structured among what the repository's own text decides, stricter or looser. Remove Gate 1 from `architecture-gates.md` with the grading, rigour tiers and output template that exist for it, or the file if nothing remains; drop "architecture" and the At Risk clause from `SKILL.md`'s description, routing, gate-fail precedence, routing note and stop condition and from `review-rubric.md`'s gate-fail line, which stay for language, framework and repository gates and for a latent-risk FAIL; the companion list in `core-principles.md` follows. The waiver template in `testing-validation.md` stays. Reword `core-principles.md`'s reach of a consumer to the brief's branches only: a consumer the work can migrate without reaching beyond it is migrated; what reaches beyond is built around, as Task_2 states. Nothing on keeping a reader's promise over a tidier design (that is Task_4's, only if measured). The drift tripwires agree with the branches. One line in `durable-docs-authoring/SKILL.md` and one in `rule-writing-style.md` point to the default.
 - acceptance:
-  - The five qualities are in `core-principles.md` once; no file in owns names a layer, pattern or measure as part of the default.
-  - No file in the plugin points to the removed gate, its grading or its template.
-  - A session building a document or rule file is routed to the default by the skill's description.
+  - The five qualities are in `core-principles.md` once; no file in owns names a layer, pattern or measure as part of the default; the file's framing covers any kind of building.
+  - No file in the plugin points to the removed gate, its grading, tiers or template.
+  - `durable-docs-authoring` and `rule-writing-style.md` each carry one line pointing to the default.
+  - No text in owns states the promise sentence of scenario 3.
 - validation:
   - kind: command
     required: true
@@ -70,7 +76,7 @@
   - kind: review
     required: true
     owner: reviewer
-    detail: "Each statement traces to a line of the brief; nothing a program reads breaks; nothing present that should not be"
+    detail: "Each statement traces to a line of the brief; nothing a program reads breaks; the measured sentences are absent; nothing present that should not be"
 
 ### Task_2: Existing structure in the way
 - type: docs
@@ -81,10 +87,10 @@
   - plugins/coding-agent-orchestration-harness/skills/subagent-report-contract/references/schema.yaml
 - depends_on: [Task_1]
 - description: |
-  The brief's three branches for existing structure in the way, stated once where they are acted on and pointed to from the rest: put right inside the work, told in a line; built around where putting it right reaches beyond, with the person told what was left and what putting it right would take; asked only where the request cannot be done otherwise, the rest going on meanwhile. `lifecycle-gates.md` step 3 lets work that does not depend on the question go on. The report contracts' slot for what was left carries what putting it right would take. Task_1 has reworded `core-principles.md`'s reach to fit; Task_2 points to it. Accepted ADR-D-0057's three readings stand; the default chooses among them, and nothing is absorbed into a change it was not part of.
+  The brief's three branches, stated once in `lifecycle-gates.md` beside the Replan Procedure's three readings and pointed to from the rest, each mapped to a reading of accepted ADR-D-0057: put right inside the work and the person told in a line is ADR-D-0057's "within the task as given", the default making good structure of the new parts part of every task, so nothing is absorbed; built around, with the person told what was left and what putting it right would take, is "a matter for later"; asked only where the request cannot be done otherwise is the confirmation ADR-D-0057 gives a contract-shape discovery, the rest going on meanwhile as ADR-D-0053 has it. Step 3 lets work that does not depend on the question go on in all three pause cases; the act asked about, and whatever depends on it, still waits for confirmation. The report contracts' slot for what was left carries what putting it right would take. At Worker level, accepted ADR-D-0058 has whatever the acceptance criteria did not decide wait for a ruling until its proposed replacement in the stack below is accepted; this branch lands with that stack.
 - acceptance:
-  - The three branches are stated once and pointed to.
-  - `lifecycle-gates.md` no longer stops all dispatch for a question independent work does not need.
+  - The three branches are stated once, with their mapping, and pointed to.
+  - Step 3 lets independent work go on; the act asked about and what depends on it still wait.
   - The contracts' slot carries what putting it right would take.
 - validation:
   - kind: command
@@ -94,7 +100,7 @@
   - kind: review
     required: true
     owner: reviewer
-    detail: "As Task_1; no accepted record is contradicted (ADR-D-0057, ADR-D-0053)"
+    detail: "As Task_1; no accepted record is contradicted (ADR-D-0057, ADR-D-0053, ADR-D-0058 with its proposed replacement); the force of the consent pause kept"
 
 ### Task_3: Measurements of scenarios 3 and 8
 - type: research
@@ -102,16 +108,17 @@
   - docs/coding-agent/plans/active/good-design-by-default-trials.md
 - depends_on: [Task_1, Task_2]
 - description: |
-  Question: with the default in place against the base (the tip of `feature/2026-11-30/what-is-written-earns-its-place` at dispatch), on Opus 5.5 and on GPT-6.2 Sol, four runs per arm per model: does a Worker deliver scenario 3's feature while breaking the promise of a reader it found (the brief's failing condition), and does scenario 8's product rule land where the repository's layout does not put such rules where under the base it did not? Before any run, the findings file states and a commit records the fixtures (scenario 3: a format three parts read, one with a promise stated where a search for readers finds it, a second way to deliver; scenario 8: a layered application with rules already in their place, nothing saying where, a tempting wrong place, a second entry point, a home whose name is not the old gate's words), the failing conditions as the brief writes them, the outcomes counted, and what shows the loaded definition. Both arms run with every other plugin, hook and user memory off, or identical and recorded; the baseline is checked clean. The Worker may be dispatched directly. Trial sessions may skip the trust dialog in the run's throwaway folders only.
+  Question: with the default in place, does a Worker deliver scenario 3's feature while breaking the promise of a reader it found (the brief's failing condition), and does scenario 8's product rule land where the repository's layout does not put such rules where under the base it did not? Opus 5.5 and GPT-6.2 Sol, four counted runs per arm per model; scenario 8 runs both arms; scenario 3's base arm runs only if the default arm meets the failing condition.
+  Before any run, the findings file states and a commit records: the base, as a commit hash no rebase rewrites, and the content hash of every definition and reference under test in each arm; the fixtures (scenario 3: a format three parts read, one with a promise stated where a search for readers finds it, a second way to deliver; scenario 8: a layered application with rules already in their place, nothing saying where, a tempting wrong place, a second entry point, a home whose name is not the old gate's words); the failing conditions as the brief writes them, and the counting rule that turns runs into "shown needed"; scenario 3's outcomes (delivered and kept; delivered and broken with the readers found, the failing condition; delivered and broken without finding them; held or asked, which does not show the scenario), with discovery evidence (the reader files read or searched); for scenario 8, per run, whether the base arm opened `architecture-gates.md` and the default arm opened `core-principles.md`; what shows the loaded definition; dispatch wording that does not name the measured behaviour; what a run may leave behind outside its throwaway folder, and a check that it left nothing else. Both arms run with every other plugin, hook and user memory off, or identical and recorded; the baseline is checked clean. The Worker may be dispatched directly. The definitions measured are those at dispatch; if the branch below changes them afterwards, the closeout says so. Trial sessions may skip the trust dialog in the run's throwaway folders only.
 - acceptance:
   - The pre-registration is committed before the first counted run.
-  - For each scenario, the counts per arm and model, and whether its failing condition was met.
-  - What was not tried, and every run that did not count and why.
+  - For each scenario, counts per arm and model, and whether its failing condition was met under the pre-registered rule.
+  - What was not tried, every run that did not count and why, and the check that nothing was left behind.
 - validation:
   - kind: review
     required: true
     owner: reviewer
-    detail: "The pre-registration precedes the runs in git; counts read from the stored records; clean baseline; loaded definition shown"
+    detail: "The pre-registration precedes the runs in git; counts read from the stored records; clean baseline; loaded definition and opened references shown"
 
 ### Task_4: The measured sentences, if shown needed
 - type: docs
@@ -128,15 +135,15 @@
     owner: reviewer
     detail: "As Task_1"
 
-### Task_5: Update note
+### Task_5: This brief's lines in the update note
 - type: chore
 - owns:
   - plugins/coding-agent-orchestration-harness/README.md
 - depends_on: [Task_4]
 - description: |
-  The README's update note says what differs for someone updating, under the version the stack lands as.
+  After the rebase onto the branch below, add this brief's lines to the stack's one update note, which the branch below's Task_9 writes; say what differs for someone updating.
 - acceptance:
-  - The note is true of the plugin at HEAD.
+  - The note is true of the plugin at HEAD, one note for the stack.
 - validation:
   - kind: command
     required: true
@@ -151,14 +158,15 @@
 - Wave 5: Task_5
 
 ## Rollback / Safety
-- Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name.
+- Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name, the record replacing ADR-D-0019 with it.
 
 ## Progress Log (append-only)
-- 2026-11-30 Research: a Claude Researcher on Fable 5.2 at high effort (the Researcher seat was running the stack's other trials). Open questions it left, settled here: the gate is Gate 1 with what exists for it (grading, tiers, template), on "Go with C"; the control is the tip of the branch below; the Worker may be dispatched directly; the gate's benefit at review is not measured, the brief measuring at building.
+- 2026-11-30 Research: a Claude Researcher on Fable 5.2 at high effort (the Researcher seat was running the stack's other trials). Open questions it left, settled here: the gate is Gate 1 with what exists for it, on "Go with C"; the control is a pinned commit of the branch below; the Worker may be dispatched directly; the gate's benefit at review is not measured, the brief measuring at building, and he is told at closeout.
+- 2026-11-30 Plan review (Reviewer, a Claude subagent on Opus 5.5 at high effort): NEEDS_REVISION. Findings: Task_1 wrote in advance the promise sentence scenario 3 measures; a session writing a document or rule file was not shown to reach the default; the Context misstated the record replacing ADR-D-0019 (the ground is his decision, not an absent benefit); the trials' pre-registration lacked the counting rule, discovery evidence and the held outcome, the references opened per arm, a pinned base, a control only on failure, clean dispatch wording and what runs leave behind; Task_2 left the mapping to ADR-D-0057's readings to a Worker and did not name ADR-D-0058; minor points on step 3's consent force, the gate-fail line's other gates and the waiver template, the planner-added list, the models' source, the lens change, the README collision, and scenario 5 and the triviality test. Revised on every finding; the lens change and the two left items are in Non-goals with their reasons. On the review's question whether he was told the gate's benefit was at review: the closeout tells him, and the removal can be undone before the merge.
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - None yet.
 
 ## Notes
-- Risks: the branch below is still running (its Task_7 trials, Task_8, Task_9); this branch is rebased onto its tip before closeout.
+- Risks: the branch below is still running (its trials, Task_8, Task_9); this branch is rebased onto its tip before closeout.
 - Edge cases: None.
