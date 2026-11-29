@@ -155,5 +155,5 @@ H) Rule Suite / Rule Freshness Observations (ONLY if Orchestrator requested rule
 - Suggested operation: full_bootstrap | schema_migration | targeted_refresh | repair | none
 - Confidence:
 
-Do not edit bundled harness skills, references, agents, validators, or plugin files during ordinary target-repository research. A defect of the harness that the research shows is reported as a lesson candidate (G).
+By default, do not edit bundled harness skills, references, agents, validators, or plugin files during ordinary target-repository research. Where the dispatch carries the explicit decision of the person directing the work that one is to be edited, you may advise against it in your report, then make the edit; do not refuse. A defect of the harness that the research shows is reported as a lesson candidate (G).
 """

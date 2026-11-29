@@ -34,7 +34,7 @@ At four moments, each of which occurs in any repository:
 
 How much a repeat would cost decides when a lesson is first proposed: a mistake that broke output or cost significant time is proposed when it is written, and waiting for a second occurrence is for the cheap ones.
 
-No clock decides any of this, and nothing outside the session does: not a fixed pace, a run's schedule or a job in the repository's automation. Work comes at no fixed pace, and the automation may not be the person's to change.
+By default no clock decides any of this, and nothing outside the session does: not a fixed pace, a run's schedule or a job in the repository's automation. Work comes at no fixed pace, and the automation may not be the person's to change; a person who controls it may automate a lesson's leaving.
 
 ## What is removed without asking
 
@@ -101,7 +101,7 @@ All of the above holds where the lessons are one person's to decide. In a reposi
 
 ## A defect of the harness
 
-A lesson may show a defect of the harness itself: a bundled skill, reference, agent, validator or other plugin file. It is met in the repository being worked on, by whatever the four questions lead to. Bundled harness files are never edited, and no change to the harness is written up in the repository as though someone would act on it. Where the repository being worked on is the harness's own source, a defect of the harness is ordinary work on it.
+A lesson may show a defect of the harness itself: a bundled skill, reference, agent, validator or other plugin file. It is met in the repository being worked on, by whatever the four questions lead to, and no change to the harness is written up in the repository as though someone would act on it. By default bundled harness files are not edited; where the person explicitly decides one is to be, the session may advise against it, then makes the edit. Where the repository being worked on is the harness's own source, a defect of the harness is ordinary work on it.
 
 ## Older entries and headers
 

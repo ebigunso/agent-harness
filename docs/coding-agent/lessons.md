@@ -56,15 +56,6 @@ A repeat would cost: a review round each time, and, where the review misses it, 
 Seen again: 2026-11-24, twice in each of two runs on the same day, as told above.
 Proposal: one sentence for `docs/coding-agent/rules/orchestrator.md`, under Repo-Specific Orchestrator Policies: "A ruling on what a decision record, the record standard or a brief holds or requires quotes the line it rests on, read at the time of the ruling." What it is for: a ruling from memory has put wrong content into proposed records four times. What would let it go: the review of records finding no ruling of this kind wrong over several units.
 
-## 2026-11-24 — Write `<working tree>` for a path of the machine in anything logged, and sweep every commit to be pushed, not only the tip
-
-When: logging a dispatch text or a command in a plan, a run record or a findings file; and before the first push of a branch
-Waits for: the person's answer, asked 2026-11-24
-What happened: the value audit's fixed dispatch template was filled with the absolute path of a sibling working tree, since the Auditor does not start in that tree, and the plan logs each dispatch text verbatim; the path carries the name of the machine's user. It was committed in seven local commits of the branch for pull request 113 and in the commits of this run's branch. The Orchestrator replaced it at the tip only; the review of the closeout commit found the earlier commits still held it, and the branch, local only, was squashed to one commit with the same tree before its first push. Kind of cause: knew and did not apply it, in part: the plugin's git workflow already has a privacy sweep for machine paths before pushing documentation-heavy changes (`git-workflow/references/pre-commit-gate.md`), and it was run on the tip's diff; that it must cover each commit to be pushed, and that a logged dispatch text is where such a path enters, is not said there. Evidence: the completed plan `decision-records-at-intent-altitude-counsel-area-plan.md`, its last Progress Log entry; pull request 113 as one commit.
-A repeat would cost: a personal name published in the history of a public branch, which a later fix cannot take back.
-Seen again: no
-Proposal: one sentence for `docs/coding-agent/rules/orchestrator.md`, under Repo-Specific Integration / Git Policy: "A path of the machine in a logged dispatch text or command is written `<working tree>`, and before a branch's first push the privacy sweep is run on every commit to be pushed." What it is for: the sweep on the tip passed while seven commits held the path. What would let it go: the dispatch template taking a path relative to a named tree, or the sweep in the plugin's git workflow saying each commit.
-
 ## 2026-04-26 - Keep Skill Content Version Agnostic  [tags: skill-maintenance, assumptions]
 
 Context:

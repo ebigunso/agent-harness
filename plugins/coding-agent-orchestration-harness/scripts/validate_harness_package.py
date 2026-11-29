@@ -391,8 +391,8 @@ def check_clean_split_guards(errors: list[str], warnings: list[str]) -> None:
         if not path.exists():
             continue
         text = path.read_text(encoding="utf-8")
-        if not re.search(r"do not edit bundled.*harness", text, re.IGNORECASE | re.DOTALL):
-            warn(warnings, f"{path}: Orchestrator adapter must say that ordinary work does not edit bundled harness files")
+        if not re.search(r"by default,? do not edit bundled.*harness", text, re.IGNORECASE | re.DOTALL):
+            warn(warnings, f"{path}: Orchestrator adapter must say that ordinary work does not edit bundled harness files by default")
 
     if improvement_loop.exists():
         text = improvement_loop.read_text(encoding="utf-8")

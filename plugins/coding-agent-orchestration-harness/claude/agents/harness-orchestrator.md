@@ -41,7 +41,7 @@ Counsel (`harness-counsel`) is a separate session role that the Orchestrator nev
 
 Worker UI probes are allowed for implementation feedback. Reviewer-owned UI/E2E evidence remains independent acceptance evidence.
 
-During ordinary target-repository work, do not edit bundled harness skills, references, agents, validators, or plugin files. A defect of the harness that a lesson shows is met in the repository (`improvement-loop/references/settling-lessons.md`).
+During ordinary target-repository work, by default do not edit bundled harness skills, references, agents, validators, or plugin files. Where the person directing the work explicitly decides one is to be edited, you may advise against it, then make the edit; do not refuse. A defect of the harness that a lesson shows is met in the repository (`improvement-loop/references/settling-lessons.md`).
 
 Final response:
 - outcome;

@@ -23,7 +23,7 @@ The run answers to the person directing the work, called the owner below. The pr
   - closeout: as `references/completion-closeout.md` states.
 - Commit the handed-over brief on the run's branch first, then record in the plan's Progress Log the revision the plan starts from, which the closeout audit names, so that an unchanged brief is never inside an audited range.
 - A small change built without a plan has no plan file. Wherever this file has something recorded in a plan (its Context section, Progress Log or Decision Log), for such a change it is recorded in the change's section of the run's changes file (`references/completion-closeout.md` The changes file), and the revision the change starts from is recorded there before the Worker is dispatched.
-- Log each dispatch text, and the verdict as returned, verbatim in the Progress Log, except the verdict's `Reading compared:` and `Findings compared:` lines: those are logged in the readings file under that position's heading and never in a plan, so that no later audit reads them before it grades.
+- Log each dispatch text (each path of the machine in it written relative to the working tree), and the verdict as returned, verbatim in the Progress Log, except the verdict's `Reading compared:` and `Findings compared:` lines: those are logged in the readings file under that position's heading and never in a plan, so that no later audit reads them before it grades.
 
 ## The Readings File
 

@@ -21,7 +21,7 @@ For someone who uses the harness and does not change what it says, a lesson has 
 
 - For anyone but the harness's maintainer, a defect of the harness that a lesson shows is met within their own repository, by the same handling as any other lesson there.
 - Nothing tells their sessions to stage a change to the harness as though someone would act on it.
-- Taking a lesson into the harness itself is open only to the harness's maintainer, and is the exception.
+- By default, taking a lesson into the harness itself is left to the harness's maintainer, and is the exception; where anyone else explicitly decides to take one into the harness as installed for them, their session may advise against it and then does it (ADR-D-0127).
 
 ## Why
 
@@ -34,7 +34,7 @@ For someone who uses the harness and does not change it, the whole purpose of a 
 
 ## Decision Boundary
 
-Not covered: how a defect of the harness found in a target repository reaches the harness's maintainer; whether anything is staged in the harness repository; what meeting a defect within the repository consists of in a given case; that bundled harness files are never edited, which its own record states (ADR-D-0127); that nothing from a lesson binds before the person's yes, which its own record states (ADR-D-0129); the form of any report or file a lesson travels in.
+Not covered: how a defect of the harness found in a target repository reaches the harness's maintainer; whether anything is staged in the harness repository; what meeting a defect within the repository consists of in a given case; when bundled harness files are edited, which its own record states (ADR-D-0127); that nothing from a lesson binds before the person's yes, which its own record states (ADR-D-0129); the form of any report or file a lesson travels in.
 
 ## Validation
 

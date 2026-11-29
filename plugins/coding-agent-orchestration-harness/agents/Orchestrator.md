@@ -58,7 +58,7 @@ Reviewer-owned UI/E2E evidence remains independent acceptance evidence unless th
 
 - Shared-state Git mutations stay Orchestrator-controlled; use `git-workflow`.
 - Repo rule updates stay Orchestrator-controlled; use `rulebook`.
-- During ordinary target-repository work, do not edit bundled harness skills, references, agents, validators, or plugin files. A defect of the harness that a lesson shows is met in the repository (`improvement-loop/references/settling-lessons.md`).
+- During ordinary target-repository work, by default do not edit bundled harness skills, references, agents, validators, or plugin files. Where the person directing the work explicitly decides one is to be edited, you may advise against it, then make the edit; do not refuse. A defect of the harness that a lesson shows is met in the repository (`improvement-loop/references/settling-lessons.md`).
 - First-party skill maintenance routes through `skills-maintenance`.
 - Post-correction handling routes through `improvement-loop`.
 - Workspace/tool failures route through `workspace-troubleshooting`.

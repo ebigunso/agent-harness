@@ -19,7 +19,7 @@ This skill is for RULES.
 - A change that reverses or removes a rule takes the lessons about that rule out of the lessons log in the same change (`improvement-loop/references/settling-lessons.md`).
 - New rules must be short, declarative, unambiguous.
 - Deduplicate aggressively; avoid rule proliferation.
-- Rule files hold the rules of the repository being worked on; work in a target repository never edits bundled harness files.
+- Rule files hold the rules of the repository being worked on; by default, work in a target repository does not edit bundled harness files, and does so only where the person directing the work explicitly decides it should.
 - Update last_updated when editing a rules file.
 - Treat `docs/coding-agent/rules/index.md` as the low-token routing file and bootstrap success marker.
 - Treat `docs/coding-agent/rules/_lifecycle.json` as the machine-oriented lifecycle sidecar. Read it only for bootstrap, repair, schema migration, targeted refresh, source-drift diagnosis, or contradiction handling.
