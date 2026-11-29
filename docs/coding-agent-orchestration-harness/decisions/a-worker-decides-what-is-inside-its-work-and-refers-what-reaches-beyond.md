@@ -47,4 +47,4 @@ The decision is broken where a Worker waits for a ruling on what is inside its w
 
 ## More Information
 
-Replaces ADR-D-0058 in full. Source of intent: the brief "What is written earns its place", its amendment "What a Worker is told". Related: ADR-D-0057. Related: ADR-D-0004 (Worker probes and Reviewer evidence).
+Replaces ADR-D-0058 in full. Source of intent: the brief "What is written earns its place", its amendment "What a Worker is told". Related: ADR-D-0057; ADR-D-0004 (Worker probes and Reviewer evidence).
