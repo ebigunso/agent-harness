@@ -7,6 +7,8 @@ Keep it readable. Prefer short bullets and links over long narratives.
 
 Never hard-wrap prose mid-sentence in committed plan/doc files — keep one sentence, paragraph, or list item per line.
 
+Every section stays. A section, or a labelled line within one, with nothing to say reads `None` and is not filled for the sake of filling, so that its reader can tell a judgement from a slip.
+
 ---
 
 # Plan: <Title>
@@ -46,11 +48,6 @@ Never hard-wrap prose mid-sentence in committed plan/doc files — keep one sent
 - Related files/areas:
 - Existing patterns or references:
 - Design record consulted and deviations from its acceptance:
-
-## Open Questions (max 3)
-- Q1:
-- Q2:
-- Q3:
 
 ## Assumptions
 - A1: <claim> — source: <file:line | design record path | unverified: why it is unresolved; needs <decision or evidence>, from <Task_N or whom>; dependent tasks conditional on it or awaiting replanning>
@@ -120,8 +117,9 @@ Interpretation:
 - Wave 2 (parallel): [Task_2]
 - Wave 3 (parallel): [Task_3]
 
-## E2E / Visual Validation Spec (optional; required if UI impacted)
+## E2E / Visual Validation Spec (required if UI impacted)
 
+- (where no one looks at a screen, the section reads:) `- None`
 - provider:
 - artifact_root:
 - base_url:
@@ -154,5 +152,5 @@ Append-only editing rule (applies to both logs below): when appending an entry, 
   - Record proposed: <path or none; acceptance state> (per `durable-docs-authoring/references/adr.md`)
 
 ## Notes
-- Risks:
-- Edge cases:
+- Risks: <risks, or `None`>
+- Edge cases: <edge cases, or `None`>

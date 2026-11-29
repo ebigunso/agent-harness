@@ -1,7 +1,7 @@
 # Prompt Snippets (Concise)
 
 These are text snippets to adapt into your agent/runSubagent wrapper.
-Keep them single-scope.
+Keep them single-scope, and adapt them as `dispatch-checklists.md` (Every dispatch) states.
 
 ## Researcher snippet (validation mapping focus)
 
@@ -15,7 +15,7 @@ Context / Rationale (optional; only what steers decisions):
 Deliverables:
 - Validation / CI Notes (commands + workflows)
 - Plan-Fill Inputs: validation items for each Task_X (kind/required/owner/detail)
-- If uncertain, list up to 5 open questions.
+- Open questions a check within reach could not settle, up to 5, or none.
 
 Rules:
 - Read docs/coding-agent/rules/common.md and orchestrator.md if present.
@@ -77,7 +77,7 @@ Procedure:
 - Report a plan that is unacceptably long. When the run is under value-level operation, weigh that between a plan's draft and its close a value audit runs only on a revision of the plan.
 
 Deliverables:
-- Each finding names the fact, record, or reference it contradicts.
+- Each finding names the fact, record, or reference it contradicts. What the plan has that it should not is a finding with the same standing as what it lacks; a finding that asks for an addition names the case that arises, and without one nothing is added.
 - Your verdict is advisory to the Orchestrator. Question the decomposition given; do not rewrite the plan.
 
 ## Reviewer snippet (ADR review)
@@ -100,7 +100,7 @@ Review <record> against `durable-docs-authoring/references/adr.md`:
 ## Reviewer snippet (E2E/visual gate)
 
 Scope:
-- Review this wave only. Validate acceptance criteria and REQUIRED validation evidence.
+- Review this wave only. Validate acceptance criteria and REQUIRED validation evidence, and weigh what the wave has that it should not with the same standing as what it lacks.
 
 Context / Rationale (optional; only what steers decisions):
 - <why certain issues are high-risk>
@@ -134,7 +134,7 @@ Scope:
 Deliverables:
 - Applicable latent-risk findings only.
 - File:line evidence for each finding.
-- Missing regression test shape for each risky behavior, when applicable.
+- For each risky behavior, the regression test shape that is missing, and each guard, fallback or test present for a case that does not arise. A finding that asks for an addition names when its case arises; without one nothing is added.
 
 Rules:
 - Do not print the full checklist.

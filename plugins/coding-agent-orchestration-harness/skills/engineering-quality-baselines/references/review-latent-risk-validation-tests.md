@@ -10,7 +10,7 @@ Read when invalid values may be constructible, validation is delayed until use, 
 - Do not rely only on validation at distant use sites when invalid state can leak elsewhere.
 
 2. Test coverage of risk, not lines
-For each risky behavior, require a regression test that would fail for the exact class of bug discussed.
+For each risky behavior whose case arises, require a regression test that would fail for the exact class of bug discussed, where no existing test already would.
 
 Common risk tests:
 - persistence across reopen/reload
@@ -36,4 +36,4 @@ Every claim of "strict", "fail-closed", "exhaustive", or "validated" behavior ne
 
 ## Output
 
-For each serious issue, name the missing regression test shape.
+For each serious issue, name the missing regression test shape and the case that arises it covers.

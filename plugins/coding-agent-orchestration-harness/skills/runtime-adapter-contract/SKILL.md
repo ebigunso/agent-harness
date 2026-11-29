@@ -19,12 +19,12 @@ Runtime adapters include:
 ## Core rules (always apply)
 
 - Shared policy remains canonical in shared skills and references.
-- Enforcement-critical role workflow and output contracts are intentionally replicated across Copilot agent instructions, Claude subagent system prompts, and Codex `developer_instructions`.
-- This replication is deliberate because runtime instruction blocks enforce role boundaries more reliably than thread-level skill reads alone.
-- When shared replicated text changes in one adapter, update all runtime copies and diff their instruction bodies to confirm sync outside intentional runtime-specific blocks. Researcher, Worker, Reviewer and Auditor each have three copies. Counsel has two copies, the Copilot and Claude agents, and no Codex copy.
+- An agent definition is read by every dispatch of its role in every repository, so it carries what that reader needs and no more: who the role serves and what it is for; pointers to the role's home and to the sources it acts from; what the harness does by default, stated as a default; and the hard lines, kept where something cannot be undone, where the person's consent is at stake, where a program reads the exact words, or where it has been shown that the model does not do the thing unaided. A line for a case that arises in few repositories is not among them.
+- A role's workflow, procedure and formats stay in its home. A definition may carry a bounded copy of a role's contract where a runtime needs it to hold the role there, and is not required to. A report form whose only home is the definition, as the Researcher's are, stays in it.
+- The copies of one role say the same thing. When one changes, update every runtime copy and diff their instruction bodies to confirm they agree outside runtime-specific lines. Researcher, Worker, Reviewer and Auditor each have three copies. The Orchestrator and Counsel each have two, the Copilot and Claude agents, and no Codex copy.
 - Runtime mechanics, tool names, connector policy, and platform-specific loading details may diverge.
 - Keep role physical names mapped in `skills/orchestration-harness/references/runtime-role-map.md`.
-- Keep the Codex `AGENTS.md` snippet free of workflow text; inert role-template `developer_instructions` may carry the replicated role contract.
+- Keep the Codex `AGENTS.md` snippet free of workflow text; a role template's `developer_instructions` is that role's definition in Codex.
 - Tool permissions should match role boundaries but may vary by runtime.
 
 ## Progressive disclosure (read only what you need)
