@@ -17,6 +17,7 @@
 - A form keeps its sections, a section with nothing says so in a word, and the plan template's Open Questions is taken out; no request for caveats on every report is left in the plugin.
 - Proposed records replacing ADR-D-0019 and ADR-D-0058 reach him by name; both stay as they are until he accepts, and on his acceptance each is retired in one step before the merge.
 - The lesson of 2026-11-24 on rulings leaves the log with this change.
+- He is told at closeout the result of each measured left-out, whether or not its sentence went in.
 - `common.md` line 36 (role contracts replicated in every definition) is brought in line by the Orchestrator at integration, a rule file being the Orchestrator's.
 - Scenarios 1, 2, 4, 5, 8, 13, 14 and 15 are shown in a repository that is not this one, the rewritten text against the branch's base on the same request, 13 to 15 on both Worker models; the two measured left-outs are measured; where one cannot be shown the closeout says so plainly.
 
@@ -189,10 +190,10 @@
   - docs/coding-agent/lessons.md
 - depends_on: []
 - description: |
-  `durable-docs-authoring` carries the brief's "How text that binds is written" for every binding text it covers, and `plan-format` points to it for a plan's requirements. The plan template keeps its sections, each empty one said in a word, and loses Open Questions (none in 20 of 20); its Notes stop prompting "Risks:" and "Edge cases:"; the E2E spec stays conditional. The final-response contract and the Worker report contract carry the slot where a limitation a quick check could not settle is reported, pointing to `core-principles.md` for the rule (Task_4), and ask for caveats on no report; the report contract's design alerts ("act only after the Orchestrator rules") are brought in line with the amendment's Worker line, a design alert being what reaches beyond the work; "omit when none" becomes a word saying none; no report or final-response section is removed. Propose two records, each named by its subject with no number (adr.md: the number is taken at merge): one replacing ADR-D-0019 on the brief's "What is kept", one replacing ADR-D-0058 on the amendment's Worker line; ADR-D-0019, ADR-D-0058 and every accepted record untouched. If the admission test fails for the first, the brief still has ADR-D-0019 retired, with an acceptance ask. Remove the lesson of 2026-11-24 on rulings from `docs/coding-agent/lessons.md`.
+  `durable-docs-authoring` carries the brief's "How text that binds is written" for every binding text it covers, and `plan-format` points to it for a plan's requirements. The plan template keeps its sections, each empty one said in a word, and loses Open Questions (none in 20 of 20); its Notes keep their "Risks:" and "Edge cases:" lines, each written as none in a word when there is none (the brief's scenario 11); the E2E spec stays conditional. The final-response contract and the Worker report contract carry the slot where a limitation a quick check could not settle is reported, pointing to `core-principles.md` for the rule (Task_4), and ask for caveats on no report; the report contract's design alerts ("act only after the Orchestrator rules") are brought in line with the amendment's Worker line, a design alert being what reaches beyond the work; "omit when none" becomes a word saying none; no report or final-response section is removed. Propose two records, each named by its subject with no number (adr.md: the number is taken at merge): one replacing ADR-D-0019 on the brief's "What is kept", one replacing ADR-D-0058 on the amendment's Worker line; ADR-D-0019, ADR-D-0058 and every accepted record untouched. If the admission test fails for the first, the brief still has ADR-D-0019 retired, with an acceptance ask. Remove the lesson of 2026-11-24 on rulings from `docs/coding-agent/lessons.md`.
 - acceptance:
   - The binding-text statement is in `durable-docs-authoring` once.
-  - The template has no Open Questions and no Risks or Edge-cases prompts; each section says how an empty one is written; valid fixtures pass; schema keys unchanged.
+  - The template has no Open Questions; its Risks and Edge-cases lines stay; each section says how an empty one is written; valid fixtures pass; schema keys unchanged.
   - Neither contract asks for caveats on every report; the design alerts agree with the amendment's Worker line; `plan-format` points to `durable-docs-authoring` for a plan's requirements.
   - Two proposed records named by subject; no accepted record changed.
   - The lesson entry on rulings is gone; no other entry changes.
@@ -302,6 +303,14 @@
   - Trigger / new insight: the plan review.
   - User approval: no; the records go to him by name
   - Record proposed: two, in Task_6
+- 2026-11-30 Decision: trial sessions may skip the workspace trust dialog in the throwaway folders the run creates and deletes, for this run's trials only, and nothing goes into durable rules. His answer, relayed by Counsel at 2026-11-29T21:02:32Z (his calendar 2026-11-30), quoted: "It can make an exception to that just for the trials in the throwaway folders, for this one time. Nothing goes into durable rules." He was shown two experiences side by side, the dialog skipped there and nothing else skipped, or the dialog not skipped, with the common rule "No relay is used in a mode that skips a runtime's safety checks." and that the question holds every trial of the three briefs.
+  - Trigger / new insight: the plan-draft audit graded the item `ask-now` for want of his answer recorded against it.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
+- 2026-11-30 Decision: the plan template's Notes keep their Risks and Edge-cases lines, each said as none in a word when there is none. The first draft took them out on the plan review's suggestion; the plan-draft audit held it (`ask-now`): the brief takes a section out only where it has nothing to say in most cases, and scenario 11 keeps a risks section that says none. A line the Orchestrator added without support is dropped and the audit dispatched again.
+  - Trigger / new insight: the plan-draft audit.
+  - User approval: not needed; the plan now follows the brief
+  - Record proposed: none
 
 ## Notes
 - None.
