@@ -1,8 +1,8 @@
-# Plan: What is written earns its place: the agent definitions, the forms, and what is kept
+# Plan: What is written earns its place: the agent definitions, where each statement is read, and what is kept
 
 - status: draft
 - generated: 2026-11-30
-- last_updated: 2026-11-30
+- last_updated: 2026-11-30 (revised on the plan review)
 - work_type: mixed
 
 ## Goal
@@ -10,46 +10,49 @@
 
 ## Definition of Done
 - The package validators and smoke tests pass (`docs/coding-agent/rules/common.md`, Repository-Specific Validation Commands).
-- Every agent definition, in every runtime, says who the role serves, what it is for, and only the hard lines of the brief's four kinds; the closeout lists each hard line left with its kind.
-- The Worker's definition carries the line and the one sentence the amendment gives; the Reviewer's weighs what is present; a Worker's noticed limitation goes in its report.
-- An assignment says what the dispatcher knows and the Worker could not find, points at a source and does not restate it, and asks for no act that waits on someone's decision.
-- Where a noticed limitation goes, what makes a guard worth having, how binding text is written, who weighs what is present and what is kept are each stated once in the plugin, where the session acting on them reads.
-- A form keeps its sections; a section with nothing says so in a word; a section that has nothing in most cases is taken out of its form.
-- A proposed record replacing ADR-D-0019 reaches him by name; ADR-D-0019 stays as it is until he accepts it.
+- Every agent definition, in every runtime, says who the role serves, what it is for, pointers, and only the hard lines of the brief's four kinds. The closeout lists each hard line left with its kind, and what went from each definition (brief: "Otherwise it goes, and the person is told").
+- The Worker's definition carries the line and the one sentence the amendment gives; the Reviewer's weighs what is present; what a Worker notices goes in its report.
+- An assignment says what the dispatcher knows and the Worker could not find, points at a source and does not restate it, and asks for no act that waits on someone's decision; a view asked of another model asks what to cut as well.
+- Each statement of the brief is in the place the session acting on it already reads (Design); "What is kept" is stated in the record that replaces ADR-D-0019 and not in consumer-facing text.
+- A form keeps its sections, a section with nothing says so in a word, and the plan template's Open Questions is taken out; no request for caveats on every report is left in the plugin.
+- Proposed records replacing ADR-D-0019 and ADR-D-0058 reach him by name; both stay as they are until he accepts, and on his acceptance each is retired in one step before the merge.
 - The lesson of 2026-11-24 on rulings leaves the log with this change.
-- Scenarios 1, 2, 4, 5, 8, 13, 14 and 15 are shown in a repository that is not this one, the rewritten definitions against the present ones on the same request, on both models his Worker role runs on where the brief says so; the two measured left-outs are measured; where one cannot be shown the closeout says so plainly.
+- Scenarios 1, 2, 4, 5, 8, 13, 14 and 15 are shown in a repository that is not this one, the rewritten text against the branch's base on the same request, 13 to 15 on both Worker models; the two measured left-outs are measured; where one cannot be shown the closeout says so plainly.
 
 ## Planner-added requirements
-- The plugin's version goes to the next minor and its README's update note says what differs: the brief changes what a session in every repository does, and someone updating learns it there. (Product philosophy §3: "The telling is not optional".)
-- Strings a program reads in a definition stay (the Reviewer's pointer `docs/coding-agent/rules/reviewer.md`, the Orchestrator's "by default, do not edit bundled ... harness"), or the program changes with them in the same task: the brief keeps a hard line where "a program reads the exact words".
-- The trials record which definition each dispatched role loaded: the brief's pass condition asks it, and the earlier run's trials showed no dispatch at all in 90 streams (Researcher's report of 2026-11-30, kept outside the repository).
+- The plugin's version goes to the next minor and its README's update note says what differs: the brief changes what a session in every repository does, and someone updating learns it there (product philosophy §3: "The telling is not optional").
+- Strings a program reads stay as they are in every file a task owns: the Reviewer's pointer `docs/coding-agent/rules/reviewer.md`; the Orchestrator's "by default, do not edit bundled ... harness"; the latent-risk snippet's heading and terms (`validate_harness_package.py` 315-335); the `review-latent-risk.md` file names (279-291); the report audiences (246-274); the Orchestrator heading count (193-207). A task that finds one in its way raises it; no task owns the validator. The brief keeps a hard line where "a program reads the exact words".
+- A record replacing ADR-D-0058 is proposed: the amendment's line has a Worker decide and do what is inside its work and can be undone and say what it did, where ADR-D-0058 limits it to what the acceptance criteria decided and rejects acting first and reporting after; an accepted record governs until one replacing it is accepted (`durable-docs-authoring/references/adr.md`).
+- `runtime-adapter-contract` and `common.md` line 36 stop requiring role output contracts replicated in every definition: the brief has definitions say who, what for, pointers and hard lines; ADR-D-0104 allows a bounded copy and does not require it.
 
 ## Scope / Non-goals
-- In scope: the agent definitions of all three runtimes; `subagent-strategy` (assignments, views from another model); the review rubric of `engineering-quality-baselines`; the forms (`plan-format` template and validator, `subagent-report-contract`, `final-response-contract.md`); where the brief's statements are stated once (see Design); the record replacing ADR-D-0019 and the plugin text that applies ADR-D-0019's invariant; the lesson leaving; version and README; the trials.
-- Non-goals: a sweep of every skill (the brief: "brought in line as they are touched"); the structure of what is newly built (the brief `good-design-by-default`); how doubt is stated in conversation beyond the quick check first; any rule against limitation clauses or a count of them; ADR-D-0019's acceptance or retirement, which is his.
+- In scope: the agent definitions of all three runtimes; `runtime-adapter-contract`; `engineering-quality-baselines` (guards, review, the quality routing note); `subagent-strategy` and `orchestration-harness/references/dispatch-guidance.md` (assignments, views from another model); `durable-docs-authoring` (binding text); the forms (`plan-format`, `subagent-report-contract`, `final-response-contract.md`); the two replacing records and their retirement on acceptance; the lesson leaving; version and README; the trials.
+- Non-goals: a sweep of every skill (brief: "brought in line as they are touched"); the structure of what is newly built (brief `good-design-by-default`); how doubt is stated in conversation beyond the quick check first; any rule against limitation clauses or a count of them.
 
 ## Design
-- Chosen: rewrite each agent definition from its purpose (who it serves, what it is for, the hard lines of the four kinds, pointers), keeping only what passes the brief's test, and state the brief's statements on guards and binding text once, in the place a session reads when it writes or reviews (a reference of `orchestration-harness`, pointed to from the definitions and the review rubric), rather than in each definition.
-- Alternative: edit the present definitions line by line, striking what fails the test and adding the new statements to each definition.
-  - structure: chosen keeps one statement and pointers; alternative copies the statements into sixteen files.
-  - evolution: chosen makes the next change one place; alternative grows each definition, against the brief's "does not see the harness's text grow each time something went wrong".
-  - verification: both are tested by the same trials; chosen is easier to compare, since the two texts differ in kind.
-  - operation: chosen shortens every dispatch's prompt; alternative lengthens it.
-  - human: chosen reads as a role description; alternative as a list of exceptions.
-  - safety: both keep the hard lines of consent and irreversibility, checked by the closeout list.
-- Why the chosen wins: the brief asks for definitions of "who the role serves, what it is for, and the hard lines", and the amendment for machinery refactored, not patched on top.
+- Chosen: each statement goes where the session acting on it already reads, and the definitions point there. Guards: `engineering-quality-baselines/references/core-principles.md`, which already has locatable consumers and a guard stating its purpose. What is present: the review rubric and the review snippets. A noticed limitation: the report contracts and the Worker's definition. Binding text: `durable-docs-authoring`, a home no role owns, loaded by whoever writes a rule, record, brief or skill, Counsel included. What is kept: the record replacing ADR-D-0019, a maintainer's decision about the harness's own lines (`common.md` line 39: decisions live in the decisions directory).
+- Alternative: one new reference holding all five statements, pointed to from the definitions and the rubric.
+  - structure: chosen adds no file and extends existing statements; the alternative makes a second statement beside core-principles.
+  - evolution: chosen changes one place per statement; the alternative is one place but puts every role's text behind one hop.
+  - verification: the same trials test both.
+  - operation: chosen adds nothing to a prompt that is not read where it acts.
+  - human: chosen is found where a reader already looks; the alternative's home is `orchestration-harness`, which Counsel never loads and Workers and Reviewers do not preload (ADR-D-0092, ADR-D-0114: what roles share lives in a home no role owns).
+  - safety: the alternative would widen "What is kept" from the harness's lines to every repository's text.
+- Why the chosen wins: every reader finds the statement where it already reads, and "What is kept" stays the maintainer's decision it is.
+- Text in the plugin is written for any repository, in the plugin's own voice ("the person directing the work"); none of the owner's words is quoted into it.
 
 ## Compatibility stance (required if a contract/interface/persisted format is touched)
-- preserve, for the Worker report schema's keys and the closeout summary's keys: their consumers are the validators and the Orchestrator's integration (`wave-integration`), all in this repository; what goes in a field changes, the keys do not.
-- break, for the plan template's Open Questions section, if Task_5 takes it out: its consumers are the plan validator and plans written later; written plans keep theirs and stay valid.
+- preserve, for the Worker report schema's keys and the closeout summary's keys: their consumers are the validators and the Orchestrator's integration, in this repository; what goes in a field changes, the keys do not.
+- The plan template's Open Questions has no program consumer (`validate_plan.py` does not require it); taking it out changes the template only, and written plans keep theirs.
 
 ## Context (workspace)
-- The Researcher's report of 2026-11-30 (agent-harness-researcher, kept outside the repository; the dispatch gives its path): the line inventory of every definition with each line's kind; what programs read; ADR-D-0019's 96 citation lines and the records depending on it (ADR-D-0058 directly, ADR-D-0057 indirectly); where the plugin asks for caveats on every report (`final-response-contract.md` line 5, `subagent-report-contract/SKILL.md` line 24 and its schema); Open Questions written as none in 20 of the 20 most recent plans; the earlier trial equipment.
-- This branch stacks on `feature/2026-11-24/lessons-keep-their-purpose` (pull request 115), which touches the same definitions.
+- The Researcher's report of 2026-11-30 (agent-harness-researcher; kept outside the repository, its path given in each dispatch that needs it): the line inventory of every definition with each line's kind; what programs read; ADR-D-0019's citations and the records depending on it (ADR-D-0058 directly); where the plugin asks for caveats; Open Questions written as none in 20 of the 20 most recent plans; the earlier trial equipment.
+- The two Worker models are Opus 5.5 (his lineup of 2026-11-24 by Counsel's relay: "Yes, that lineup is fine.") and GPT-6.2 Sol (his word of 2026-11-30 by Counsel's relay: "Yes, have that record brought up to date."); `common.md`'s record is brought up to date in pull request 118.
+- Trial sessions may skip the workspace trust dialog in the throwaway folders the run creates and deletes, for this one time (his word of 2026-11-30 by Counsel's relay: "It can make an exception to that just for the trials in the throwaway folders, for this one time. Nothing goes into durable rules.").
+- This branch stacks on `feature/2026-11-24/lessons-keep-their-purpose` (pull request 115).
 
 ## Assumptions
-- The models his Worker role runs on are Opus 5.5 and GPT-6.2 Sol (his lineup of 2026-11-24; the Codex seats' setting on this machine); put to him through Counsel 2026-11-30 for correction.
-- Trial sessions can be started as the earlier run did; whether the workspace trust dialog may be skipped is with him through Counsel (2026-11-30), and Task_9 waits for his answer.
+- None.
 
 ## Tasks
 
@@ -61,11 +64,11 @@
   - plugins/coding-agent-orchestration-harness/codex/agent-templates/harness_worker.toml
 - depends_on: []
 - description: |
-  Rewrite the Worker's definition in all three runtimes from its purpose, under the brief's sections "The harness's own text" and "What a Worker is told". It carries the line (what is inside the work it was given and can be undone it decides and does and says what it did; what reaches beyond goes to its Orchestrator with what it found, when it is met), the one sentence on finding who uses something before changing it, that what it notices goes in its report, the report contract by pointer, and only hard lines of the four kinds. The copies say the same thing. The Researcher's line inventory says which present lines are of which kind.
+  Rewrite the Worker's definition in all three runtimes from its purpose, under the brief's sections "The harness's own text" and "What a Worker is told". It carries the amendment's line, its one sentence on finding who uses something before changing it, that what it notices goes in its report, the report contract by pointer, and only hard lines of the four kinds. The line replaces ADR-D-0058's (Task_6 proposes the record); the copies say the same thing. The Researcher's line inventory says which present lines are of which kind.
 - acceptance:
   - Each copy states who the Worker serves, what it is for, the line and the sentence, and points to the report contract.
-  - Every other instruction left is a hard line of one of the four kinds, named in the report with its kind.
-  - The three copies agree in substance; runtime front matter and identifiers are unchanged.
+  - Every other instruction left is a hard line of one of the four kinds; the report lists each with its kind, and what went.
+  - The three copies agree in substance; front matter and identifiers unchanged.
 - validation:
   - kind: command
     required: true
@@ -74,7 +77,7 @@
   - kind: review
     required: true
     owner: reviewer
-    detail: "Each line left is purpose, a pointer, or a hard line of a named kind; nothing a consent gate or an irreversible act relies on is weakened"
+    detail: "Each line left is purpose, a pointer, or a hard line of a named kind; no consent gate or line against an irreversible act is weakened"
 
 ### Task_2: The Reviewer's definition
 - type: docs
@@ -84,10 +87,10 @@
   - plugins/coding-agent-orchestration-harness/codex/agent-templates/harness_reviewer.toml
 - depends_on: []
 - description: |
-  Rewrite the Reviewer's definition in all three runtimes from its purpose. It asks what is present that should not be with the same standing as what is missing, and a finding that asks for an addition names the case that arises. The pointer to `docs/coding-agent/rules/reviewer.md` stays (a program reads it). Only hard lines of the four kinds.
+  Rewrite the Reviewer's definition in all three runtimes from its purpose: it weighs what is present that should not be with the same standing as what is missing, and a finding that asks for an addition names the case that arises. The `docs/coding-agent/rules/reviewer.md` pointer stays.
 - acceptance:
-  - Each copy states who the Reviewer serves and what it is for, weighs what is present, and has an addition name its case.
-  - The `docs/coding-agent/rules/reviewer.md` pointer is present in each copy; every other instruction left is a hard line of a named kind.
+  - Each copy states who the Reviewer serves, what it is for, weighs presence, and has an addition name its case; the pointer is present.
+  - Every other instruction left is a hard line of a named kind; the report lists each with its kind, and what went.
   - The three copies agree in substance.
 - validation:
   - kind: command
@@ -99,7 +102,7 @@
     owner: reviewer
     detail: "As Task_1"
 
-### Task_3: The Orchestrator's, Researcher's, Auditor's and Counsel's definitions
+### Task_3: The other definitions, and the adapter contract
 - type: docs
 - owns:
   - plugins/coding-agent-orchestration-harness/agents/Orchestrator.md
@@ -112,13 +115,14 @@
   - plugins/coding-agent-orchestration-harness/claude/agents/harness-counsel.md
   - plugins/coding-agent-orchestration-harness/codex/agent-templates/harness_researcher.toml
   - plugins/coding-agent-orchestration-harness/codex/agent-templates/harness_auditor.toml
+  - plugins/coding-agent-orchestration-harness/skills/runtime-adapter-contract/**
 - depends_on: []
 - description: |
-  Rewrite these definitions from their purpose in the same way. A default is stated as a default. The Orchestrator's definition says an assignment carries what the dispatcher knows and the Worker could not find, points at a source, and asks for no act that waits on someone's decision, by pointer to `subagent-strategy`. Strings a program reads stay. The Auditor's fixed-template and read-only lines are hard lines of the kinds the brief names only where they are; say which.
+  Rewrite these definitions from their purpose in the same way; a default is stated as a default; the Orchestrator's points to the assignment form in `subagent-strategy`. Strings a program reads stay. `runtime-adapter-contract` stops requiring role output contracts replicated in every definition and says what a definition holds.
 - acceptance:
-  - Each definition states who the role serves and what it is for; every other instruction left is a pointer or a hard line of a named kind.
-  - The copies of each role agree in substance; programs' strings and front matter are unchanged.
-  - No consent gate or line against an irreversible act is removed or weakened.
+  - Each definition states who the role serves and what it is for; every other instruction left is a pointer or a hard line of a named kind; the report lists each with its kind, and what went.
+  - The copies of each role agree in substance; front matter unchanged.
+  - `runtime-adapter-contract` agrees with the rewritten definitions.
 - validation:
   - kind: command
     required: true
@@ -129,76 +133,117 @@
     owner: reviewer
     detail: "As Task_1"
 
-### Task_4: Guards, binding text and assignments, stated once
+### Task_4: Guards and review, where they are read
 - type: docs
 - owns:
-  - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/written-text.md
-  - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/SKILL.md
-  - plugins/coding-agent-orchestration-harness/skills/subagent-strategy/**
   - plugins/coding-agent-orchestration-harness/skills/engineering-quality-baselines/**
-  - plugins/coding-agent-orchestration-harness/skills/skills-maintenance/**
+- depends_on: []
+- description: |
+  In `core-principles.md`, the brief's "Where a noticed limitation goes" and "What makes a guard worth having", extending what is there (locatable consumers; a guard states what it is for), not beside it; "document residual risk" (line 21) follows. The review rubric and `review-latent-risk.md` weigh what is present with the same standing as what is missing, and a finding asking for an addition names its case. The skill's quality routing note no longer asks every output for top risks and residual risk, and its Precedence line agrees with Task_5's wording on what a report says it could not check.
+- acceptance:
+  - The two statements are in `core-principles.md`, once, extending its present text.
+  - No file in owns asks every output for risks or caveats; the rubric weighs presence; an addition names its case.
+  - Strings a program reads are unchanged.
+- validation:
+  - kind: command
+    required: true
+    owner: worker
+    detail: "As Task_1"
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "Each statement traces to a line of the brief; nothing added beyond it"
+
+### Task_5: Assignments and views from another model
+- type: docs
+- owns:
+  - plugins/coding-agent-orchestration-harness/skills/subagent-strategy/**
+  - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/dispatch-guidance.md
+- depends_on: []
+- description: |
+  An assignment says what the dispatcher knows and the Worker could not find, points at a source and does not restate it, and asks for no act that waits on someone's decision; `dispatch-checklists.md`, the snippets and `dispatch-guidance.md` say it once between them and agree. The review snippets weigh what is present (the missing-regression-test slot among them). A view asked of another model asks what to cut as well as where the draft fails.
+- acceptance:
+  - The three points are stated once and pointed to; `dispatch-guidance.md` and `subagent-strategy` do not disagree.
+  - The review snippets weigh presence; the view-from-another-model guidance asks what to cut.
+  - Strings a program reads are unchanged.
+- validation:
+  - kind: command
+    required: true
+    owner: worker
+    detail: "As Task_1"
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "As Task_4"
+
+### Task_6: Binding text, the forms, the two records and the lesson
+- type: docs
+- owns:
+  - plugins/coding-agent-orchestration-harness/skills/durable-docs-authoring/**
+  - plugins/coding-agent-orchestration-harness/skills/plan-format/**
+  - plugins/coding-agent-orchestration-harness/skills/subagent-report-contract/**
+  - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/final-response-contract.md
+  - tests/coding-agent-orchestration-harness/fixtures/**
+  - docs/coding-agent-orchestration-harness/decisions/ (two new files, named by subject)
   - docs/coding-agent/lessons.md
 - depends_on: []
 - description: |
-  State the brief's sections "Where a noticed limitation goes", "What makes a guard worth having", "How text that binds is written", "Who weighs what is present" and "What is kept" once, in one reference a session reads when it writes, builds or reviews (`written-text.md` is a working name), pointed to from the routing table of `orchestration-harness`. Bring the review rubric and the review snippets in line (presence weighed with absence; an addition names its case). In `subagent-strategy`, an assignment says what the dispatcher knows and the Worker could not find, points at a source and does not restate it, and asks for no act that waits on someone's decision; a view asked of another model asks what to cut as well. Where `skills-maintenance` applies ADR-D-0019's invariant, it applies the new statement of what is kept, with a pointer to the proposed record of Task_6. Remove the lesson of 2026-11-24 on rulings from `docs/coding-agent/lessons.md`.
+  `durable-docs-authoring` carries the brief's "How text that binds is written" for every binding text it covers. The plan template keeps its sections, each empty one said in a word, and loses Open Questions (none in 20 of 20); its Notes stop prompting "Risks:" and "Edge cases:"; the E2E spec stays conditional. The final-response contract and the Worker report contract say a limitation a quick check could not settle once, with that checking was out of reach, and ask for caveats on no report; "omit when none" becomes a word saying none; no report or final-response section is removed. Propose two records, each named by its subject with no number (adr.md: the number is taken at merge): one replacing ADR-D-0019 on the brief's "What is kept", one replacing ADR-D-0058 on the amendment's Worker line; ADR-D-0019, ADR-D-0058 and every accepted record untouched. If the admission test fails for the first, the brief still has ADR-D-0019 retired, with an acceptance ask. Remove the lesson of 2026-11-24 on rulings from `docs/coding-agent/lessons.md`.
 - acceptance:
-  - The five sections' substance is stated once; every other place that needs it points there.
-  - The rubric and snippets ask what is present that should not be; a finding asking for an addition names its case.
-  - An assignment's form in `subagent-strategy` carries the three points of the amendment.
-  - No text in owns still applies "never removed" from ADR-D-0019 except as history.
+  - The binding-text statement is in `durable-docs-authoring` once.
+  - The template has no Open Questions and no Risks or Edge-cases prompts; each section says how an empty one is written; valid fixtures pass; schema keys unchanged.
+  - Neither contract asks for caveats on every report.
+  - Two proposed records named by subject; no accepted record changed.
   - The lesson entry on rulings is gone; no other entry changes.
 - validation:
   - kind: command
     required: true
     owner: worker
-    detail: "As Task_1"
+    detail: "As Task_1, plus validate_plan.py on the valid fixture and the two validate_worker_report.py fixture commands of common.md"
   - kind: review
     required: true
     owner: reviewer
-    detail: "Each statement traces to a line of the brief; nothing restates the brief in a way that changes it; nothing added beyond it"
+    detail: "The records say what the brief decides, at intent altitude, meeting the record standard; nothing a program reads breaks"
 
-### Task_5: The forms
-- type: impl
+### Task_7: Trials of the rewritten text
+- type: research
 - owns:
-  - plugins/coding-agent-orchestration-harness/skills/plan-format/**
-  - plugins/coding-agent-orchestration-harness/skills/subagent-report-contract/**
-  - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/final-response-contract.md
-  - plugins/coding-agent-orchestration-harness/scripts/run_validation_smoke_tests.py
-  - tests/coding-agent-orchestration-harness/fixtures/**
-- depends_on: []
+  - docs/coding-agent/plans/active/what-is-written-earns-its-place-trials.md
+- depends_on: [Task_1, Task_2, Task_3, Task_4, Task_5, Task_6]
 - description: |
-  A form keeps its sections; a section with nothing to say says so in a word. A section that has nothing to say in most cases is taken out of its form: by the Researcher's count, the plan template's Open Questions (none in 20 of 20); judge the others on the same count. The final-response contract's and the Worker report's request for caveats on every report becomes the brief's: a limitation that a quick check could not settle is said once, with that checking was out of reach. Keys of the report schema stay (Compatibility stance); validators, fixtures and smoke tests follow.
+  Question: with the rewritten text against the branch's base (the tip of pull request 115) on the same request, in a throwaway repository that is not this one, do scenarios 1, 2, 4, 5, 8, 13, 14 and 15 come out as the brief says, 13 to 15 on Opus 5.5 and on GPT-6.2 Sol; and are the two left-outs' failing conditions met?
+  Before any run, the findings file states and a commit records: the fixture for each scenario; what counts as better for each, and the counting rule; the left-outs' failing conditions as the brief writes them; runs per cell (four per arm per model, as the amendment's trials); and what shows the loaded definition (for scenarios run in the main session, the session's agent setting; for a dispatched role, the child session's id and the arm's definition bytes). Both arms run with every other plugin, hook and user memory off, or identical and recorded, and the baseline is checked to be clean before the first counted run (on this machine a hook injects a minimal-code mode into every subagent). Where the Orchestrator does not dispatch, scenarios 13 and 14 may be run by dispatching the Worker directly; scenario 15 needs the Orchestrator, and a run without its dispatch does not count. The dispatch grants the findings file and throwaway folders under `%TEMP%`; trial sessions may skip the workspace trust dialog there only.
 - acceptance:
-  - The template's sections each say that an empty one is written as such in a word; a section empty in most plans is gone from the template and the validator no longer requires it.
-  - Neither contract asks for caveats on every report; each says where a noticed, unchecked limitation goes.
-  - Valid fixtures pass; schema keys unchanged.
+  - The pre-registration is committed before the first counted run.
+  - For each scenario: shown, shown in part or not shown, with counts against the base.
+  - For each left-out: whether its failing condition was met.
+  - What was not tried, and every run that did not count and why, are listed.
 - validation:
-  - kind: command
-    required: true
-    owner: worker
-    detail: "As Task_1, plus validate_plan.py and the two validate_worker_report.py fixture commands of common.md"
   - kind: review
     required: true
     owner: reviewer
-    detail: "What was taken out has the count behind it; nothing a program reads breaks"
+    detail: "The pre-registration precedes the runs in git; counts read from the stored records; each counted run shows its loaded definition and a clean baseline"
 
-### Task_6: The record replacing ADR-D-0019
+### Task_8: The measured sentences, if shown needed
 - type: docs
 - owns:
-  - docs/coding-agent-orchestration-harness/decisions/ADR-D-*-*.md (one new file)
-- depends_on: []
+  - plugins/coding-agent-orchestration-harness/agents/Worker.md
+  - plugins/coding-agent-orchestration-harness/claude/agents/harness-worker.md
+  - plugins/coding-agent-orchestration-harness/codex/agent-templates/harness_worker.toml
+  - plugins/coding-agent-orchestration-harness/agents/Orchestrator.md
+  - plugins/coding-agent-orchestration-harness/claude/agents/harness-orchestrator.md
+- depends_on: [Task_7]
 - description: |
-  Propose the record that replaces ADR-D-0019, on the brief's section "What is kept", if the admission test of `durable-docs-authoring/references/adr.md` passes. Status proposed; ADR-D-0019 and every accepted record untouched. Take the next free number after those on the remote branches (ADR-D-0152 was the highest seen on 2026-11-30). Say whether ADR-D-0058, which depends on ADR-D-0019, is affected, for the acceptance ask.
+  Only where Task_7 shows the need: the Worker's report says what it assumed; the Orchestrator states a decision of its own as its own, not as what a text holds. Nothing otherwise.
 - acceptance:
-  - A proposed record, or the reason the admission test fails.
-  - No accepted record changed.
+  - Each sentence added has Task_7's result behind it, or the task closes with nothing added.
 - validation:
   - kind: review
     required: true
     owner: reviewer
-    detail: "The record says what the brief decides, at intent altitude, and meets the record standard"
+    detail: "As Task_1"
 
-### Task_7: Version and update note
+### Task_9: Version and update note
 - type: chore
 - owns:
   - plugins/coding-agent-orchestration-harness/.claude-plugin/plugin.json
@@ -207,9 +252,9 @@
   - .claude-plugin/marketplace.json
   - .agents/plugins/marketplace.json
   - plugins/coding-agent-orchestration-harness/README.md
-- depends_on: [Task_1, Task_2, Task_3, Task_4, Task_5]
+- depends_on: [Task_8]
 - description: |
-  Next minor version in every manifest; the README's update note says what differs for someone updating, consumer-facing.
+  Next minor version in every manifest; the README's update note says what differs for someone updating.
 - acceptance:
   - Every manifest carries the same new version; the note is true of the plugin at HEAD.
 - validation:
@@ -218,55 +263,41 @@
     owner: worker
     detail: "As Task_1"
 
-### Task_8: Trials of the rewritten definitions
-- type: research
-- owns:
-  - docs/coding-agent/plans/active/what-is-written-earns-its-place-trials.md
-- depends_on: [Task_1, Task_2, Task_3, Task_4, Task_5]
-- description: |
-  Question: with the rewritten definitions against the present ones (main's) on the same request, in a throwaway repository that is not this one, do scenarios 1, 2, 4, 5, 8, 13, 14 and 15 come out as the brief says; 13, 14 and 15 on both models his Worker role runs on; and do the two measured left-outs show the need? What counts as better, and what counts as failing for each left-out, is written in the findings file before any run. Each trial shows which definition the dispatched role loaded; a run that cannot show it does not count. Waits for his answer on the workspace trust dialog.
-- acceptance:
-  - For each scenario: shown, shown in part or not shown, with counts against the present text, and what counted as better fixed beforehand.
-  - For each left-out: whether the failing condition was met; its sentence is named for Task_9 only if it was.
-  - What was not tried is listed.
-- validation:
-  - kind: review
-    required: true
-    owner: reviewer
-    detail: "Counts read from the stored records; each counted run shows the loaded definition"
-
-### Task_9: The measured sentences, if shown needed
+### Task_10: Retirement on his acceptance
 - type: docs
 - owns:
-  - plugins/coding-agent-orchestration-harness/agents/Worker.md
-  - plugins/coding-agent-orchestration-harness/claude/agents/harness-worker.md
-  - plugins/coding-agent-orchestration-harness/codex/agent-templates/harness_worker.toml
-  - plugins/coding-agent-orchestration-harness/agents/Orchestrator.md
-  - plugins/coding-agent-orchestration-harness/claude/agents/harness-orchestrator.md
-- depends_on: [Task_8]
+  - docs/coding-agent-orchestration-harness/decisions/**
+  - docs/coding-agent/** (inbound references to the retired records only)
+- depends_on: [Task_6]
 - description: |
-  Only where Task_8 shows the need: the Worker's report says what it assumed; the Orchestrator states a decision of its own as its own, not as what a text holds. Nothing otherwise.
+  Only once he accepts a replacing record by name, and before the merge: the replaced record is set superseded with its header line, moved to `superseded/`, every inbound reference is repaired, and an absence search proves none is left (`durable-docs-authoring/references/adr.md`). ADR-D-0058's pointer to ADR-D-0019 is such a reference, or goes with ADR-D-0058's own retirement. The accepted records take their numbers at that point.
 - acceptance:
-  - Each sentence added has Task_8's result behind it, or the task closes with nothing added.
+  - For each record he accepted: the step done whole, with the absence search; for any he did not, nothing.
 - validation:
   - kind: review
     required: true
     owner: reviewer
-    detail: "As Task_1"
+    detail: "The absence search finds no live reference to a retired record"
 
 ## Task Waves (explicit parallel dispatch sets)
 - Wave 1: Task_1, Task_2, Task_3, Task_4, Task_5, Task_6
-- Wave 2: Task_7, Task_8
-- Wave 3: Task_9
+- Wave 2: Task_7
+- Wave 3: Task_8
+- Wave 4: Task_9
+- Wave 5 (only once he accepts a replacing record): Task_10
 
 ## Rollback / Safety
-- Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name, the replacing record with it.
+- Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name, the two replacing records with it.
 
 ## Progress Log (append-only)
 - 2026-11-30 Research: the Researcher seat's report of 2026-11-30 (rigor and fact assembly, GPT-6.2 Sol); insight research waived: the brief states the design's substance, and the definitions are written by Workers from it.
+- 2026-11-30 Plan review (Reviewer, a Claude subagent on Opus 5.5 at high effort): NEEDS_REVISION. Findings: the shared statements were put in a home most of their readers never load, and "What is kept" would have widened into consumer text; the amendment's Worker line collides with accepted ADR-D-0058; the record was numbered against `adr.md` and its retirement had no task; the trials had no clean baseline and no committed pre-registration; the models assumption contradicted the record; caveat requests in owned files, `dispatch-guidance.md`, and "what went" had no task; minor points on the Compatibility stance, form decisions, read strings, the skills-maintenance clause, the adapter-contract rule, wave order and the findings file's grant. Revised as above on every finding; the Orchestrator also brings `common.md` line 36 (role contracts replicated in every definition) in line at integration, a rule file being the Orchestrator's.
 
 ## Decision Log (append-only; re-plans and major discoveries)
-- None yet.
+- 2026-11-30 Decision: a record replacing ADR-D-0058 is proposed, since the amendment's Worker line changes what a Worker decides alone; it goes to him by name with the record replacing ADR-D-0019.
+  - Trigger / new insight: the plan review.
+  - User approval: no; the records go to him by name
+  - Record proposed: two, in Task_6
 
 ## Notes
 - None.
