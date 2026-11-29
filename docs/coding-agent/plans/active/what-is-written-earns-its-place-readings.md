@@ -29,6 +29,42 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
 - Task_10 | covered | brief, "This replaces the accepted record ADR-D-0019. The record that replaces it reaches him by name."; adr.md
 - Merge | needs the owner | standing approvals
 
+#### Comparison lines of the plan-draft verdict, 2026-11-30 (first)
+
+Reading compared:
+- DoD validators: agrees.
+- DoD definitions: agrees.
+- DoD Worker and Reviewer: agrees.
+- DoD assignment and view: agrees.
+- DoD each statement where read: diverges (Orchestrator `extends`; audit `cited`).
+- DoD forms: agrees.
+- DoD records: agrees (covered for ADR-D-0019, extends for ADR-D-0058).
+- DoD lesson: agrees.
+- DoD `common.md` line 36: unread as a DoD entry; the planner-added reading (`extends`) agrees.
+- DoD scenarios: agrees.
+- Planner-added version: agrees.
+- Planner-added strings: agrees.
+- Planner-added ADR-D-0058 record: agrees.
+- Planner-added adapter contract and line 36: agrees.
+- Non-goals, all four: unread.
+- Design: diverges (Orchestrator `extends`; audit `cited`).
+- Compatibility: diverges (Orchestrator `extends`; audit `cited`).
+- Context, the Worker models: agrees on the grade; the Orchestrator rests it on relayed words, the audit on the brief.
+- Context, the trust-dialog exception: diverges (Orchestrator `covered` on relayed words; audit `ask-now`).
+- Task_1 to Task_5: agrees.
+- Task_6 less the Notes prompts: agrees.
+- Task_6 Notes prompts: diverges (Orchestrator `covered` within Task_1 to Task_6; audit `ask-now`).
+- Task_7 less the trust dialog: agrees.
+- Task_8: agrees.
+- Task_9: agrees.
+- Task_10: agrees.
+- Rollback, push and pull request: unread.
+- Merge: agrees (`needs the owner` against `ask-now`).
+- Decision Log entry: unread.
+
+Findings compared: none found (the readings file records no finding, and no departure from a means is noted on any item line)
+- Orchestrator, on the comparison: where this file read `extends` the audit cited a line (the placement, the design, the compatibility stance); no item changes. The two `ask-now` items are acted on in the plan.
+
 ## Findings
 
 - None yet.
