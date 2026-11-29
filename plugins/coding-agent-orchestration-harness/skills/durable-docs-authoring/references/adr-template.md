@@ -36,4 +36,4 @@ Not covered: {the calibrated surfaces that may change through skill text, config
 {The premise whose expiry reopens the decision. When the premise is model behavior, name the models and the date they were checked. No time-relative wording; see references/adr.md.}
 
 ## More Information
-{Optional: related records by ID, and the location of records or experiments, as a pointer only.}
+{Related records by ID, and the location of records or experiments, as a pointer only; None where there is none.}

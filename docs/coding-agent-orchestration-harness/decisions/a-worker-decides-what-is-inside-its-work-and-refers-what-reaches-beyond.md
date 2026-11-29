@@ -47,4 +47,4 @@ The decision is broken where a Worker waits for a ruling on what is inside its w
 
 ## More Information
 
-Replaces ADR-D-0058 in full. Source of intent: the brief "What is written earns its place", its amendment "What a Worker is told". ADR-D-0057 keeps its decision: it governs how the Orchestrator reads a discovery that reaches it, and a Worker's settling what is inside its work and saying so is what that record calls within the task as given. Its Decision Boundary names ADR-D-0058, and restates ADR-D-0058's rule that everything else a Worker finds waits for a ruling, under what it does not cover; on ADR-D-0058's retirement that pointer and its depends_on entry are repaired to this record. Related: ADR-D-0004 (Worker probes and Reviewer evidence).
+Replaces ADR-D-0058 in full. Source of intent: the brief "What is written earns its place", its amendment "What a Worker is told". Related: ADR-D-0057. Related: ADR-D-0004 (Worker probes and Reviewer evidence).

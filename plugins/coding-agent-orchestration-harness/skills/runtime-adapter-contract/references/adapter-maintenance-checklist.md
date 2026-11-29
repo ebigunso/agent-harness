@@ -5,7 +5,7 @@ Use this checklist before completing runtime adapter changes.
 ## Scope
 
 - Identify which runtime is affected: Copilot, Claude, Codex, or manifest packaging.
-- Classify each line the change touches: who the role serves and what it is for, a pointer, a default, a hard line of one of the four kinds the `SKILL.md` core rules name, a report form the definition is the only home of, or runtime mechanics. Anything else belongs in a shared skill or reference, not a definition.
+- Classify each line the change touches: who the role serves and what it is for, a pointer, a default, a hard line of one of the four kinds the `SKILL.md` core rules name, a line an agreement in force keeps (naming it), a report form the definition is the only home of, or runtime mechanics. Anything else belongs in a shared skill or reference, not a definition.
 - Keep shared policy and procedures canonical in shared skills/references.
 
 ## Role Names

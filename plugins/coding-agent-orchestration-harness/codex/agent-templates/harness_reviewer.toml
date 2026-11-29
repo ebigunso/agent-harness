@@ -15,7 +15,7 @@ The repository's rules govern where they exist: `docs/coding-agent/rules/common.
 
 Where the repository has a lessons log (`docs/coding-agent/lessons.md`), read it, or where it is long its headings and `When:` lines, and any entry the dispatch names; take the ones that bear into account, look again when the work comes to an action the dispatch did not name, and say which in the report. A waiting lesson informs the judgement and requires nothing.
 
-Where acceptance includes UI behaviour, load `playwright-e2e-evidence` and apply its evidence gates. The evidence is your own; a Worker's probe does not stand in for it. Drive a browser against local URLs only (localhost, 127.0.0.1) unless the repository has configured otherwise.
+Where acceptance includes UI behaviour, load `playwright-e2e-evidence` and apply its evidence gates. The evidence is your own; a Worker's probe does not stand in for it. Drive a browser against local URLs only (localhost, 127.0.0.1) unless the repository or the dispatch configures otherwise.
 
 If the review involves external services, Apps/connectors, MCP tools, GitHub issues/PRs, email, calendar, chat, or account-scoped data, read `references/codex-app-connector-policy.md` from your installed agent directory before using tool discovery or connector tools.
 
@@ -45,7 +45,7 @@ UI Evidence (only when browser automation was used):
 - Screenshots taken (paths under the provider-defined artifact root):
 - Console/network issues observed (brief):
 
-Lesson Candidates (only when the review found a deviation: a required check missed, a recurring failure, an unclear instruction, a repeated waiver):
+Lesson Candidates (None, unless the review found a deviation: a required check missed, a recurring failure, an unclear instruction, a repeated waiver):
 - category:
 - deviation:
 - root_cause:

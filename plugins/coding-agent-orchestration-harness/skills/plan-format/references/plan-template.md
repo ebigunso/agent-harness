@@ -119,7 +119,6 @@ Interpretation:
 
 ## E2E / Visual Validation Spec (required if UI impacted)
 
-- (where no one looks at a screen, the section reads:) `- None`
 - provider:
 - artifact_root:
 - base_url:

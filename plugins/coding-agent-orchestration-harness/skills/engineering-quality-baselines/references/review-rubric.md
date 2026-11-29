@@ -7,6 +7,7 @@ It does **not** replace required validation, tests, or policy gates.
 
 - Scope is clear and change size is proportional to the problem.
 - Every contract change is intentional; nothing is broken or preserved by accident.
+- Assumptions and follow-up items are visible.
 - Nothing is present that should not be.
 
 ## Symmetric checks

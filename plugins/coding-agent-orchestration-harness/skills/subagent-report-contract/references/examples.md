@@ -127,7 +127,7 @@ tests:
   notes: "Required unit test command failed."
 
 blockers:
-  - "Unit tests fail because dependency <X> is missing. Proposed remedy: run the README's setup step (npm install) in this checkout, either pre-authorized in a redispatch or done by the Orchestrator; then rerun npm run test:unit. Not done: setup is outside the acceptance criteria."
+  - "Unit tests fail because dependency <X> is missing. Proposed remedy: run the README's setup step (npm install) in this checkout, either pre-authorized in a redispatch or done by the Orchestrator; then rerun npm run test:unit. Not done: its output lands outside owns, which reaches beyond the work."
 
 questions_for_orchestrator: []
 

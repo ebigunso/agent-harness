@@ -50,4 +50,4 @@ The decision is broken where a line of the harness stays that nobody can say wha
 
 ## More Information
 
-Replaces ADR-D-0019 in full. Source of intent: the brief "What is written earns its place", "What is kept", with "Who it is for and why" and "Limits". ADR-D-0058 names ADR-D-0019 among the records it depends on; the record proposed to replace ADR-D-0058 does not depend on this one.
+Replaces ADR-D-0019 in full. Source of intent: the brief "What is written earns its place", "What is kept", with "Who it is for and why" and "Limits".

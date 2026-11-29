@@ -7,7 +7,7 @@ These hold for every Researcher, Worker and Reviewer dispatch, by whatever relay
 
 - A dispatch is there so that whatever receives it can do the work from the dispatch and the files it names. So it:
   - says what the dispatcher knows and the receiver could not find: a decision reached in an exchange and written nowhere, a consumer beyond the receiver's reach, whose decision a part of the work is. Instinct goes wrong by writing "as before" or "the earlier finding", which only the dispatcher can read;
-  - points at a source and does not restate it, so that what the source says is read by whoever has it open. A paraphrase of a record, a rule or the receiver's own definition puts the dispatcher's reading in place of the text, and a ruling on what a record holds is made by opening it, not from memory. Where the receiver cannot read a source, the dispatch carries the part that applies, as it does the machine's record below;
+  - points at a source and does not restate it, so that what the source says is read by whoever has it open. A paraphrase of a record, a rule or the receiver's own definition puts the dispatcher's reading in place of the text. Where the receiver cannot read a source, the dispatch carries the part that applies, as it does the machine's record below;
   - asks for no act that is to wait on someone's decision. A part of the work that is someone else's to decide is named, with whose it is, and left out of what is asked: a Worker asked for such an act tends to make it first and refer it afterwards.
 - Work handed on part-way, to a replacement for a sub-agent that was lost or after a blocker, says where it stands, in the dispatch or in a file it names:
   - what the unit is for;
