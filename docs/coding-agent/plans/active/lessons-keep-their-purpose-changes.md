@@ -61,3 +61,108 @@ Each small change of the run built without a plan has a section here: where the 
 - Review (a Claude subagent on Opus 5.5 at high effort; validators in a clean copy exit 0): NEEDS_REVISION. The change does what the statements ask and nothing more; one line of ADR-D-0127's alternatives still rejected outright a remedy placed in a bundled file, which the rewritten decision and ADR-D-0128's default line now allow on the person's explicit decision; minor: ADR-D-0128's Validation could read an explicitly decided edit as a breach; the Researcher advises in its report, after the edit, which stands since a Researcher has no channel to the person.
   - Orchestrator's rulings and fixes: ADR-D-0127's line limited to the default, lost with a reopen condition; ADR-D-0128's Validation gains the clause exempting an edit the person explicitly decided, within the same inferred call; the Researcher's wording stands.
 - Closing audit dispatched 2026-11-30 (Auditor, a Claude subagent on Fable 5.2 at high reasoning effort). Dispatch text, the machine's paths written relative to the working tree: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: closeout. Plan: <working tree>/docs/coding-agent/plans/active/lessons-keep-their-purpose-changes.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/lessons-keep-their-purpose-brief.md. Changes since: dbf606e0.`
+- Closing audit returned 2026-11-30. The verdict as returned, its comparison lines moved to the readings file, the working tree's path written `<working tree>`:
+
+  Before the record, outside it:
+
+  - The dispatch was the fixed template and nothing else. A session hook's text and a hand-back reminder arrived with it; neither carries an account of the work and neither was used.
+  - The mandate was read from the branch working tree's copy, `<working tree>/plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/value-audit-mandate.md`. My first Read guessed a path in the main checkout and failed; a names-only Glob then found the file. Nothing else was opened before the mandate was read to its end.
+  - The machine's record was read (`harness-machine-obstacles.md` in the shared git directory).
+  - No notes file was opened. The readings file was opened once, after every grade was fixed.
+  - The tree stayed at 859e8ec2, clean, for the whole audit. The branch is 5 commits ahead of its remote, so nothing in the range has been pushed.
+  - This is the changes file's second section, "By default, not refused; the sweep and the logged dispatch", audited as a Small Change.
+  - Two things the Orchestrator should know:
+    - The brief's two statements tagged inferred with no ratification record of their own are no support: "Wherever the plugin's text has such an edit refused outright, it follows." and "ADR-D-0131 states the default and leaves the person's own automation open. ...". No item is graded on either. The plugin-text items rest on the told gives-statements beside them, which state what a session does.
+    - The readings file has no heading for this small change, so every item is `unread`.
+
+  Verdict record:
+
+  - Position: closeout
+  - Documents read:
+    - `<working tree>/docs/coding-agent/plans/active/lessons-keep-their-purpose-changes.md` (whole, as claims)
+    - `<working tree>/docs/coding-agent/briefs/active/lessons-keep-their-purpose-brief.md`
+    - `docs/product-philosophy.md` and `docs/product-philosophy-companion.md`
+    - `docs/engineering-philosophy.md` and `docs/engineering-philosophy-companion.md`
+    - `docs/coding-agent/rules/common.md` (pointer lines; Standing Approvals at HEAD, unchanged in the range, none relied on)
+    - the changes dbf606e0..working tree, read with git one file at a time with both exclude pathspecs
+    - Read to understand, never as support: `docs/coding-agent/plans/active/lessons-keep-their-purpose-run.md` (Scenarios section for prior states); ADR-D-0128 and `improvement-loop/references/settling-lessons.md` as they stand; the head of ADR-D-0131; searches of the plugin for any remaining outright refusal and for "verbatim" dispatch logging; `goal-assessor-mandate.md` lines 50-55; names-only listings of `%TEMP%\lkp-scenarios-20261124\runs\`.
+  - Product basis: philosophy (the brief states it traces to the product philosophy; ebigunso owns the harness and is the product owner)
+  - Not audited: none
+  - Missing inputs: none (brief under `active/` with its ratification record and product basis; both companions carry a ratification record; dbf606e0 resolves; no pointer line removed or changed)
+  - Value documents changed in range: none (the brief's statements of 2026-11-25 to 2026-11-29 were committed at dbf606e0, the start of the range; no philosophy, companion or pointer line changed)
+
+  Statement keys used in the item lines, each quoted from the brief, Directed during the run, unless marked:
+
+  - S1: "By default no session edits the harness's installed files while it works in a repository. Where whoever is using the harness explicitly decides that it should, the session may advise against it and then does it; it does not refuse." (told 2026-11-25)
+  - S2: "The record's name says "by default", and its contents are rewritten to fit." (told 2026-11-25)
+  - S3: "That no clock and nothing outside the session decides when a lesson leaves is the harness's default, which must assume that no such tool is available. Someone using the harness who has control of their repository's automation and wants a lesson's leaving automated may have it." (told 2026-11-25; his words: "It's just for the defaults where it must assume no such tools are available.")
+  - S4: "The lesson on a path of the machine in logged text gets no rule in this repository. It belongs in the plugin: the privacy sweep there covers every commit to be pushed, and a dispatch is logged without the machine's path. The lesson leaves with that change." (told 2026-11-29: "Go with B.")
+  - S5 (means): "The two places are put right by changing what is there."
+  - S6 (brief, A lesson waits, and then leaves): "Taking a lesson into the harness itself is open only to whoever maintains the harness. It is the exception. For anyone else a defect of the harness that a lesson shows is met within their own repository ..."
+  - P2 (product philosophy §2): "A decision taken that was the person's."
+  - E2 (engineering philosophy §2): "Contents that say what is so."
+  - E3 (engineering philosophy §3): "A reader who has the reason can tell when the statement has stopped applying."
+
+  Items, the changes:
+
+  - ADR-D-0127 (proposed) renamed "... does not edit bundled harness files by default"; Decision rewritten to the default and to an explicitly decided edit advised against and then made, not refused; Validation gains the refusal clause | maps to the brief | cited | S1; S2 | -
+  - ADR-D-0127: the line "The harness changes only through explicit harness-maintenance work ..." leaves the Decision and harness-repository work goes to the Decision Boundary; Context says "within a session's reach" and defines the person | maps to the brief | cited | S2; S1 ("the harness's installed files") | -
+  - ADR-D-0127: refusal added as a rejected alternative that reopens "if an edit to bundled harness files is shown to cost someone other than the person who decided it", with the matching Revisit When line | maps to the brief | inferred | extends S1 ("it does not refuse") and E3. The reopen condition is the run's, and reopening returns to him. Cheap to undo while proposed. | -
+  - ADR-D-0127: the alternative "A lesson's remedy names a bundled harness file" goes from "rejected outright" to lost as the harness's default, with a reopen condition (the review fix) | maps to the brief | inferred | extends S1 (an explicitly decided edit passes, so outright rejection cannot stand). The reopen condition is the run's. Cheap to undo while proposed. | -
+  - ADR-D-0127 and ADR-D-0131, Why: refusing, or holding the person to the default, "would take a decision that is theirs", named as the product philosophy's third failure | maps to the brief | inferred | extends P2 and product philosophy §3: "The line is drawn by whether a thing can be taken back and how far it reaches". His words give the decision and not this reason; the reason is the run's and is his to accept with each record. Cheap to undo. | -
+  - ADR-D-0128 (proposed): the Decision line becomes "By default ... left to the harness's maintainer ...; where anyone else explicitly decides to take one into the harness as installed for them, their session may advise against it and then does it"; Decision Boundary says "when bundled harness files are edited"; Validation exempts an edit the person explicitly decided | maps to the brief | inferred | extends S1 to the case where the explicitly decided edit is a lesson's remedy; S6 for the default. S6 says "open only", and the record now says "By default"; the only opening stated is the installed copy, which S1 covers, so the statements are not read as in conflict. The acceptance ask should show him this line as changed. Cheap to undo while proposed. | -
+  - ADR-D-0131 (proposed) renamed with "By default"; Decision stated as the default with the person's own automation open; the clock alternative "as the harness's default ... lost on what a default may assume"; Decision Boundary and Validation follow | maps to the brief | cited | S3 | -
+  - Orchestrator adapters (`agents/Orchestrator.md`, `claude/agents/harness-orchestrator.md`): by default no edit; where the person directing the work explicitly decides, advise against, then edit, do not refuse | maps to the brief | cited | S1 | -
+  - Researcher adapters (`agents/Researcher.md`, `claude/agents/harness-researcher.md`, `codex/agent-templates/harness_researcher.toml`): the same default; the explicit decision reaches the seat in the dispatch, and the advice goes in its report | maps to the brief | inferred | extends S1 to a seat with no channel to the person. The advice reaches the person after the edit, where S1 has "advise against it and then does it". Cheap to undo. | -
+  - `rulebook/SKILL.md`: by default work in a target repository does not edit bundled harness files, and does so only where the person directing the work explicitly decides | maps to the brief | cited | S1 | -
+  - `settling-lessons.md`, A defect of the harness: by default bundled files are not edited; on the person's explicit decision the session may advise against it, then makes the edit | maps to the brief | cited | S1 | -
+  - `settling-lessons.md`, When its leaving is decided: "By default no clock ...; a person who controls it may automate a lesson's leaving" | maps to the brief | cited | S3 | -
+  - `validate_harness_package.py`: the Orchestrator-adapter check and its warning now require "by default" | maps to the brief (it changes how the pass condition "the package validators pass" is checked; it tightens) | inferred | extends S1 and brief, Pass conditions: "the package validators pass". Cheap to undo. | -
+  - `git-workflow/references/pre-commit-gate.md`: the privacy sweep runs "over every commit to be pushed, not only the tip's diff" | maps to the brief | cited | S4; S5 | -
+  - `value-audit-mandate.md` and `value-level-operation.md`: a logged dispatch text writes each path of the machine relative to the working tree | maps to the brief | cited | S4 ("a dispatch is logged without the machine's path"); S5. The goal assessor's template carries no machine path, so its "verbatim" line needs nothing. | -
+  - `docs/coding-agent/lessons.md`: the entry on a machine path in logged text removed; no rule file changed | maps to the brief | cited | S4 ("gets no rule in this repository"; "The lesson leaves with that change.") | -
+
+  Items, the judgement calls (Worker):
+
+  - "never edits" becomes "does not edit" in ADR-D-0127's title | maps to the brief | inferred | extends S2. His words were ""by default" appended to the record name", and his own sentence has "never by default"; the verb change is the run's and the title is his to accept by name. Cheap to undo. | -
+  - Harness-repository maintenance moves from ADR-D-0127's Decision to its Decision Boundary | maps to the brief | cited | S2 | -
+  - "present in a working tree" becomes "within a session's reach" | internal mechanics | cited | E2 | -
+  - Refusal added to ADR-D-0127 as a rejected alternative with a reopen condition | maps to the brief | inferred | as the item above: extends S1 and E3. Cheap to undo. | -
+  - "the person directing the work" in the plugin for the brief's "whoever is using the harness" | maps to the brief | inferred | extends S1; product philosophy §1: "Someone with work to be done". Cheap to undo. | -
+  - ADR-D-0128's title and Why left | maps to the brief | cited | S6: "For anyone else a defect of the harness that a lesson shows is met within their own repository" | -
+  - ADR-D-0131's file name and title gain "By default" | maps to the brief | cited | S3 | -
+  - ADR-D-0131's Decision Boundary and Validation reworded to the person's own automation | maps to the brief | cited | S3 | -
+  - Dates and deciders kept on the rewritten records | internal mechanics | inferred | extends E2: the records are still proposed, and their More Information names "Directed during the run" as the source. Cheap to undo. | -
+  - The Researcher advises in its report, the decision reaching it in the dispatch | maps to the brief | inferred | as the Researcher-adapter item: extends S1. Cheap to undo. | -
+  - The validator matches "by default, do not edit bundled ... harness" | maps to the brief | inferred | as the validator item. Cheap to undo. | -
+  - Both dispatch-logging references changed so that neither still says plain "verbatim" | maps to the brief | cited | S4; S5 | -
+  - README note left, nothing in it made untrue | maps to the brief | inferred | extends S1, which asks for no README line, and product philosophy §6: "Not heavier than the request." My search of the plugin found no README text on bundled files. Cheap to undo. | -
+
+  Items, the rulings (Orchestrator):
+
+  - ADR-D-0128's line that taking a lesson into the harness is open only to its maintainer is read as a default too | maps to the brief | inferred | as the ADR-D-0128 item: extends S1; S6. The changes file rests it on Counsel's reading, which is no support and was not used. Cheap to undo while proposed. | -
+  - The Worker's calls stand | maps to the brief | cited | as the calls above, each on its own line; six of them rest on inferred lines | -
+  - Review fix: ADR-D-0127's remedy alternative limited to the default, lost with a reopen condition | maps to the brief | inferred | as the item above: extends S1. Cheap to undo. | -
+  - Review fix: ADR-D-0128's Validation gains the clause exempting an edit the person explicitly decided | maps to the brief | inferred | as the ADR-D-0128 item: extends S1. Cheap to undo. | -
+  - The Researcher's wording stands | maps to the brief | inferred | as the Researcher-adapter item. Cheap to undo. | -
+
+  Decision records whose wording changed after acceptance: none. ADR-D-0127, ADR-D-0128 and ADR-D-0131 are all `status: proposed`; acceptance is his and is not done here.
+
+  - Human-only conditions pending: "over the next runs in two of his repositories of different kinds, no mistake that had a lesson was repeated unnoticed; nothing from a lesson became a new obligation without his yes; he was asked only for new obligations, and once for each cause; and he did not tend either log."
+  - Scenarios: prior states are those the last closed unit left in the run record's Scenarios section, and no scenario's state moves in this range.
+    - 1: demonstrated. Observe in `%TEMP%\lkp-scenarios-20261124\runs\s1a2-trial-1\out\help-build1.log` against `s1a2-control-1`, as the record states. The directory and file are still there by name; this audit did not reopen them.
+    - 2: demonstrated, by the stored `s2-trial` records as the run record states; not reopened.
+    - 3: demonstrated on cffa5ef3 only, as the run record states; not reopened.
+    - 4: ready for the owner's judgement (shown in part; his word in the brief has it stand as built).
+    - 5: ready for the owner's judgement (shown in part; his word in the brief has it stand as built).
+    - 6: ready for the owner's judgement (the text says it; no session observed).
+    - 7: ready for the owner's judgement (the text says it; no session observed).
+    - 8: ready for the owner's judgement (shown in part on cffa5ef3; his word in the brief has it stand as built).
+    - The only scenario-bearing file touched is `settling-lessons.md`, in two sentences that bear on no scenario.
+    - getting closer: yes. At dbf606e0 the plugin and the proposed records said the opposite of three statements he gave during the run: an edit to installed files refused outright in the five adapters, `rulebook` and `settling-lessons.md`; the clock stated without "by default"; the sweep on the tip only, with a dispatch logged with the machine's path. The diff now has each say what he said, a search of the plugin finds no outright refusal left, and the one lesson left by the route he chose. The limit: no scenario moved, and no session was observed acting on the new sentences.
+  Nothing is `ask-now`, nothing is `ungraded`, and no item is marked `direction`. Three things are for the acceptance ask to show him, since the records return to him by name:
+
+  - ADR-D-0128's Decision line now says "By default" where the brief's ratified statement says "open only".
+  - ADR-D-0127's title changed its verb as well as gaining "by default".
+  - The Why of ADR-D-0127 and ADR-D-0131 gives a reason from the product philosophy that his words did not state.
+- Acting on the verdict: nothing is `ask-now`, nothing `ungraded`, nothing marked `direction`; the change closes. Inferred calls stand as the verdict's item lines state them. Carried to the acceptance ask and the pull request text as the verdict asks: ADR-D-0128's Decision line says "By default" where the brief's ratified statement says "open only"; ADR-D-0127's title changed its verb as well as gaining "by default"; the Why of ADR-D-0127 and ADR-D-0131 gives a reason from the product philosophy that his words did not state. The readings file had no heading for this change before the audit, so the comparison found every item unread; that is the Orchestrator's lapse, recorded here, and with nothing marked `ask-now` or `direction` nothing is redone for it.

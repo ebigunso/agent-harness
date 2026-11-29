@@ -114,6 +114,19 @@
 - Findings compared: means followed, no departure from a means, read as trivial: agrees (no item line notes a departure from a means). The plugin tells no repository to stage, the harness's own included, read as trivial: agrees. Scenario 6, asked or told for a machine fact, read as bearing on the design: agrees. Task_7's two findings, read as bearing on the design: agrees. Scenario 8 shown in part, read as bearing on the design: agrees. The troubleshooting sentence that read as staging, read as trivial: agrees. The handed-over reports published with the branch, read as bearing on what he experiences: agrees.
 - Orchestrator, on the comparison: the divergences are of grade, not of placement, and none turns an item to `ask-now`: where this file read `covered` the verdict read `inferred` for the validator checks and fixtures following the keys, the Counsel bullet on a late answer, and the quoted, dated yes; where it read `extends` the verdict found a line to cite for final response item 6, the adapters' lessons line, the hold on publishing the reports, and several rulings. The verdict's lines stand; nothing is redone.
 
+#### Comparison lines of the closing verdict of the small change "By default, not refused; the sweep and the logged dispatch", 2026-11-30
+
+- Reading compared: none found for this small change. The readings file has no heading for "By default, not refused; the sweep and the logged dispatch", so every item above is `unread`.
+- Findings compared: no finding is recorded for this small change, and no item line notes a departure from a means (S5 is followed: words changed in the existing sweep line and in the two existing lines on logging a dispatch). The seven recorded findings of 2026-11-24, all outside this range:
+  - means followed, read as trivial: agrees
+  - the plugin tells no repository to stage, read as trivial: agrees
+  - scenario 6, asked or told, read as bearing on the design: agrees
+  - Task_7's two findings, read as bearing on the design: agrees
+  - scenario 8 shown in part, read as bearing on the design: agrees
+  - the troubleshooting sentence that read as staging, read as trivial: agrees
+  - the handed-over reports published with the branch, read as bearing on what he experiences: agrees
+- Orchestrator, on the comparison: no heading was written for this change before its audit; the lapse is recorded in the changes file.
+
 ## Findings
 
 - 2026-11-24: the brief's means "An entry shows what it is waiting for" and "A lesson says what situation it applies to" are followed. The fourth moment's means is followed. No departure from a means in the plan as drafted. Reading: trivial.
