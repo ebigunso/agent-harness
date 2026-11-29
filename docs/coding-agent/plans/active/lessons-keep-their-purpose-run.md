@@ -8,7 +8,7 @@
 
 ## Scenarios
 
-State is one of: not yet; demonstrated (with how to observe); ready for the owner's judgement. States as the last verdict a unit closed on stated them: the plan's closeout verdict, 2026-11-24, copied. The verdict's keys B18 and B19, as it states them:
+State is one of: not yet; demonstrated (with how to observe); ready for the owner's judgement. States as the last verdict a unit closed on stated them: the plan's closeout verdict, 2026-11-24, copied; the closing verdict of the small change of 2026-11-30 states the same states. The verdict's keys B18 and B19, as it states them:
 
 - B18 brief, Directed during the run: "When a lesson is written is left as it is. ... the run is reported ready with scenario 8 shown in part and said so plainly."
 - B19 brief, Directed during the run: "Scenarios 4 and 5 stand as built after the second round of trials, and the run is reported ready with both shown in part and said so plainly ... No further words are added for either to the sentence every session reads."

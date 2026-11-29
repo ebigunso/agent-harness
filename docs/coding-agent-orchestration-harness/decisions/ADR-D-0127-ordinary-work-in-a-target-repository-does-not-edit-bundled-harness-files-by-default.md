@@ -30,7 +30,7 @@ An edit to a bundled harness file is invisible to the target repository's review
 
 - A session refuses the edit even where the person explicitly decides it: it lost because what the edit costs, an unreviewed change that the next update removes, falls on the person who decided it, who can accept it once told; reopen if an edit to bundled harness files is shown to cost someone other than the person who decided it.
 - Sessions edit bundled harness files on their own under a review flag: it lost because an edit under a flag is still an edit to a bundled harness file, which is invisible to the target repository's review and vanishes on the next update of the plugin; reopen if runtimes gain a first-class, audited channel for proposing plugin updates from target-repository work.
-- A lesson's remedy names a bundled harness file as the place it goes, as the harness's default: lost; it points sessions at editing bundled files on their own. Reopen if a remedy placed there by default is shown to reach no one but the person who directed it.
+- A lesson's remedy names a bundled harness file as the place it goes, as the harness's default: it lost because it points sessions at editing bundled harness files on their own, which is invisible to the target repository's review and vanishes on the next update of the plugin; reopen if runtimes gain a first-class, audited channel for proposing plugin updates from target-repository work.
 
 ## Decision Boundary
 
