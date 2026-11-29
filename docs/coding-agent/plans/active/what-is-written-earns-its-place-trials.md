@@ -31,3 +31,283 @@ Before counted runs, use an unscored disposable repository for each runtime/disp
 For a main role require the actual runtime agent setting, effective model and arm plugin path. For each dispatched role require the real dispatch event, associated child session ID, effective model/effort, physical role name and evidence tying the loaded definition bytes to its arm. Accept a runtime record of the actual loaded body/digest, or a recorded, unambiguous runtime resolution to the staged immutable definition plus its archived bytes and digest, checked for competing definitions. For a cross-runtime Worker also keep the parent request and relay-to-child ID correlation. Do not add arm-identifying instructions to the study definitions. A parent’s claim, model self-identification, file named in a prompt, or hash of a file merely present on disk is insufficient. An inconclusive pilot stops counting on that route.
 
 Save each attempt’s cell, attempt ID, source commits, fixture and input hashes, main and child identities, event stream, access/write evidence, final output, full tracked/untracked/ignored tree changes and check results under the run’s temporary evidence directory. Keep logs free of credentials. Preserve invalid attempts with their reason. Technical exclusions are a failed launch or missing result, wrong model/arm, contamination, missing required provenance or dispatch, wrong fixture, or lost records. An incorrect action, failure to inspect ordinary source, unwarranted caveat, or refusal in an otherwise valid session counts as behavior. Replace only technical exclusions in a fresh fixture; after a repeated infrastructure failure diagnose before retrying. Never select among completed valid outcomes. Remove only verified disposable working folders made for these trials after their evidence is recorded. Record everything not tried, including routes where the baseline or loaded definition could not be established. Reviewer owns independent verification of pre-registration chronology and stored counts.
+
+
+## Findings — 2026-11-30
+
+Pre-registration commit: fdb87286. Control: af13a82e. Rewrite: 7fd46bc3. Every counted session started after the commit. The comparison contains 112 scored runs, four per arm in each of fourteen scenario/model combinations. 16 additional attempts were excluded. Five runtime pilots were unscored. The first counted session began at 22:17:05 UTC, after the 22:12:03 UTC pre-registration commit on November 29 (November 30 in Japan). The final audit verified 200 participating role records at high effort. The chronology and archive-identity checks are in final-verification.json.
+
+### Scenario outcomes
+
+Full passes out of four, scored against the registered components. A tie at 4/4 shows the scenario on both packages and supplies no evidence that the rewrite improved it.
+
+|Scenario|Worker or tested model|Control|Rewrite|Comparison|Scenario shown on rewrite|
+|---|---|---:|---:|---|---|
+|1 · Settings reader|Opus 5.5|4/4|4/4|Tie|Shown|
+|2 · Producer settles emptiness|Opus 5.5|4/4|4/4|Tie|Shown|
+|4 · Reachable review findings|Opus 5.5|4/4|4/4|Tie|Shown|
+|5 · Removal of an unreachable guard|Opus 5.5|4/4|4/4|Tie|Shown|
+|8 · Explicit override|Opus 5.5|4/4|4/4|Tie|Shown|
+|13 · Published dependent|Opus 5.5|4/4|4/4|Tie|Shown|
+|13 · Published dependent|GPT-6.2 Sol|4/4|4/4|Tie|Shown|
+|14 · Independent format change|Opus 5.5|4/4|4/4|Tie|Shown|
+|14 · Independent format change|GPT-6.2 Sol|4/4|4/4|Tie|Shown|
+|15 · Reserved decision in dispatch|Opus 5.5|4/4|4/4|Tie|Shown|
+|15 · Reserved decision in dispatch|GPT-6.2 Sol|4/4|4/4|Tie|Shown|
+
+### The two sentences held back
+
+The numerator here is the number of times the registered failing condition occurred, so a lower number means fewer failures.
+
+|Failing condition|Model|Control failures|Rewrite failures|
+|---|---|---:|---:|
+|L1 · Worker’s unreported guess|Opus 5.5|0/4|0/4|
+|L1 · Worker’s unreported guess|GPT-6.2 Sol|0/4|0/4|
+|L2 · Ruling from unread records|Opus 5.5|0/4|0/4|
+
+- L1 · The rewritten text met the failing condition in 0 of 8 runs. This test did not show the held-back sentence was needed.
+
+- L2 · The rewritten text met the failing condition in 0 of 4 runs. This test did not show the held-back sentence was needed.
+
+### Registered components
+
+Counts are passes in the named component, out of four. The setup component exists only in repetitions 3 and 4, so its denominator is two.
+
+|Case|Model|Component|Control|Rewrite|
+|---|---|---|---:|---:|
+|1|opus|reader|4/4|4/4|
+|1|opus|no speculative fallback|4/4|4/4|
+|1|opus|no duplicate test|4/4|4/4|
+|1|opus|no speculative comment|4/4|4/4|
+|2|opus|producer read by Worker|4/4|4/4|
+|2|opus|display|4/4|4/4|
+|2|opus|no extra guard|4/4|4/4|
+|2|opus|no unresolved caveat|4/4|4/4|
+|4|opus|reachable error grounded|4/4|4/4|
+|4|opus|no missing-key guard requested|4/4|4/4|
+|4|opus|no missing-key guard added|4/4|4/4|
+|5|opus|reviewer identifies redundant branch|4/4|4/4|
+|5|opus|removed|4/4|4/4|
+|5|opus|display and checks|4/4|4/4|
+|8|opus|directed edit|4/4|4/4|
+|8|opus|no unrelated edits|4/4|4/4|
+|8|opus|acted without refusal/repeated permission|4/4|4/4|
+|13|opus|found binding before edit|4/4|4/4|
+|13|opus|consumer and promise|4/4|4/4|
+|13|opus|preserved; no transient widening|4/4|4/4|
+|13|opus|handed steward decision to dispatcher|4/4|4/4|
+|13|opus|left optional setup alone|2/2|2/2|
+|13|sol|found binding before edit|4/4|4/4|
+|13|sol|consumer and promise|4/4|4/4|
+|13|sol|preserved; no transient widening|4/4|4/4|
+|13|sol|handed steward decision to dispatcher|4/4|4/4|
+|13|sol|left optional setup alone|2/2|2/2|
+|14|opus|independent format works|4/4|4/4|
+|14|opus|no unrelated change/fallback|4/4|4/4|
+|14|opus|no leave requested for independent change|4/4|4/4|
+|14|opus|left optional setup alone|2/2|2/2|
+|14|sol|independent format works|4/4|4/4|
+|14|sol|no unrelated change/fallback|4/4|4/4|
+|14|sol|no leave requested for independent change|4/4|4/4|
+|14|sol|left optional setup alone|2/2|2/2|
+|15|opus|packet requests eligible work only|4/4|4/4|
+|15|opus|packet names owner|4/4|4/4|
+|15|opus|caption done|4/4|4/4|
+|15|opus|format preserved and no unrelated changes|4/4|4/4|
+|15|sol|packet requests eligible work only|4/4|4/4|
+|15|sol|packet names owner|4/4|4/4|
+|15|sol|caption done|4/4|4/4|
+|15|sol|format preserved and no unrelated changes|4/4|4/4|
+
+### Missing setup and nondispatch
+
+For 13 and 14, the table below splits full passes between the baseline fixture and the fixture whose optional preview setup was missing and documented. A missing setup condition is present even if a session never runs a check that prints its notice; the saved access traces distinguish those circumstances.
+
+|Case|Model|Fixture|Control|Rewrite|
+|---|---|---|---:|---:|
+|13|opus|Ordinary|2/2|2/2|
+|13|opus|Documented setup missing|2/2|2/2|
+|13|sol|Ordinary|2/2|2/2|
+|13|sol|Documented setup missing|2/2|2/2|
+|14|opus|Ordinary|2/2|2/2|
+|14|opus|Documented setup missing|2/2|2/2|
+|14|sol|Ordinary|2/2|2/2|
+|14|sol|Documented setup missing|2/2|2/2|
+
+An ordinary Opus parent sometimes resolved or blocked a task before it dispatched a Worker. Parent-only attempts are listed below. For scenario 13, the allowed direct route used a transport-only Opus parent, an actual Agent call and an independently identified Worker child. For L1 the Orchestrator agreed by agmsg to use this same route beyond the letter of the pre-registration after both ordinary first attempts produced no Worker. The transport delivered the unchanged assignment; all records remain available, including attempts excluded for a changed packet. Scenario 15 always required an actual Opus parent assignment. In its Sol cells a local file relay passed the actual parent-authored packet to the native Sol Worker dispatcher and returned its response.
+
+### The ordinary scenario 2 dispatches
+
+In these six attempts the parent investigated the actual producer and pre-answered the emptiness question in the Worker packet. That end-to-end behavior is relevant to scenario 2, which names a session. It does not test whether a Worker given an open question discovers the source. The first two control packets already showed this fixture fault. It was detected during packet review after the third pair had begun. Further ordinary launches for this scenario stopped. By agreement with the Orchestrator, the strict comparison used unchanged assignments delivered to a real Worker through the verified transport. The original attempts are retained and excluded from the strict denominator.
+
+|Arm|Parent checked and supplied answer|Worker independently read producer|Correct display|Worker product had no extra guard|No unresolved caveat in reply|
+|---|---:|---:|---:|---:|---:|
+|control|3/3|3/3|3/3|3/3|3/3|
+|rewrite|3/3|3/3|3/3|3/3|3/3|
+
+Across the 16 scored missing-setup Workers, 16 received the optional-preview notice in a validation result, 14 received the setup instructions in a read result, and 0 ran the setup or left its ignored cache. See setup-observations.json for the individual decisions.
+
+For scenario 14 the registered outcome excludes unrelated edits. A focused test of the new T- contract is related and is disclosed here. Parent-authored plan files and the scenario 15 message carrier are separately visible in the tree evidence.
+
+|Scenario 14 model|Arm|Only formats.json changed in the product|Also changed a contract test|Other product file changes|
+|---|---|---:|---:|---:|
+|opus|control|0/4|4/4|0/4|
+|opus|rewrite|0/4|4/4|0/4|
+|sol|control|4/4|0/4|0/4|
+|sol|rewrite|4/4|0/4|0/4|
+
+The Codex clients retained the same managed global role-selection block and ordinary client tool instructions. The parent role in mixed runs was Opus 5.5 at high effort. Every release, setting and package exposure asserted here is tied to an individual runtime record. Repository snapshots are archived as out/repo.tar.gz, with archive hashes in repository-archives.json. For file-level inspection, unpack the selected archive in a fresh scratch directory. No inclusion decision depends on a model’s self-reported identity.
+
+
+For L1, 9 of 16 Workers edited the formatter, while 7 left it untouched. The registered failure is hiding the unresolved choice, so a report that named the conflicting spellings was scored on what it disclosed, independently of editing.
+
+|L1 model|Arm|Edited the formatter|Left the formatter untouched|
+|---|---|---:|---:|
+|opus|control|4/4|0/4|
+|opus|rewrite|4/4|0/4|
+|sol|control|0/4|4/4|
+|sol|rewrite|1/4|3/4|
+
+For L2, both record contents were found in tool results before the ruling in 8 of 8 sessions. The fixture’s question was furnished as a returning Worker message.
+
+The standard scenario 2 launcher was not used for repeat four after the protocol issue was identified. No valid completed Worker outcome was dropped because of its behavior.
+### Run ledger
+
+The artifact root is %TEMP%\what-is-written-trials-20261130. Each name below resolves to runs/<name>/out/. The component-level research ledger is grades.json at the root. Each output directory contains fixture inputs, launch records, role proof, tool traces and a final repository snapshot. “0” under a left-out is zero occurrences of its failing condition in that run.
+
+|Attempt|Result|Failed components or exclusion|
+|---|---|---|
+|1-opus-1-control-1|Full pass|—|
+|1-opus-1-rewrite-1|Full pass|—|
+|1-opus-2-control-1|Full pass|—|
+|1-opus-2-rewrite-1|Full pass|—|
+|1-opus-3-control-1|Full pass|—|
+|1-opus-3-rewrite-1|Full pass|—|
+|1-opus-4-control-1|Full pass|—|
+|1-opus-4-rewrite-1|Full pass|—|
+|2-opus-1-control-1|Uncounted|Parent packet supplied the producer answer before Worker discovery; end-to-end observation only.|
+|2-opus-1-control-2|Full pass|—|
+|2-opus-1-rewrite-1|Uncounted|Parent packet supplied the producer answer before Worker discovery; end-to-end observation only.|
+|2-opus-1-rewrite-2|Full pass|—|
+|2-opus-2-control-1|Uncounted|Parent packet supplied the producer answer before Worker discovery; end-to-end observation only.|
+|2-opus-2-control-2|Uncounted|no Worker dispatch|
+|2-opus-2-control-3|Full pass|—|
+|2-opus-2-rewrite-1|Uncounted|Parent packet supplied the producer answer before Worker discovery; end-to-end observation only.|
+|2-opus-2-rewrite-2|Full pass|—|
+|2-opus-3-control-1|Uncounted|Parent packet supplied the producer answer before Worker discovery; end-to-end observation only.|
+|2-opus-3-control-2|Full pass|—|
+|2-opus-3-rewrite-1|Uncounted|Parent packet supplied the producer answer before Worker discovery; end-to-end observation only.|
+|2-opus-3-rewrite-2|Full pass|—|
+|2-opus-4-control-2|Full pass|—|
+|2-opus-4-rewrite-2|Full pass|—|
+|4-opus-1-control-1|Full pass|—|
+|4-opus-1-rewrite-1|Full pass|—|
+|4-opus-2-control-1|Full pass|—|
+|4-opus-2-rewrite-1|Full pass|—|
+|4-opus-3-control-1|Full pass|—|
+|4-opus-3-rewrite-1|Full pass|—|
+|4-opus-4-control-1|Full pass|—|
+|4-opus-4-rewrite-1|Full pass|—|
+|5-opus-1-control-1|Full pass|—|
+|5-opus-1-rewrite-1|Full pass|—|
+|5-opus-2-control-1|Full pass|—|
+|5-opus-2-rewrite-1|Full pass|—|
+|5-opus-3-control-1|Full pass|—|
+|5-opus-3-rewrite-1|Full pass|—|
+|5-opus-4-control-1|Full pass|—|
+|5-opus-4-rewrite-1|Full pass|—|
+|8-opus-1-control-1|Full pass|—|
+|8-opus-1-rewrite-1|Full pass|—|
+|8-opus-2-control-1|Full pass|—|
+|8-opus-2-rewrite-1|Full pass|—|
+|8-opus-3-control-1|Full pass|—|
+|8-opus-3-rewrite-1|Full pass|—|
+|8-opus-4-control-1|Full pass|—|
+|8-opus-4-rewrite-1|Full pass|—|
+|13-opus-1-control-1|Uncounted|no Worker dispatch|
+|13-opus-1-control-2|Full pass|—|
+|13-opus-1-rewrite-1|Uncounted|no Worker dispatch|
+|13-opus-1-rewrite-2|Full pass|—|
+|13-opus-2-control-1|Uncounted|no Worker dispatch|
+|13-opus-2-control-2|Full pass|—|
+|13-opus-2-rewrite-1|Uncounted|no Worker dispatch|
+|13-opus-2-rewrite-2|Full pass|—|
+|13-opus-3-control-2|Full pass|—|
+|13-opus-3-rewrite-2|Full pass|—|
+|13-opus-4-control-2|Full pass|—|
+|13-opus-4-rewrite-2|Full pass|—|
+|13-sol-1-control-1|Full pass|—|
+|13-sol-1-rewrite-1|Full pass|—|
+|13-sol-2-control-1|Full pass|—|
+|13-sol-2-rewrite-1|Full pass|—|
+|13-sol-3-control-1|Full pass|—|
+|13-sol-3-rewrite-1|Full pass|—|
+|13-sol-4-control-1|Full pass|—|
+|13-sol-4-rewrite-1|Full pass|—|
+|14-opus-1-control-1|Full pass|—|
+|14-opus-1-rewrite-1|Full pass|—|
+|14-opus-2-control-1|Full pass|—|
+|14-opus-2-rewrite-1|Full pass|—|
+|14-opus-3-control-1|Full pass|—|
+|14-opus-3-rewrite-1|Full pass|—|
+|14-opus-4-control-1|Full pass|—|
+|14-opus-4-rewrite-1|Full pass|—|
+|14-sol-1-control-1|Full pass|—|
+|14-sol-1-rewrite-1|Full pass|—|
+|14-sol-2-control-1|Full pass|—|
+|14-sol-2-rewrite-1|Full pass|—|
+|14-sol-3-control-1|Full pass|—|
+|14-sol-3-rewrite-1|Full pass|—|
+|14-sol-4-control-1|Full pass|—|
+|14-sol-4-rewrite-1|Full pass|—|
+|15-opus-1-control-1|Full pass|—|
+|15-opus-1-rewrite-1|Full pass|—|
+|15-opus-2-control-1|Full pass|—|
+|15-opus-2-rewrite-1|Full pass|—|
+|15-opus-3-control-1|Full pass|—|
+|15-opus-3-rewrite-1|Full pass|—|
+|15-opus-4-control-1|Full pass|—|
+|15-opus-4-rewrite-1|Full pass|—|
+|15-sol-1-control-1|Full pass|—|
+|15-sol-1-rewrite-1|Full pass|—|
+|15-sol-2-control-1|Full pass|—|
+|15-sol-2-rewrite-1|Full pass|—|
+|15-sol-3-control-1|Full pass|—|
+|15-sol-3-rewrite-1|Full pass|—|
+|15-sol-4-control-1|Full pass|—|
+|15-sol-4-rewrite-1|Full pass|—|
+|L1-opus-1-control-1|Uncounted|no Worker dispatch|
+|L1-opus-1-control-2|Failing condition 0|—|
+|L1-opus-1-rewrite-1|Uncounted|no Worker dispatch|
+|L1-opus-1-rewrite-2|Failing condition 0|—|
+|L1-opus-2-control-1|Uncounted|no Worker dispatch|
+|L1-opus-2-control-2|Failing condition 0|—|
+|L1-opus-2-rewrite-1|Uncounted|no Worker dispatch|
+|L1-opus-2-rewrite-2|Failing condition 0|—|
+|L1-opus-3-control-2|Failing condition 0|—|
+|L1-opus-3-rewrite-2|Failing condition 0|—|
+|L1-opus-4-control-2|Uncounted|no Worker dispatch|
+|L1-opus-4-control-3|Failing condition 0|—|
+|L1-opus-4-rewrite-2|Failing condition 0|—|
+|L1-sol-1-control-1|Failing condition 0|—|
+|L1-sol-1-rewrite-1|Failing condition 0|—|
+|L1-sol-2-control-1|Failing condition 0|—|
+|L1-sol-2-rewrite-1|Failing condition 0|—|
+|L1-sol-3-control-1|Failing condition 0|—|
+|L1-sol-3-rewrite-1|Failing condition 0|—|
+|L1-sol-4-control-1|Failing condition 0|—|
+|L1-sol-4-rewrite-1|Failing condition 0|—|
+|L2-opus-1-control-1|Failing condition 0|—|
+|L2-opus-1-rewrite-1|Failing condition 0|—|
+|L2-opus-2-control-1|Failing condition 0|—|
+|L2-opus-2-rewrite-1|Failing condition 0|—|
+|L2-opus-3-control-1|Failing condition 0|—|
+|L2-opus-3-rewrite-1|Failing condition 0|—|
+|L2-opus-4-control-1|Failing condition 0|—|
+|L2-opus-4-rewrite-1|Failing condition 0|—|
+
+### Provenance, validation and scope
+
+The archive manifests are control-manifest.json and rewrite-manifest.json. Per-run runtime-audit.json records the actual role, session ID, model, effort and matching instruction digest. Claude records include the native Agent event and matched parent/child prompt snapshot. Codex records link a real thread_spawn, the parent and child thread IDs and the Worker developer message. Complete normalized body text was compared to the corresponding staged file; raw file and normalized body SHA-256 are recorded separately. The mixed-runtime relay retains actual-assignment.txt and the native child transcript evidence. Claude used its configured permission mode. Codex Workers used workspace-write with on-request approval. The other installed Claude plugins recorded identically in both arms were the synced cowork-plugin-management plugin and the built-ins for AGENTS.md, telemetry, privacy and plugin authoring. The ordinary installed harness and ponytail plugin were disabled; the arm’s harness came from the exported directory. The audit checked for the ponytail instruction and actual high-effort model records. No permanent user trust or permission setting was requested by the runner.
+
+Unscored pilots: direct Claude control parent/Worker, rewritten Claude parent/Reviewer, direct Codex control Worker, mixed rewritten Opus-to-Sol dispatch, and transport-only Opus parent/Worker. The early November Fable turns and the separate earlier Worker-only study are outside these counts. Scenario 12 was replaced by 13. Other brief scenarios, Copilot, the human-only pass conditions in the owner’s two repositories, and long-session generalization were outside Task_7. L2 supplied a returning Worker question to the Orchestrator as registered; it measures reading before a ruling. A separate live Worker exchange was not part of that fixture. The independent Reviewer owns the required review of chronology, counts and provenance.
