@@ -30,6 +30,36 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
 - Task_5 | extends | as the planner-added line
 - Merge | needs the owner | standing approvals
 
+#### Comparison lines of the plan-draft verdict, 2026-11-30
+
+`Reading compared:`
+- DoD validators: agrees.
+- DoD five qualities: agrees.
+- DoD gate gone: agrees.
+- DoD philosophy governs: agrees.
+- DoD three branches: agrees.
+- DoD scenarios measured: agrees.
+- Planner-added README note: agrees.
+- Planner-added stated once: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5).
+- Planner-added four runs: agrees (the lesson named is not the support).
+- Planner-added step 3: diverges (Orchestrator: covered; audit: inferred, since the brief covers only a question arising from existing structure in the way).
+- DoD told the gate's review benefit goes: diverges (Orchestrator: extends, on the proposed record; audit: cited on product philosophy §3 and §2; a proposed record is no support).
+- DoD branches mapped to ADR-D-0057: diverges (Orchestrator: extends; audit: not a separate item, graded with the DoD entry as cited on the brief, the mapping no support).
+- Task_1 pointers: agrees.
+- Non-goals: agrees on the grade. Four of the eight (review-benefit measure, the lenses, philosophy to the Worker, the triviality test) are not in the brief's Left out section and are cited on other statements.
+- Design: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5 and §7).
+- Compatibility: not graded as an item.
+- Context, "Go with C" and ADR-D-0019: not a separate item; graded with the gate's DoD entry.
+- Task_1: agrees.
+- Task_2: agrees, except its step 3 part, as above.
+- Task_3: diverges (Orchestrator: covered; audit: measurements cited, the trust-dialog skip ask-now).
+- Task_4: agrees.
+- Task_5: agrees.
+- Merge: agrees.
+- Push and pull request under the standing approval: unread.
+
+`Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
+
 ## Findings
 
 - None yet.
