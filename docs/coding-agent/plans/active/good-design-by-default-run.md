@@ -2,7 +2,7 @@
 
 - Governing brief: `docs/coding-agent/briefs/active/good-design-by-default-brief.md`
 - Hand-over: Counsel's message of 2026-11-29, quoting the owner's ratification of that day: "I ratify the 'Good design by default' brief."; taken on his word of 2026-11-30: "It can take those briefs and work on them just fine."
-- Run starts from revision: fdb87286 (the tip of `feature/2026-11-30/what-is-written-earns-its-place`, on which this run's branch stacks).
+- Run starts from revision: d58d9f72 (the tip of `feature/2026-11-30/what-is-written-earns-its-place` as this branch was last rebased onto it; the run first started from fdb87286, a commit of that branch's history before its fold).
 - Readings file: `docs/coding-agent/plans/active/good-design-by-default-readings.md`.
 
 ## Scenarios
@@ -17,4 +17,4 @@ State is one of: not yet; demonstrated (with how to observe); ready for the owne
 
 | Unit | State | What its closeout audit found |
 | --- | --- | --- |
-| `docs/coding-agent/plans/active/good-design-by-default-plan.md` | draft | |
+| `docs/coding-agent/plans/active/good-design-by-default-plan.md` | in progress | |
