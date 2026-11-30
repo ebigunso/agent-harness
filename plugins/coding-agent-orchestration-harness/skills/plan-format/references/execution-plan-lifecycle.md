@@ -41,7 +41,7 @@ If a deviation occurs mid-execution (unexpected outcome, blocked/failed, reviewe
 1) Record the insight in the Decision Log: trigger, plan delta, tradeoffs, and approval status.
 2) Surface it in the next report or wave integration and update tasks/waves/validation as needed.
 3) Apply the `improvement-loop` skill for correction events.
-4) Follow the `orchestration-harness` Replan Procedure for every discovered issue (it reads each as within the task, a change to the design, or a matter for later), and the always-active `engineering-quality-baselines` Drift Tripwires: what is inside the work a Worker was given and can be undone, it decides, does and reports; what reaches beyond that work comes to the Orchestrator when it is met.
+4) Follow the `orchestration-harness` Replan Procedure for every discovered issue (it reads each as within the task, a change to the design, or a matter for later), and the Worker's definition: what is inside the work a Worker was given and can be undone, it decides, does and reports; what reaches beyond that work comes to the Orchestrator when it is met.
 
 ## 4) Close
 
