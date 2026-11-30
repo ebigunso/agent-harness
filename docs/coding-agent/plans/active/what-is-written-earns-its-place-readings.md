@@ -217,6 +217,18 @@ Reading compared (against the heading "closeout", written before the first close
 
 Findings compared: none to compare (the readings file's Findings holds "None yet.", and no departure from a means is noted on any item line)
 
+### what-is-written-earns-its-place-plan, plan draft (the plan reopened, 2026-11-30)
+
+The items the reopen left unchanged read as under the closeout heading above. The items the reopen and its review changed:
+- DoD: the held-back sentences measured again before the merge, each on a fixture first shown able to fail, on the models the roles concerned run on; he is told for each whether a session failed without it, on which models and why; a sentence shown needed goes in before the merge | covered | brief, Directed during the run, second statement
+- Planner-added: eight counted runs per model; a sentence shown needed on one failing counted run | extends | brief, second statement ("failing is possible"; "whether a session failed without it"); the some tens of sessions he was shown
+- Context: the models the roles concerned run on, Worker on Opus 5.5 and GPT-6.2 Sol, Orchestrator on Opus 5.5 | extends | brief, second statement; the record of models in pull request 118
+- Task_11: new fixtures, shown able to fail first, pre-registered, the showing runs bounded, counted runs per model, none on Fable, isolation and provenance as Task_7 | covered | brief, second statement; brief, "What is kept" (a clean baseline)
+- Task_12: a sentence only where Task_11 shows the need, before the merge; the update note's line for it | covered | brief, second statement; "Left out, and measured" for the sentences' wording
+- Waves: Task_11, then Task_12, then the retirement gating nothing | covered | brief, second statement ("before the merge")
+- Decision Log: the reopen | covered | brief, second statement
+- Merge | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
