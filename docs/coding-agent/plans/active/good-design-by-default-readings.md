@@ -166,6 +166,19 @@ The items unchanged since the closeout read as under the closeout heading. The i
 
 `Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
 
+### good-design-by-default-plan, closeout (second, the plan extended)
+
+The readings under the first closeout heading stand for the changes of Tasks 1 to 5. The changes and calls since:
+- Brief, third and fourth statements under Directed during the run (the line for code; the trust dialog for all work) | value documents changed in range, carrying his words | brief
+- Task_6: the line written by the Orchestrator, tried on scenario 8 on Opus 5.5, six runs per arm, pre-registered; both arms 0 of 6 wholly inside; did not help | covered | brief, third statement
+- Task_7 closed with nothing added; scenario 8 not shown on Opus 5.5, said at closeout; scenario 3's telling no further round, said | covered | brief, third statement
+- Only two Workers read the reference holding the line; the result is the line placed and not taking effect, not the line read and failing | covered | product philosophy §2
+- lessons.md: the lesson on the mandate copy answered, no sentence | covered | his answer of 2026-11-30
+- Context, Rollback, Notes brought up to the branch below's closed state | extends | engineering philosophy §2
+- Decision Log: the extension; the trust-dialog reach entered late | covered | brief, Directed during the run
+- What the line trial left in his account, listed, nothing deleted | covered | product philosophy §3
+- Merge, with the stack | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
