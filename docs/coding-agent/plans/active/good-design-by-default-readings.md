@@ -253,6 +253,15 @@ The items unchanged since the last plan-draft audit read as there. The items the
 
 `Findings compared:` none recorded (the readings file's Findings section reads "None yet."). No departure from a means is noted on an item line; the brief marks no statement as a means.
 
+### good-design-by-default-plan, closeout (third, the plan reopened)
+
+The readings under the second closeout heading stand. The changes and calls since:
+- Brief, fourth statement under Directed during the run | value documents changed in range, carrying his words | brief
+- Task_8: the five qualities in the Worker's definition, trial-only, never merged; scenario 8 on Opus 5.5, six runs per arm; every candidate Worker received the default; both arms 0 of 6 wholly inside; no help; nothing placed | covered | brief, fourth statement
+- Closeout says scenario 8 is not shown on Opus 5.5 even with the default read | covered | brief, fourth statement
+- What Task_8 left in his account, listed, nothing deleted | covered | product philosophy §3
+- Merge, with the stack | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
