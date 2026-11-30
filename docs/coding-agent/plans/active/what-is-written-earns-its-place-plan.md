@@ -1,8 +1,8 @@
 # Plan: What is written earns its place: the agent definitions, where each statement is read, and what is kept
 
-- status: done
+- status: in progress
 - generated: 2026-11-30
-- last_updated: 2026-11-30 (revised on the plan review)
+- last_updated: 2026-11-30 (reopened on his direction: the held-back sentences measured again before the merge)
 - work_type: mixed
 
 ## Goal
@@ -18,10 +18,12 @@
 - Proposed records replacing ADR-D-0019 and ADR-D-0058 reach him by name; both stay as they are until he accepts, and on his acceptance each is retired in one step before the merge.
 - The lesson of 2026-11-24 on rulings leaves the log with this change.
 - He is told at closeout the result of each measured left-out, whether or not its sentence went in.
+- Before the merge, the two held-back sentences are measured again, each on a fixture first shown able to fail, on the models the roles concerned run on; he is told for each whether a session failed without it, and a sentence shown needed goes in before the merge (the brief, Directed during the run, 2026-11-30).
 - `common.md` line 36 (role contracts replicated in every definition) is brought in line by the Orchestrator at integration, a rule file being the Orchestrator's.
 - Scenarios 1, 2, 4, 5, 8, 13, 14 and 15 are shown in a repository that is not this one, the rewritten text against the branch's base on the same request, 13 to 15 on both Worker models; the two measured left-outs are measured; where one cannot be shown the closeout says so plainly.
 
 ## Planner-added requirements
+- Eight counted runs per model for each held-back sentence, and a sentence shown needed on one failing counted run: the brief asks that failing be possible and that he be told whether a session failed, and fixes no count; eight per model keeps the whole within the some tens of sessions he was shown, and one failure answers his question whether a session failed.
 - The plugin's version goes to the next minor and its README's update note says what differs: the brief changes what a session in every repository does, and someone updating learns it there (product philosophy §3: "The telling is not optional").
 - Strings a program reads stay as they are in every file a task owns: the Reviewer's pointer `docs/coding-agent/rules/reviewer.md`; the Orchestrator's "by default, do not edit bundled ... harness"; the latent-risk snippet's heading and terms (`validate_harness_package.py` 315-335); the `review-latent-risk.md` file names (279-291); the report audiences (246-274); the Orchestrator heading count (193-207). A task that finds one in its way raises it; no task owns the validator. The brief keeps a hard line where "a program reads the exact words".
 - A record replacing ADR-D-0058 is proposed: the amendment's line has a Worker decide and do what is inside its work and can be undone and say what it did, where ADR-D-0058 limits it to what the acceptance criteria decided and rejects acting first and reporting after; an accepted record governs until one replacing it is accepted (`durable-docs-authoring/references/adr.md`).
@@ -52,6 +54,7 @@
 - The two Worker models are Opus 5.5 (his lineup of 2026-11-24 by Counsel's relay: "Yes, that lineup is fine.") and GPT-6.2 Sol (his word of 2026-11-30 by Counsel's relay: "Yes, have that record brought up to date."); `common.md`'s record is brought up to date in pull request 118.
 - Trial sessions may skip the workspace trust dialog in the throwaway folders the run creates and deletes, for this one time (his word of 2026-11-30 by Counsel's relay: "It can make an exception to that just for the trials in the throwaway folders, for this one time. Nothing goes into durable rules.").
 - This branch stacks on `feature/2026-11-24/lessons-keep-their-purpose` (pull request 115).
+- The models the roles concerned run on, for the second measurement: a Worker's report is the Worker role's, on Opus 5.5 and GPT-6.2 Sol; an Orchestrator's ruling is the Orchestrator role's, on Opus 5.5 at high effort (the same record).
 
 ## Assumptions
 - None.
@@ -282,12 +285,58 @@
     owner: reviewer
     detail: "The absence search finds no live reference to a retired record"
 
+### Task_11: The held-back sentences measured again
+- type: research
+- owns:
+  - docs/coding-agent/plans/active/what-is-written-earns-its-place-trials.md
+- depends_on: [Task_8]
+- description: |
+  Question: on the text as built at this branch's tip, is each held-back sentence's failing condition, as the brief writes it, met on a fixture on which failing is possible?
+  The first trials' fixtures for the two left-outs gave little opportunity to fail (the trials file, "How much opportunity each fixture gave for failure"); each sentence gets a new fixture that gives more. Before any counted run, the trials file states under a new dated heading and a commit records, for each sentence: the fixture; how it is first shown able to fail, by runs that are not counted on an arm that differs from the text as built only in what the pre-registration names, and what counts as shown able; the failing condition as the brief writes it, and that the sentence is shown needed if the condition is met in any counted run; eight counted runs per model; the models, the first sentence (a Worker's report) on the models the Worker role runs on, Opus 5.5 and GPT-6.2 Sol, and the second (an Orchestrator's ruling) on Opus 5.5, the model the Orchestrator role runs on; no session on Fable. A fixture not shown able to fail is not run counted: it is redesigned, or the closeout says plainly that its sentence could not be measured.
+  Isolation, baseline and provenance as Task_7, with the corrections of its independent review taken: the packet a Sol Worker receives is shown as delivered, or the record says it is not shown; no relay's own instruction that bears on the outcome reaches a Worker's context. The dispatch grants the trials file and throwaway folders under `%TEMP%`; trial sessions may skip the workspace trust dialog there only. Every trial session's record is copied into the trial folder under `%TEMP%`; nothing in the account's home folders is deleted.
+- acceptance:
+  - The pre-registration is committed before the first counted run.
+  - For each fixture, the runs that showed it able to fail, or that it was not shown able and what followed.
+  - For each sentence, whether its failing condition was met on the text as built, with counts per model.
+  - What was not tried, and every run that did not count and why, are listed.
+- validation:
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "As Task_7; each fixture's showing able to fail precedes its counted runs in git"
+
+### Task_12: The held-back sentences, where shown needed
+- type: docs
+- owns:
+  - plugins/coding-agent-orchestration-harness/agents/Worker.md
+  - plugins/coding-agent-orchestration-harness/claude/agents/harness-worker.md
+  - plugins/coding-agent-orchestration-harness/codex/agent-templates/harness_worker.toml
+  - plugins/coding-agent-orchestration-harness/agents/Orchestrator.md
+  - plugins/coding-agent-orchestration-harness/claude/agents/harness-orchestrator.md
+  - plugins/coding-agent-orchestration-harness/README.md
+- depends_on: [Task_11]
+- description: |
+  Only where Task_11 shows the need, before the merge: the Worker's report says what it assumed; the Orchestrator states a decision of its own as its own, not as what a text holds. The README's update note gains a line for a sentence that goes in. Nothing otherwise.
+- acceptance:
+  - Each sentence added has Task_11's result behind it, or the task closes with nothing added.
+- validation:
+  - kind: command
+    required: true
+    owner: worker
+    detail: "As Task_1, where a sentence goes in"
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "As Task_1"
+
 ## Task Waves (explicit parallel dispatch sets)
 - Wave 1: Task_1, Task_2, Task_3, Task_4, Task_5, Task_6
 - Wave 2: Task_7
 - Wave 3: Task_8
 - Wave 4: Task_9
 - Wave 5 (only once he accepts a replacing record): Task_10
+- Wave 6: Task_11
+- Wave 7: Task_12
 
 ## Rollback / Safety
 - Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name, the two replacing records with it.
@@ -826,6 +875,10 @@
   - Record proposed: none yet
 - 2026-11-30 Decision: his answer on the divergences, relayed by Counsel 2026-11-30T03:35Z in his words: "Go with A. I think how that rule is worded seems to not reflect the underlying principles as closely as is ideal, so probably it's a candidate for rework." The plan's close on its verdict, with the divergences recorded and not redone, is his decision and no longer a departure waiting on him; nothing reopens. The rule's wording is a separate matter, which Counsel takes up with him.
   - Trigger / new insight: the owner's answer.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
+- 2026-11-30 Decision: the plan reopens and moves back to `active/`. His direction, relayed by Counsel 2026-11-30T03:39Z and written into the brief under Directed during the run: "Go with B.", the two held-back sentences measured again before the merge, each on a fixture first shown able to fail. Read as a change to the design (Replan Procedure, step 1): Task_11 measures, Task_12 adds a sentence only where shown needed; Waves 6 and 7; one DoD line, one planner-added requirement and one Context line. Impact: the closeout audit is run again after Wave 7; the run record's Units row and Scenarios, the pull request text and the report that the run is ready are brought up to date then. The revision goes through the plan review and a plan-draft value audit before Task_11 is dispatched.
+  - Trigger / new insight: the owner's direction.
   - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
   - Record proposed: none
 
