@@ -140,6 +140,17 @@ The plan is unchanged since the first plan-draft audit. The readings under the f
 
 `Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
 
+### good-design-by-default-plan, plan draft (the plan extended for the line for code, 2026-11-30)
+
+The items unchanged since the closeout read as under the closeout heading. The items the extension and its review changed:
+- DoD: the line for code tried on scenario 8 on Opus 5.5, in only if it helps; otherwise scenario 8 said not shown on Opus; scenario 3's telling no further round, said | covered | brief, Directed during the run, third statement
+- Planner-added: six counted runs per arm, a fresh arm without the line, "helps" meaning more runs wholly inside with at least half | extends | brief, third statement; the some twelve runs he was shown
+- Task_6: the Orchestrator writes the line, final and checked before the pre-registration; a trial-only candidate commit; fixture and grading frozen from Task_3; Opus 5.5 at high effort; no relay | covered | brief, third statement; "The line that then goes in is for code, names no layers, and says which way parts depend on each other"
+- Task_7: the line word for word as measured, only if it helps; the update note's line | covered | brief, third statement
+- Context, Rollback, Notes: the branch below closed, ADR-D-0153 accepted, the merge waiting on the stack's acceptance | extends | his acceptance of 2026-11-30
+- Decision Log: the extension; the trust-dialog reach entered late | covered | brief, Directed during the run
+- Merge | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
