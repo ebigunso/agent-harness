@@ -220,6 +220,39 @@ The items unchanged since the last plan-draft audit read as there. The items the
 - Decision Log: the reopening | covered | brief, fourth statement
 - Merge | needs the owner | standing approvals
 
+#### Comparison lines of the plan-draft verdict on the reopened plan, 2026-11-30
+
+`Reading compared:` against `<working tree>\docs\coding-agent\plans\active\good-design-by-default-readings.md`: the heading for the reopened plan, and for unchanged items the earlier plan-draft headings it points back to.
+- DoD, validators: agrees.
+- DoD, five qualities: agrees.
+- DoD, the gate gone: agrees. Its closeout-telling part diverges: read `extends` (the record replacing ADR-D-0019), graded `cited` on product philosophy §3 and §2.
+- DoD, philosophy governs: agrees.
+- DoD, three branches: agrees. The mapping to ADR-D-0057 was read `extends` as its own item; I graded it inside the DoD line, `cited` on the brief, the mapping no support.
+- DoD, scenarios 3 and 8 measured: agrees.
+- DoD, the line for code: agrees.
+- DoD (new), the default in front of the Worker: agrees.
+- Planner-added (new), the definition, six runs, "helps": agrees (`extends` against `inferred`).
+- Planner-added, six runs for the line for code: agrees.
+- Planner-added, stated once: diverges. Read `extends`; graded `cited` (engineering philosophy §5).
+- Planner-added, README note: agrees.
+- Planner-added, four runs: agrees.
+- Planner-added, step 3: diverges. Read `covered`; graded `inferred`, because the brief covers only the existing-structure case.
+- Non-goals: agrees.
+- Design: diverges. Read `extends`; graded `cited` (engineering philosophy §5 and §7).
+- Compatibility: agrees.
+- Task_1, Task_2, Task_3, Task_4, Task_6, Task_7: agrees.
+- Trust-dialog skip: agrees for Task_3; unread for Task_6 and Task_8.
+- Task_5: agrees.
+- Task_8: agrees.
+- Decision Log, the extension and the late entry: agrees.
+- Decision Log, the reopening: agrees.
+- Decision Log impact, the pull request's text brought up to date: unread.
+- Push and pull request: unread.
+- Merge: agrees.
+- The readings' "Context" lines are not items under the mandate and were not graded.
+
+`Findings compared:` none recorded (the readings file's Findings section reads "None yet."). No departure from a means is noted on an item line; the brief marks no statement as a means.
+
 ## Findings
 
 - None yet.
