@@ -151,6 +151,21 @@ The items unchanged since the closeout read as under the closeout heading. The i
 - Decision Log: the extension; the trust-dialog reach entered late | covered | brief, Directed during the run
 - Merge | needs the owner | standing approvals
 
+#### Comparison lines of the plan-draft verdict on the extended plan, 2026-11-30
+
+`Reading compared:` (against the heading "plan draft (the plan extended for the line for code, 2026-11-30)"; that heading says the unchanged items read as under the closeout heading, which lists changes and not plan items, so the unchanged plan items are compared with the first plan-draft heading's readings as amended by the second)
+- DoD, the line for code tried on Opus 5.5: agrees (covered / cited).
+- Planner-added six runs, fresh arm, "helps": agrees (extends / inferred).
+- Task_6: agrees (covered / cited), its count and rule graded on the planner-added line.
+- Task_7: agrees for the line (covered / cited); its update-note line diverges (Orchestrator: covered; audit: inferred, extending product philosophy §3).
+- Context, Rollback, Notes (the branch below closed, ADR-D-0153 accepted, the merge waiting on the stack): diverges (Orchestrator: extends, on his acceptance of 2026-11-30; audit: not a separate item, an acceptance no file here shows is no support; the removal is cited on the brief and the merge is ask-now as stated).
+- Decision Log, both entries: agrees (covered / cited).
+- Merge: agrees.
+- Task_6's trust-dialog skip: unread (audit: cited on the brief's second Directed statement).
+- Unchanged items: DoD validators, five qualities, gate gone, philosophy governs, three branches, scenarios measured: agrees. Planner-added README note: agrees. Stated once: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5). Four runs: agrees (the lesson is not the support). Step 3: diverges (Orchestrator: covered; audit: inferred, the brief covering only a question from existing structure in the way). Non-goals: agrees. Design: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5 and §7). Compatibility: agrees. Task_1, Task_2 (but its step 3 part, as above), Task_3 measurements, Task_3 trust-dialog skip, Task_4, Task_5: agrees. Push, pull request and rebase: unread.
+
+`Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
+
 ## Findings
 
 - None yet.
