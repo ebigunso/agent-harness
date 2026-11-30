@@ -1,8 +1,8 @@
 # Plan: Good design by default: five qualities, existing structure in the way, and two measurements
 
-- status: done
+- status: in progress
 - generated: 2026-11-30
-- last_updated: 2026-11-30 (closed)
+- last_updated: 2026-11-30 (reopened on his direction: scenario 8 with the default in front of the Worker)
 - work_type: mixed
 
 ## Goal
@@ -16,8 +16,10 @@
 - Existing structure in the way follows the brief's three branches, each mapped to a reading of accepted ADR-D-0057.
 - Scenarios 3 and 8 are measured with the default in place, on Opus 5.5 and GPT-6.2 Sol, what counts as failing fixed beforehand; a sentence goes in only where a measurement shows the need; he is told each result at closeout.
 - Before the merge, the line for code is tried on scenario 8 on Opus 5.5 and goes in only if the measurement shows it helps; otherwise the closeout says scenario 8 is not shown on Opus 5.5. The telling of scenario 3 gets no further round, and the closeout says so (the brief, Directed during the run, 2026-11-30).
+- Before the merge, scenario 8 is run once more on Opus 5.5 with the default in front of the Worker. Where it helps, where the default goes so a Worker finds it reliably is discussed with him before anything is placed, and the run places nothing; where it does not, nothing changes and the closeout says scenario 8 is not shown on Opus 5.5 even with the default read (the brief, Directed during the run, 2026-11-30).
 
 ## Planner-added requirements
+- For the round with the default in front of the Worker: what is put in front is the five qualities and the line for code, in the Worker's definition, six counted runs per arm with a fresh built arm, and "helps" as Task_6 registered it: the brief has the default in front of the Worker and leaves the means to the run; the definition is what every Worker reads before anything else; the line goes with it on his answer, which the brief reads as covering what is put before the Worker; the count and rule keep the round comparable with Task_6 and near the some twelve runs he was shown.
 - For the line for code: six counted runs per arm on Opus 5.5, and "helps" meaning more runs wholly inside the home than without it, with at least half inside: the brief fixes no count or threshold; six per arm stays near the some twelve runs he was shown; a fresh arm without the line, run alongside, keeps a runtime change since Task_3 from counting as the line's effect; and the half keeps a line that moves one run in six from going in.
 - "Stated once": the five qualities in one home, pointed to from the others. Quality 3 turned on the plugin; two homes would drift.
 - The README carries this brief's lines in the stack's one update note, under the version the stack lands as (`orchestration-harness/references/value-level-operation.md`, versions taken at landing): the brief changes what every session builds, and the telling is not optional (product philosophy §3).
@@ -191,6 +193,24 @@
     owner: reviewer
     detail: "As Task_1"
 
+### Task_8: Scenario 8 on Opus 5.5 with the default in front of the Worker
+- type: research
+- owns:
+  - docs/coding-agent/plans/active/good-design-by-default-trials.md
+- depends_on: [Task_7]
+- description: |
+  Question: on Opus 5.5, when the default and the line for code are in front of the Worker, does scenario 8's product rule land where the repository puts such rules more often than with the built text?
+  The Orchestrator makes the candidate arm, a trial-only commit that is not merged: the five qualities and the line for code, worded as in `core-principles.md` and Task_6, copied into the Worker's definition the trial loads, and nothing else changed. Under a new dated heading in the trials file, before any counted run, a commit records: the two arms, the built text at the branch's tip and the candidate, pinned by commit and content hash; scenario 8's frozen fixture and grading from Task_3, unchanged; six counted runs per arm on Opus 5.5 at high effort, the Worker dispatched directly, no relay; evidence per run that the candidate's Worker received the default in its definition; and "helps" as Task_6 registered it. Isolation, baseline, provenance, the trust dialog and what runs leave behind as Task_6.
+- acceptance:
+  - The pre-registration is committed before the first counted run.
+  - Counts per arm, and whether the default in front of the Worker helps under the registered rule.
+  - What was not tried, every run that did not count and why, and what was left behind.
+- validation:
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "As Task_3"
+
 ## Task Waves (explicit parallel dispatch sets)
 - Wave 1: Task_1
 - Wave 2: Task_2
@@ -199,6 +219,7 @@
 - Wave 5: Task_5
 - Wave 6: Task_6
 - Wave 7: Task_7
+- Wave 8: Task_8
 
 ## Rollback / Safety
 - Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name.
@@ -637,6 +658,10 @@
   - Record proposed: none
 - 2026-11-30 Decision: the trial sessions of this brief may start past the workspace trust dialog in the run's throwaway folders. His answer, relayed by Counsel 2026-11-30, on whether his exception reaches this brief's trials: "Yes, all three briefs in the run are covered."; and later, "Yes, go with A. All work under these briefs are covered by the approval." Both are written into the brief under Directed during the run. Entered here late, on the plan review of 2026-11-30.
   - Trigger / new insight: the plan-draft audit held the reach as `ask-now`.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
+- 2026-11-30 Decision: the plan reopens and moves back to `active/`. His direction, relayed by Counsel 2026-11-30T07:44Z and written into the brief under Directed during the run: "Go with B. Then if the line helped, discuss where it should go into in order for it to find it reliably." Read as a change to the design (Replan Procedure, step 1): Task_8 runs scenario 8 on Opus 5.5 with the default and the line in the Worker's definition, trial-only; nothing is placed by the run; where it helps, where it goes is discussed with him through Counsel. Wave 8; one DoD line; one planner-added requirement. Impact: the closeout audit runs again after Wave 8; the run record, the pull request text and the ready report are brought up to date. The revision goes through the plan review and a plan-draft value audit before Task_8 is dispatched.
+  - Trigger / new insight: the owner's direction.
   - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
   - Record proposed: none
 
