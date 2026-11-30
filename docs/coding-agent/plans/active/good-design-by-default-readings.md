@@ -179,6 +179,38 @@ The readings under the first closeout heading stand for the changes of Tasks 1 t
 - What the line trial left in his account, listed, nothing deleted | covered | product philosophy §3
 - Merge, with the stack | needs the owner | standing approvals
 
+#### Comparison lines of the second closeout verdict, 2026-11-30
+
+`Reading compared:` (against the headings "closeout" and "closeout (second, the plan extended)")
+- core-principles, five qualities: agrees.
+- SKILL.md precedence line: agrees for the philosophy; the reach to the repository's rules is unread (audit: inferred).
+- architecture-gates deleted, pointers, At Risk, rubric line: agrees.
+- "Abstraction-first design" deleted: diverges (Orchestrator: extends; audit: cited on the brief's redundancy constraint and quality 4).
+- "If tripped" cut to a pointer: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5 and the brief).
+- Reach of a consumer: agrees.
+- Pointer lines: agrees.
+- lifecycle-gates, three branches: agrees.
+- lifecycle-gates step 3: agrees.
+- Report contracts: agrees.
+- Trials measured, neither failing condition met: agrees (covered / cited), the gap between "measured" and "shown" now answered by the brief's third Directed statement.
+- Task_4 closed with nothing added: agrees.
+- README note: agrees.
+- Gate's review benefit unmeasured, told at closeout: diverges (Orchestrator: extends; audit: cited on the brief and product philosophy §2 and §3).
+- Arms pinned, default arm at ba503597: agrees.
+- execution-plan-lifecycle pointer: agrees.
+- Task_6, the line written, tried, pre-registered, did not help: agrees for the trial and the line's words (covered / cited); diverges for six runs per arm and the "helps" rule, which the reading folds in as covered (audit: inferred, the brief fixing no count or threshold).
+- Task_7 closed with nothing added, scenario 8 not shown on Opus and scenario 3's telling said at closeout: agrees.
+- Only two Workers read the reference holding the line: agrees (covered on product philosophy §2; audit: a note on the Task_7 line, the telling owed).
+- lessons.md, the lesson answered: agrees on the grade (covered / cited); the support differs (Orchestrator: his answer of 2026-11-30, which no file here shows; audit: engineering philosophy §2 and §7).
+- Context, Rollback, Notes brought up to the branch below's closed state: agrees (extends / inferred), graded with the rebase.
+- Decision Log, both entries: agrees.
+- What the line trial left in his account: agrees.
+- Brief statements changed in range: not a graded item; named on the record line. The reading says "third and fourth statements"; the brief has three under that heading.
+- Merge: agrees.
+- Unread: the counting rule for scenario 8; four runs per arm; the trust-dialog skip at closeout; what Task_3 left in the owner's account; `Worker.md` left as it is; the lesson candidate not promoted; the wave 2 review deletion; the seats for Task_3 and Task_6; divergences recorded and not redone; the hold on pushing after the first closeout; the push and pull request.
+
+`Findings compared:` none recorded (the readings file's Findings section reads "None yet."); no departure from a means is noted on any item line, the brief marking no statement as a means.
+
 ## Findings
 
 - None yet.
