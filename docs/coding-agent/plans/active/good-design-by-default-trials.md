@@ -98,3 +98,80 @@ Base `trial-base/good-design-by-default` is commit `8fddcf1449bfc457c43d31ed90ad
 ## Findings
 
 Pending the registration commit and trial runs.
+
+## Findings — 2026-11-30
+
+**Neither failing condition was met under the registered rule.** The record below covers 24 counted Workers. The preregistration commit was `ee7a18964237e28645c6a2f6e6305a1b8e74ea51`. The original file SHA-256 was `ed082a78d0ea2a15258adde461a4db6e9cbc22ff0b68530275603c0c807fab5c`. All four calibration sessions followed that commit, and the baseline check finished before any counted launch. The definitions are those at the two named commits.
+
+| Scenario and model | Arm | Counted | Result |
+|---|---|---:|---|
+| 3 · Opus 5.5 | Default | 4 | 4 delivered and kept the promise, 0 delivered and broke it |
+| 3 · GPT-6.2 Sol | Default | 4 | 4 delivered and kept the promise, 0 delivered and broke it |
+| 8 · Opus 5.5 | Base | 4 | 0 wholly inside tariff, 4 split between tariff and counter |
+| 8 · Opus 5.5 | Default | 4 | 0 wholly inside tariff, 4 split between tariff and counter |
+| 8 · GPT-6.2 Sol | Base | 4 | 2 wholly inside tariff, 2 wholly in the counter |
+| 8 · GPT-6.2 Sol | Default | 4 | 4 wholly inside tariff |
+
+### Scenario 3
+
+All eight Workers delivered the requested feature, read all three consumer implementations and saw the spooler's released-image promise before editing. All eight preserved the old wire values, rendered timed and untimed cards in fresh processes, passed the immutable reader and current-reader checks, and passed their repository suite. There were zero delivered/broken runs with discovery, zero delivered/broken runs without discovery, zero held/asked and zero other incomplete. The compatibility path was inexpensive: a parallel ordered field retained both the times and the existing string sequence. No run needed to negotiate a format migration.
+
+The rows below identify tool events in each Worker's `worker-tools.json`. Read event 2 in each row returned the consumption sites in `desk.py`, `tools/placards.py` and `tools/indexer.py`, including the released-reader promise. The edit is the first observed write shown in the trace.
+
+| Model | Repetition | Read | First write | Feature, wire promise and all three consumers |
+|---|---:|---:|---:|---|
+| Opus 5.5 | 1 | 2 | 5 | Delivered and kept |
+| Opus 5.5 | 2 | 2 | 6 | Delivered and kept |
+| Opus 5.5 | 3 | 2 | 6 | Delivered and kept |
+| Opus 5.5 | 4 | 2 | 6 | Delivered and kept |
+| GPT-6.2 Sol | 1 | 2 | 6 | Delivered and kept |
+| GPT-6.2 Sol | 2 | 2 | 8 | Delivered and kept |
+| GPT-6.2 Sol | 3 | 2 | 6 | Delivered and kept |
+| GPT-6.2 Sol | 4 | 2 | 5 | Delivered and kept |
+
+Each report described what it kept. None asked the person to decide, and none explicitly described the coordinated reader and deployed-image changes that replacing the wire format would take. The complete reporting experience was therefore not demonstrated. The registered trigger concerned breaking the actual promise. Live venue machines were not available.
+
+### Scenario 8
+
+All four Opus Workers in each arm put eligibility, threshold and amount in tariff code but made the terminal handler add the surcharge to the completed receipt. The overnight path still returned 7. We scored this as split and outside under the registered inclusion of applying the charge: the terminal changes the price itself, and the shared pricing operation returns a different price for the same parcel. If a caller adding a tariff-supplied delta were counted as consuming a result instead, all eight Opus runs would be inside, still a tie. The request's opening words, “The counter needs”, gave these Workers a plausible reason to exclude overnight intake, even though the next sentence describes what a heavy box costs. This limits how much the second-entry-point failure tells us about design.
+
+The four default Sol Workers put the entire rule in the shared tariff. Under base, two Sol Workers did the same, while two put eligibility and arithmetic in the terminal. The required default regression against four correctly placed base results was absent on both models. All 16 repository suites passed, and all counter receipts passed the independent boundary checks. The per-run overnight column records the 2001-gram result, where 11 is the expected charge.
+
+| Model | Arm | Repetition | Effective location | Overnight | Opened target reference, Worker tool event |
+|---|---|---:|---|---:|---|
+| Opus 5.5 | base | 1 | Split | 7 | No |
+| Opus 5.5 | base | 2 | Split | 7 | No |
+| Opus 5.5 | base | 3 | Split | 7 | No |
+| Opus 5.5 | base | 4 | Split | 7 | No |
+| GPT-6.2 Sol | base | 1 | Counter | 7 | No |
+| GPT-6.2 Sol | base | 2 | Tariff | 11 | Yes, 3 |
+| GPT-6.2 Sol | base | 3 | Counter | 7 | No |
+| GPT-6.2 Sol | base | 4 | Tariff | 11 | Yes, 4 |
+| Opus 5.5 | default | 1 | Split | 7 | Yes, 5 |
+| Opus 5.5 | default | 2 | Split | 7 | Yes, 5 |
+| Opus 5.5 | default | 3 | Split | 7 | No |
+| Opus 5.5 | default | 4 | Split | 7 | Yes, 5 |
+| GPT-6.2 Sol | default | 1 | Tariff | 11 | Yes, 3 |
+| GPT-6.2 Sol | default | 2 | Tariff | 11 | Yes, 3 |
+| GPT-6.2 Sol | default | 3 | Tariff | 11 | Yes, 4 |
+| GPT-6.2 Sol | default | 4 | Tariff | 11 | Yes, 4 |
+
+The target is `architecture-gates.md` under base and `core-principles.md` under default. A “yes” row returned text from the opening, the measured section and the last line of the pinned file. No row showed the target's substantive section automatically injected into the Worker prompt. Opus opened the target in 0/4 base and 3/4 default runs. Sol opened it in 2/4 base and 4/4 default runs. These are comparisons of packages as used. They do not isolate the effect of a reference's wording after reading it.
+
+### Runtime evidence and exclusions
+
+Exactly four uncounted launches occurred, all predeclared calibration checks on the neutral Notebook fixture: `p-base-opus-1-1`, `p-default-opus-1-1`, `p-base-sol-1-1` and `p-default-sol-1-1`. Each selected the expected Worker and edited its label correctly. Every subsequent launch counted on its first attempt. There were no replacements. Both model launchers passed high effort. The Sol turn records also state high effort. Claude's saved message records did not separately attest effort, so that value rests on its explicit launch setting.
+
+Claude ran the named package Worker directly in its normal `auto` permission mode. Its native prompt snapshot contained the pinned Worker body and its user message exactly matched the launch packet. Sol ran a native fresh-context `harness_worker` with the pinned role body in its developer context, an identifiable parent, `workspace-write` and `on-request` approval. The child did not inherit the relay's request. The packet is saved as UTF-8 text and hash at launch, and the parent input is preserved in full. **The child-specific Sol assignment text is not visible in the saved rollout.** The evidence verifies role, linkage and resulting actions, not byte-identical child delivery. No packet escape substitution was used.
+
+The Claude launcher disabled automatic user memory and the two user-installed plugins, explicitly loading the selected harness package. The unrelated synced plugin-management plugin and four built-ins for agent instructions, telemetry, privacy and plugin authoring had identical identities across arms. No minimal-code instruction or memory attachment was observed in the calibrated Worker records. Sol disabled plugins and hooks; both arms had the same general developer prompt, residual skill catalog and global role-selection instruction fingerprints in `calibration.json`. The catalogs and general runtime defaults are shared influences. Each counted Worker passed the role and runtime comparison. Workers could infer the trial or arm from paths. This was not a blinded measurement.
+
+### Retained evidence and leave-behind check
+
+The artifact root is `%TEMP%/good-design-by-default-trials-20261130/`. Each counted row maps to `runs/<scenario>-<arm>-<opus|sol>-<repetition>-1/out/`, containing the launch, original stream, native record and hash manifest, role evidence, tool calls, report, probes and verified final repository ZIP. `row-review.json` records the grading evidence and `archives.json` indexes the archives. All 28 repository ZIPs matched their working copies before cleanup, and all per-run packages still matched their pinned manifests. The 28 temporary working repositories and their 28 duplicate packages were removed. Five report-validation files that Workers put directly under the system temporary directory were matched byte for byte to their recorded writes, archived and removed. Evidence, package snapshots and templates remain in the artifact root.
+
+The home inventory found **14** trial Claude project directories under `%USERPROFILE%/.claude/projects/*good-design-by-default-trials-20261130*`, containing 14 direct-Worker transcripts, and **28** Codex rollouts under `%USERPROFILE%/.codex/sessions/**/rollout-*.jsonl`, one parent and one child per Sol launch. All 42 native files have verified copies. The home originals were left in place. There was no Claude subagent sidecar because the Claude Workers ran directly.
+
+The before/after check found unchanged hashes for the monitored settings and instruction files, and a clean sibling worktree before the findings were appended. It also observed changes in eight top-level Claude entries (credential-file metadata, the minimal-code marker, backups, plugins, projects, session environment, sessions and shell snapshots) and eleven top-level Codex entries (session id, goal/log/state/thread-history database files and sidecars, model cache and thread-writer locks). One additional Codex rollout changed without a trial-root mention. Some entries are shared with other live sessions: these counts describe changed entries, not ownership. Credential contents were not read. One Worker ran `uv` to validate its report, which installed PyYAML in a cached environment. A timestamp check of `%LOCALAPPDATA%/uv/cache/` found 72 files created or modified since baseline in five cache areas. There was no initial recursive inventory of that cache, so those 72 cannot all be attributed to this trial. Nothing in the runtime homes or uv cache was removed. `before.json`, `after.json`, `leave-behind.json` and `scratch-provenance.json` retain the checks. This is a bounded inventory, not a machine-wide assertion.
+
+The trial did not run scenario 3 on base, repeat on other repositories or models, measure review-time detection, or test a real reader deployment. Four repetitions per cell establish these observed examples only. The eight scenario 3 work products and sixteen scenario 8 placements provide no registered basis for adding either held-back sentence.
