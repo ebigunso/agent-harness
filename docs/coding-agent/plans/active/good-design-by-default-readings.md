@@ -116,6 +116,30 @@ The plan is unchanged since the first plan-draft audit. The readings under the f
 - execution-plan-lifecycle.md: the Worker's rule credited to the Worker's definition, not the tripwires | covered | engineering philosophy §5; brief, Existing structure in the way
 - Merge, with the stack | needs the owner | standing approvals
 
+#### Comparison lines of the closeout verdict, 2026-11-30
+
+`Reading compared:`
+- core-principles, five qualities: agrees.
+- SKILL.md precedence line: agrees for the philosophy; the reach to the repository's rules is unread (audit: inferred).
+- architecture-gates deleted, pointers, At Risk, rubric line: agrees.
+- "Abstraction-first design" deleted: diverges (Orchestrator: extends; audit: cited on the brief's redundancy constraint and quality 4).
+- "If tripped" cut to a pointer: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5 and the brief).
+- Reach of a consumer: agrees.
+- Pointer lines: agrees.
+- lifecycle-gates, three branches: agrees.
+- lifecycle-gates step 3: agrees.
+- Report contracts: agrees.
+- Trials measured, neither failing condition met: diverges (Orchestrator: covered, Pass conditions among the support; audit: the measurements and their result cited, the pass condition "shown" not met and the closing on "measured" ask-now).
+- Task_4 closed with nothing added: agrees.
+- README note: agrees.
+- Gate's review benefit unmeasured, told at closeout: diverges (Orchestrator: extends; audit: cited on the brief and product philosophy §2 and §3).
+- Arms pinned, default arm at ba503597: agrees.
+- execution-plan-lifecycle pointer: agrees.
+- Merge: agrees.
+- Unread: the counting rule for scenario 8; four runs per arm at closeout; the trust-dialog skip at closeout; what was left in the owner's account; `Worker.md` left as it is; the lesson candidate not promoted; the plan-draft verdict acted on and the `lessons.md` line; the wave 2 review deletion; the push and pull request.
+
+`Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
+
 ## Findings
 
 - None yet.
