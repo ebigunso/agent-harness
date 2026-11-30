@@ -28,7 +28,7 @@ Tests:
 
 ## Gate-fail precedence
 
-If any relevant architecture, language, framework, or repository-required validation gate is **Fail**, the change is blocking and cannot be approved unless explicitly waived.
+If any relevant language, framework, or repository-required validation gate is **Fail**, the change is blocking and cannot be approved unless explicitly waived.
 
 ## Required Companion Check
 

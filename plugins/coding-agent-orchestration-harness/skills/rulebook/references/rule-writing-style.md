@@ -2,6 +2,8 @@
 
 Goal: a rule protects something its reader can name and reduces rework. A rule is text that binds and is written as `durable-docs-authoring` states: it says what it protects and why, and leaves the case it does not list to its reader, with no list of exceptions.
 
+A rule file is built to what good design means by default, stated once for every kind of work in `engineering-quality-baselines/references/core-principles.md#good-design-by-default`.
+
 Prefer:
 - One sentence per rule, its reason included.
 - Clear scope and trigger.
