@@ -1056,6 +1056,10 @@
   - Trigger / new insight: the owner's answer.
   - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
   - Record proposed: none
+- 2026-11-30 Decision: accepted ADR-D-0057's two lines are reworded on his word, its decision untouched. By Counsel's relay of 2026-11-30T04:03Z, quoting him, shown the choice the acceptance ask put (reword the two lines on his word, or propose a record replacing ADR-D-0057), the two lines (its "Not covered" clause, that everything else a Worker finds "waits for the Orchestrator's ruling", and its Validation line, reading against a Worker that does what is inside its work), and that its decision stands: "Reword the two lines of ADR-D-0057." Read as within the task as given (Replan Procedure, step 1): the plan put this very choice to him with the acceptance ask, and the two lines restate the rule of ADR-D-0058, which Task_10 retires. Task_10, whose owns cover the decision records, rewords them to agree with the accepted record replacing ADR-D-0058 and changes nothing else in ADR-D-0057; the closeout lists it among the records reworded after acceptance, and the closeout audit checks that nothing beyond the two lines changed.
+  - Trigger / new insight: the owner's answer.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
 
 ## Notes
 - None.
