@@ -229,6 +229,32 @@ The items the reopen left unchanged read as under the closeout heading above. Th
 - Decision Log: the reopen | covered | brief, second statement
 - Merge | needs the owner | standing approvals
 
+#### Comparison lines of the plan-draft verdict on the reopened plan, 2026-11-30
+
+Reading compared: (readings taken from the heading "plan draft (the plan reopened, 2026-11-30)", and for unchanged items from the earlier plan-draft headings; the closeout heading reads changes, not plan items)
+- DoD validators; definitions; Worker line and Reviewer; assignments and view; forms; records (covered for ADR-D-0019, extends for ADR-D-0058); lesson; scenarios and left-outs; the second measurement: agrees
+- DoD each statement where its reader reads: diverges (Orchestrator `extends`; auditor `cited`, engineering philosophy §5)
+- DoD `common.md` line 36: agrees (read with the planner-added line, `extends`)
+- Planner-added, all five: agrees
+- Non-goals, all four: agrees
+- Design: diverges (Orchestrator `extends`; auditor `cited`, engineering philosophy §5 and §7 and the brief's every-repository constraint)
+- Compatibility stance: diverges (Orchestrator `extends`; auditor `cited`, engineering philosophy §7)
+- Context, the two Worker models; the trust-dialog exception for the first trials: agrees
+- Context, the models for the second measurement: agrees
+- Task_1 to Task_6; Task_7; Task_7's trial models; Task_8; Task_9; Task_10: agrees
+- Task_11, the main line: agrees
+- Task_11, the "could not be measured" exit: diverges (Orchestrator `covered`, as part of Task_11; auditor `inferred`)
+- Task_11, the trust-dialog skip: diverges (Orchestrator `covered`, as part of Task_11; auditor `ask-now`)
+- Task_12: agrees; the README line read `covered` where the auditor has it `inferred` on the planner-added line
+- Task Waves: agrees
+- Push and pull request: agrees
+- Merge: agrees
+- Decision Log, ADR-D-0058 record; trust dialog; Notes' Risks lines; the reopen: agrees
+- Decision Log, the ADR-D-0057 acceptance ask: diverges (Orchestrator `needs the owner`, read with the merge; auditor `inferred`, the entry being the decision to put it to him)
+- Decision Log, the divergences closed as his decision: unread
+
+Findings compared: none found (the readings file's Findings section says "None yet."; no departure from a means is noted on an item line)
+
 ## Findings
 
 - None yet.
