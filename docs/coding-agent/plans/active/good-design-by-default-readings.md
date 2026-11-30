@@ -211,6 +211,15 @@ The readings under the first closeout heading stand for the changes of Tasks 1 t
 
 `Findings compared:` none recorded (the readings file's Findings section reads "None yet."); no departure from a means is noted on any item line, the brief marking no statement as a means.
 
+### good-design-by-default-plan, plan draft (the plan reopened, the default in front of the Worker, 2026-11-30)
+
+The items unchanged since the last plan-draft audit read as there. The items the reopening changed:
+- DoD: scenario 8 run once more on Opus 5.5 with the default in front of the Worker; where it helps, placement discussed with him and nothing placed by the run; where not, the closeout says so | covered | brief, Directed during the run, fourth statement
+- Planner-added: the five qualities in the Worker's definition; six runs per arm with a fresh built arm; "helps" as Task_6 | extends | brief, fourth statement ("the default in front of the Worker"); Option B as shown him
+- Task_8: trial-only candidate commit, never merged; frozen fixture and grading; proof per run the Worker received it | covered | brief, fourth statement ("the run places nothing on its own judgement")
+- Decision Log: the reopening | covered | brief, fourth statement
+- Merge | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
