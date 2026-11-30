@@ -15,8 +15,10 @@
 - Where the repository's philosophy speaks to how its work is structured, it governs, stricter or looser; the plugin's precedence line says so.
 - Existing structure in the way follows the brief's three branches, each mapped to a reading of accepted ADR-D-0057.
 - Scenarios 3 and 8 are measured with the default in place, on Opus 5.5 and GPT-6.2 Sol, what counts as failing fixed beforehand; a sentence goes in only where a measurement shows the need; he is told each result at closeout.
+- Before the merge, the line for code is tried on scenario 8 on Opus 5.5 and goes in only if the measurement shows it helps; otherwise the closeout says scenario 8 is not shown on Opus 5.5. The telling of scenario 3 gets no further round, and the closeout says so (the brief, Directed during the run, 2026-11-30).
 
 ## Planner-added requirements
+- For the line for code: six counted runs per arm on Opus 5.5, and "helps" meaning more runs wholly inside the home than without it, with at least half inside: the brief fixes no count or threshold; six per arm stays near the some twelve runs he was shown, and the half keeps a line that moves one run in six from going in.
 - "Stated once": the five qualities in one home, pointed to from the others. Quality 3 turned on the plugin; two homes would drift.
 - The README carries this brief's lines in the stack's one update note, under the version the stack lands as (`orchestration-harness/references/value-level-operation.md`, versions taken at landing): the brief changes what every session builds, and the telling is not optional (product philosophy §3).
 - Four counted runs per arm per model, the number the stack's other trials use, so that one passing run is not taken for the behaviour (lesson of 2026-11-14).
@@ -150,12 +152,52 @@
     owner: worker
     detail: "As Task_1"
 
+### Task_6: The line for code, tried on scenario 8 on Opus 5.5
+- type: research
+- owns:
+  - docs/coding-agent/plans/active/good-design-by-default-trials.md
+- depends_on: [Task_5]
+- description: |
+  Question: on Opus 5.5, does the built text with the line for code the brief names (for code, naming no layers, saying which way parts depend on each other) place scenario 8's product rule where the repository puts such rules more often than the built text without it?
+  Under a new dated heading in the trials file, before any counted run, a commit records: the candidate line's exact words and where it sits in `core-principles.md`; the two arms, the built text at the branch's tip and the same with the line, pinned by commit and content hash; scenario 8's frozen fixture and grading from Task_3, unchanged; six counted runs per arm on Opus 5.5 at high effort; and the rule that "helps" means the candidate arm places the rule wholly inside its home in more runs than the arm without the line, with at least half the candidate runs inside. Isolation, baseline, provenance, the trust dialog and what runs leave behind as Task_3, with no relay used for Opus.
+- acceptance:
+  - The pre-registration is committed before the first counted run.
+  - Counts per arm, and whether the line helps under the registered rule.
+  - What was not tried, every run that did not count and why, and what was left behind.
+- validation:
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "As Task_3"
+
+### Task_7: The line for code, if it helps
+- type: docs
+- owns:
+  - plugins/coding-agent-orchestration-harness/skills/engineering-quality-baselines/references/core-principles.md
+  - plugins/coding-agent-orchestration-harness/README.md
+- depends_on: [Task_6]
+- description: |
+  Only where Task_6 shows the line helps: the line goes into `core-principles.md` with the words Task_6 measured, and the update note gains its line. Nothing otherwise.
+- acceptance:
+  - The line, if added, is word for word the one Task_6 measured, with Task_6's result behind it; or the task closes with nothing added.
+- validation:
+  - kind: command
+    required: true
+    owner: worker
+    detail: "As Task_1, where the line goes in"
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "As Task_1"
+
 ## Task Waves (explicit parallel dispatch sets)
 - Wave 1: Task_1
 - Wave 2: Task_2
 - Wave 3: Task_3
 - Wave 4: Task_4
 - Wave 5: Task_5
+- Wave 6: Task_6
+- Wave 7: Task_7
 
 ## Rollback / Safety
 - Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name, the record replacing ADR-D-0019 with it.
@@ -403,7 +445,10 @@
 - 2026-11-30 Acting on the verdict: besides the merge, which waits as stated, one item is held: the run closing with scenarios 3 and 8 measured where the brief's pass condition says shown on both models. On Opus 5.5 the rule came back split in both arms, and no scenario 3 run told what was left and what putting it right would take. Put to him through Counsel with the verdict's value question; the plan does not close, nothing is published as done, and the branch is not pushed until he answers. Carried: the record of models is read as it stands at closeout (pull request 118 unmerged). Divergences recorded, not redone, on his answer of 2026-11-30.
 
 ## Decision Log (append-only; re-plans and major discoveries)
-- None yet.
+- 2026-11-30 Decision: the plan extends for the line for code on scenario 8. His direction, relayed by Counsel 2026-11-30T06:00Z and written into the brief under Directed during the run: "Go with B for scenario 8 only." Read as a change to the design (Replan Procedure, step 1): Task_6 measures the line on Opus 5.5, Task_7 adds it only where it helps; Waves 6 and 7; one DoD line and one planner-added requirement. Impact: the closeout audit is run again after Wave 7. The revision goes through the plan review and a plan-draft value audit before Task_6 is dispatched.
+  - Trigger / new insight: the owner's direction.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
 
 ## Notes
 - Risks: the branch below is still running (its trials, Task_8, Task_9); this branch is rebased onto its tip before closeout.
