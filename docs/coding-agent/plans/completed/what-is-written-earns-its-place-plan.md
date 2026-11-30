@@ -824,6 +824,10 @@
   - Trigger / new insight: the review of wave 1.
   - User approval: pending, with the acceptance ask
   - Record proposed: none yet
+- 2026-11-30 Decision: his answer on the divergences, relayed by Counsel 2026-11-30T03:35Z in his words: "Go with A. I think how that rule is worded seems to not reflect the underlying principles as closely as is ideal, so probably it's a candidate for rework." The plan's close on its verdict, with the divergences recorded and not redone, is his decision and no longer a departure waiting on him; nothing reopens. The rule's wording is a separate matter, which Counsel takes up with him.
+  - Trigger / new insight: the owner's answer.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
 
 ## Notes
 - None.
