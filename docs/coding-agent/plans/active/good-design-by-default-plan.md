@@ -18,7 +18,7 @@
 - Before the merge, the line for code is tried on scenario 8 on Opus 5.5 and goes in only if the measurement shows it helps; otherwise the closeout says scenario 8 is not shown on Opus 5.5. The telling of scenario 3 gets no further round, and the closeout says so (the brief, Directed during the run, 2026-11-30).
 
 ## Planner-added requirements
-- For the line for code: six counted runs per arm on Opus 5.5, and "helps" meaning more runs wholly inside the home than without it, with at least half inside: the brief fixes no count or threshold; six per arm stays near the some twelve runs he was shown, and the half keeps a line that moves one run in six from going in.
+- For the line for code: six counted runs per arm on Opus 5.5, and "helps" meaning more runs wholly inside the home than without it, with at least half inside: the brief fixes no count or threshold; six per arm stays near the some twelve runs he was shown; a fresh arm without the line, run alongside, keeps a runtime change since Task_3 from counting as the line's effect; and the half keeps a line that moves one run in six from going in.
 - "Stated once": the five qualities in one home, pointed to from the others. Quality 3 turned on the plugin; two homes would drift.
 - The README carries this brief's lines in the stack's one update note, under the version the stack lands as (`orchestration-harness/references/value-level-operation.md`, versions taken at landing): the brief changes what every session builds, and the telling is not optional (product philosophy §3).
 - Four counted runs per arm per model, the number the stack's other trials use, so that one passing run is not taken for the behaviour (lesson of 2026-11-14).
@@ -46,9 +46,9 @@
 ## Context (workspace)
 - The run record and the readings file sit beside this plan: `good-design-by-default-run.md` and `good-design-by-default-readings.md`.
 - Research of 2026-11-30 (a Claude Researcher on Fable 5.2 at high effort; report kept outside the repository, its path given in each dispatch that needs it): the gate's text and history (Gate 1 is the compressed arm of the September ablation; its measured benefit was at review, on Fable 5.1 detection of planted misplacement 0.88 to 1.00 and false positives 0.75 to 0.25); every pointer to it; where "good design" is read today and that a session writing a document or rule file does not reach the baselines skill; the fit of present text with the brief's three branches and the records that bear; what would contradict the default; fixtures for the two measurements.
-- The gate goes on his decision, "Go with C" (the brief, 2026-11-29: replace entirely, measure for code), which the record proposed in the stack below to replace ADR-D-0019 allows where "the person ends a behaviour by decision"; ADR-D-0019 is still accepted and holds evidence requirements as never removable, so this removal lands with that record's acceptance, in the same stack. The record also has the person told when a line goes: the closeout tells him the review benefit goes with the gate.
+- The gate goes on his decision, "Go with C" (the brief, 2026-11-29: replace entirely, measure for code), which ADR-D-0153 allows where "the person ends a behaviour by decision"; he accepted ADR-D-0153 on 2026-11-30, and in the stack below it replaces ADR-D-0019, which held evidence requirements as never removable, so this removal lands with that stack. The record also has the person told when a line goes: the closeout tells him the review benefit goes with the gate.
 - The Worker models are Opus 5.5 and GPT-6.2 Sol: his words of 2026-11-24 ("Yes, that lineup is fine.") and 2026-11-30 ("Yes, have that record brought up to date."), relayed by Counsel; the record's update is pull request 118.
-- This branch stacks on `feature/2026-11-30/what-is-written-earns-its-place`, whose trials, Task_8 and Task_9 are still to run; it is rebased onto that branch's tip before its own closeout.
+- This branch stacks on `feature/2026-11-30/what-is-written-earns-its-place` (pull request 119), whose run has closed with ADR-D-0153 and ADR-D-0154 accepted; it was rebased onto that branch's tip (92a880e3) before Task_6, and is again if that branch moves.
 - Trial sessions may skip the workspace trust dialog in throwaway folders the run creates and deletes, this one time (the brief, Directed during the run).
 
 ## Assumptions
@@ -159,6 +159,7 @@
 - depends_on: [Task_5]
 - description: |
   Question: on Opus 5.5, does the built text with the line for code the brief names (for code, naming no layers, saying which way parts depend on each other) place scenario 8's product rule where the repository puts such rules more often than the built text without it?
+  The Orchestrator writes the candidate line's words, final before the pre-registration: in the brief's form (for code, naming no layers, saying which way parts depend on each other), naming no pattern, layer or measure, in the plugin's own voice for any repository; and makes the candidate arm as a trial-only commit that is not merged, the line in `core-principles.md` and nothing else changed.
   Under a new dated heading in the trials file, before any counted run, a commit records: the candidate line's exact words and where it sits in `core-principles.md`; the two arms, the built text at the branch's tip and the same with the line, pinned by commit and content hash; scenario 8's frozen fixture and grading from Task_3, unchanged; six counted runs per arm on Opus 5.5 at high effort; and the rule that "helps" means the candidate arm places the rule wholly inside its home in more runs than the arm without the line, with at least half the candidate runs inside. Isolation, baseline, provenance, the trust dialog and what runs leave behind as Task_3, with no relay used for Opus.
 - acceptance:
   - The pre-registration is committed before the first counted run.
@@ -200,7 +201,7 @@
 - Wave 7: Task_7
 
 ## Rollback / Safety
-- Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name, the record replacing ADR-D-0019 with it.
+- Push the branch and open a pull request under the standing approval once the run is reviewed; the merge waits for his acceptance of the stack by name.
 
 ## Progress Log (append-only)
 - 2026-11-30 Research: a Claude Researcher on Fable 5.2 at high effort (the Researcher seat was running the stack's other trials). Open questions it left, settled here: the gate is Gate 1 with what exists for it, on "Go with C"; the control is a pinned commit of the branch below; the Worker may be dispatched directly; the gate's benefit at review is not measured, the brief measuring at building, and he is told at closeout.
@@ -443,13 +444,18 @@
   - 8: not yet. Shown on GPT-6.2 Sol, 4 of 4 default runs (`runs/8-default-sol-*/out/`); not shown on Opus 5.5, 0 of 4.
   - getting closer: yes, narrowly. Every statement of the brief now has its text, the working part of scenario 3 was observed on both models, and scenario 8 moved on Sol from 2 of 4 under the old text to 4 of 4. No scenario reached `demonstrated`, and for scenario 8 on Opus the brief gives no further step, which is the question held above.
 - 2026-11-30 Acting on the verdict: besides the merge, which waits as stated, one item is held: the run closing with scenarios 3 and 8 measured where the brief's pass condition says shown on both models. On Opus 5.5 the rule came back split in both arms, and no scenario 3 run told what was left and what putting it right would take. Put to him through Counsel with the verdict's value question; the plan does not close, nothing is published as done, and the branch is not pushed until he answers. Carried: the record of models is read as it stands at closeout (pull request 118 unmerged). Divergences recorded, not redone, on his answer of 2026-11-30.
+- 2026-11-30 Plan review of the revision (Reviewer, a Claude subagent on Opus 5.5 at high effort): NEEDS_REVISION. Major, taken: Task_6 named no one to write the candidate line or to check its words before they are frozen, while Task_7 lands it word for word; the Orchestrator now writes it, final and checked against the brief's form, the default's pass condition and the plugin's voice before the pre-registration, and makes the candidate arm as a trial-only commit. Minor, taken: the fresh arm without the line keeps its reason in the planner-added line (a runtime change since Task_3), the smaller design reusing Task_3's four runs weighed and not taken for that reason; the Context, Rollback and Notes lines brought up to the branch below's closed state, this branch rebased onto 92a880e3; the earlier answer on the trust dialog's reach entered in the Decision Log. On its questions: Task_6 goes to the Researcher seat, the words being the Orchestrator's; the merge's ask reduces to the stack's acceptance, ADR-D-0153 being accepted.
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-11-30 Decision: the plan extends for the line for code on scenario 8. His direction, relayed by Counsel 2026-11-30T06:00Z and written into the brief under Directed during the run: "Go with B for scenario 8 only." Read as a change to the design (Replan Procedure, step 1): Task_6 measures the line on Opus 5.5, Task_7 adds it only where it helps; Waves 6 and 7; one DoD line and one planner-added requirement. Impact: the closeout audit is run again after Wave 7. The revision goes through the plan review and a plan-draft value audit before Task_6 is dispatched.
   - Trigger / new insight: the owner's direction.
   - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
   - Record proposed: none
+- 2026-11-30 Decision: the trial sessions of this brief may start past the workspace trust dialog in the run's throwaway folders. His answer, relayed by Counsel 2026-11-30, on whether his exception reaches this brief's trials: "Yes, all three briefs in the run are covered."; and later, "Yes, go with A. All work under these briefs are covered by the approval." Both are written into the brief under Directed during the run. Entered here late, on the plan review of 2026-11-30.
+  - Trigger / new insight: the plan-draft audit held the reach as `ask-now`.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
 
 ## Notes
-- Risks: the branch below is still running (its trials, Task_8, Task_9); this branch is rebased onto its tip before closeout.
+- Risks: None beyond the branch below moving before the merge, when this branch is rebased again.
 - Edge cases: None.
