@@ -260,6 +260,32 @@ Findings compared: none found (the readings file's Findings section says "None y
 The plan is unchanged since the last plan-draft audit; the readings under the heading "the plan reopened, 2026-11-30" stand, except:
 - Task_11: its trial sessions skip the workspace trust dialog in the run's throwaway folders only | covered | brief, Directed during the run: told 2026-11-30, "Yes, go with A. All work under these briefs are covered by the approval."
 
+#### Comparison lines of the second plan-draft verdict on the reopened plan, 2026-11-30
+
+Reading compared: (readings taken from the heading "plan draft (the reopened plan, after the brief's statement of 2026-11-30 on the trust dialog)", which stands on "the plan reopened, 2026-11-30", and for unchanged items from the earlier plan-draft headings; the closeout heading reads changes, not plan items)
+- DoD validators; definitions; Worker line and Reviewer; assignments and view; forms; records (covered for ADR-D-0019, extends for ADR-D-0058); lesson; the second measurement; scenarios and left-outs: agrees
+- DoD each statement where its reader reads: diverges (Orchestrator `extends`; auditor `cited`, engineering philosophy §5 and the brief's ADR-D-0019 statement)
+- DoD `common.md` line 36: agrees (read with the planner-added line, `extends`)
+- Planner-added, all five: agrees
+- Non-goals, all four: agrees
+- Design, both lines: diverges (Orchestrator `extends`; auditor `cited`, engineering philosophy §5 and §7 and the brief's every-repository constraint)
+- Compatibility stance: diverges (Orchestrator `extends`; auditor `cited`, engineering philosophy §7)
+- Context, the two Worker models: agrees
+- The trust-dialog exception, first trials and Task_11: agrees (`covered` against `cited`)
+- Context, the models for the second measurement: agrees
+- Task_1 to Task_6; Task_7; Task_7's trial models; Task_8; Task_9; Task_10: agrees
+- Task_11, the main line: agrees
+- Task_11, the "could not be measured" exit: diverges (Orchestrator `covered`, as part of Task_11; auditor `inferred`)
+- Task_12: agrees; the README line read `covered` where the auditor has it `inferred` on the planner-added line
+- Task Waves: agrees
+- Push and pull request: agrees
+- Merge: agrees
+- Decision Log, ADR-D-0058 record; trust dialog; Notes' Risks lines; the reopen: agrees
+- Decision Log, the ADR-D-0057 acceptance ask: diverges (Orchestrator `needs the owner`, read with the merge at the closeout heading; auditor `inferred`, the entry being the decision to put it to him)
+- Decision Log, the divergences closed as his decision: unread
+
+Findings compared: none found (the readings file's Findings section says "None yet."; no departure from a means is noted on an item line)
+
 ## Findings
 
 - None yet.
