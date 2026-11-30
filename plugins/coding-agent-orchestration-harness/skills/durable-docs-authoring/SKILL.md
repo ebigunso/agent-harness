@@ -7,6 +7,8 @@ description: Authoring and restructuring rules for durable documentation and dec
 
 This skill prevents recurring structural defects in durable documentation: ambiguous terminology, mixed abstraction levels, stale time-relative language, flat emphasis, and misleading names.
 
+A document is built to what good design means by default, stated once for every kind of work in `engineering-quality-baselines/references/core-principles.md#good-design-by-default`.
+
 ---
 
 ## Text that binds
