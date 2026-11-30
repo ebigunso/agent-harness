@@ -65,6 +65,37 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
 The plan is unchanged since the first plan-draft audit. The readings under the first heading stand, except:
 - The trust-dialog skip in Task_3's trials | covered | brief, Directed during the run: told 2026-11-30, "Yes, all three briefs in the run are covered."
 
+#### Comparison lines of the second plan-draft verdict, 2026-11-30
+
+`Reading compared:` (against the first heading's readings as the second heading amends them)
+- DoD validators: agrees.
+- DoD five qualities: agrees.
+- DoD gate gone: agrees.
+- DoD philosophy governs: agrees.
+- DoD three branches: agrees.
+- DoD scenarios measured: agrees.
+- Planner-added README note: agrees.
+- Planner-added stated once: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5).
+- Planner-added four runs: agrees (the lesson named is not the support).
+- Planner-added step 3: diverges (Orchestrator: covered; audit: inferred, the brief covering only a question arising from existing structure in the way).
+- DoD told the gate's review benefit goes: diverges (Orchestrator: extends, on the proposed record; audit: cited on product philosophy §3 and §2, graded with the gate's DoD entry; a proposed record is no support).
+- DoD branches mapped to ADR-D-0057: diverges (Orchestrator: extends; audit: not a separate item, graded with the DoD entry as cited on the brief, the mapping no support).
+- Task_1 pointers: agrees (graded with Task_1).
+- Non-goals: agrees on the grade; four of the eight are cited on statements other than the brief's Left out section.
+- Design: diverges (Orchestrator: extends; audit: cited on engineering philosophy §5 and §7).
+- Compatibility: agrees.
+- Context, "Go with C" and ADR-D-0019: diverges (Orchestrator: extends; audit: not a separate item, graded with the gate's DoD entry as cited on the brief).
+- Task_1: agrees.
+- Task_2: agrees, except its step 3 part, as above.
+- Task_3 measurements: agrees.
+- Task_3 trust-dialog skip: agrees.
+- Task_4: agrees.
+- Task_5: agrees.
+- Merge: agrees.
+- Push, pull request and rebase under the standing approvals: unread.
+
+`Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
+
 ## Findings
 
 - None yet.
