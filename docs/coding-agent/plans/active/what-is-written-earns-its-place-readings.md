@@ -318,6 +318,11 @@ Reading compared:
 
 Findings compared: no finding is recorded (the readings file's Findings section reads "None yet."), and no departure from a means is noted on an item line.
 
+### what-is-written-earns-its-place-plan, closeout (third, after his answer on the Worker's sentence)
+
+The readings under the second closeout heading stand, except:
+- The Worker's held-back sentence left out, unmeasured | covered | brief, Directed during the run: told 2026-11-30, "Go with A on the Worker's sentence."
+
 ## Findings
 
 - None yet.
