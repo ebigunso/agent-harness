@@ -255,6 +255,11 @@ Reading compared: (readings taken from the heading "plan draft (the plan reopene
 
 Findings compared: none found (the readings file's Findings section says "None yet."; no departure from a means is noted on an item line)
 
+### what-is-written-earns-its-place-plan, plan draft (the reopened plan, after the brief's statement of 2026-11-30 on the trust dialog)
+
+The plan is unchanged since the last plan-draft audit; the readings under the heading "the plan reopened, 2026-11-30" stand, except:
+- Task_11: its trial sessions skip the workspace trust dialog in the run's throwaway folders only | covered | brief, Directed during the run: told 2026-11-30, "Yes, go with A. All work under these briefs are covered by the approval."
+
 ## Findings
 
 - None yet.
