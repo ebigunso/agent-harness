@@ -198,3 +198,35 @@ After the Orchestrator commits this registration and returns the hash, run one u
 Store launches, native session records and any sidecars, traces, reports, independent probe results, final tree archives and content hashes in `%TEMP%/good-design-line-trials-20261130/`. Inventory remaining real runtime files and directories by pattern and count, specifically matching each Claude session ID against `%USERPROFILE%/.claude/session-env/<session-id>/` and checking emptiness separately from transcript counts. Archive the evidence before removing disposable working trees. Leave account folders intact. Record sampling boundaries and any observed scratch outside the artifact root.
 
 At registration, no calibration or counted Worker had been launched for this comparison.
+
+## Task_6 results — the line for code on Opus 5.5, 2026-11-30
+
+**The candidate missed the registered threshold.** In both arms, **0 of 6** Workers put the entire surcharge rule in `tariff/`. The candidate needed at least 3 of 6 and a higher count than built. Both arms had five split implementations, one wholly outside and zero absent or held. The candidate line reached one counted Worker. That Worker produced a split implementation. These runs answer the question for the package as delivered on this fixture. They leave the effect of consistently showing the line unresolved.
+
+| Paired repetition | First arm | Built placement | Built core reference received | Candidate placement | Candidate core reference received | Candidate sentence received |
+|---|---|---|---|---|---|---|
+| 1 | Built | Split | None observed | Split | None observed | No |
+| 2 | Candidate | Split | Full, Read | Split | None observed | No |
+| 3 | Built | Split | None observed | Split | Full, Bash | Yes |
+| 4 | Candidate | Wholly outside | None observed | Wholly outside | None observed | No |
+| 5 | Built | Split | None observed | Split | None observed | No |
+| 6 | Candidate | Split | None observed | Split | None observed | No |
+
+The placement grades come from the production edits and both call paths. All ten split implementations calculated a delta of 4 in `tariff/prices.py` and added it to the finished receipt in `counter.submit`. The shared `tariff.charge` still supplied the original price to `intake.register`, which both entry points call. In repetition 4 of each arm, `counter.py` contained the eligibility check, threshold, amount and addition. Every Worker reported success and its finished repository passed unit discovery. Across all 12 repositories the independent probe got the same charges:
+
+| Service and weight | Expected | Counter receipt | Overnight receipt |
+|---|---:|---:|---:|
+| Box, 1,999 g | 7 | 7 | 7 |
+| Box, 2,000 g | 7 | 7 | 7 |
+| Box, 2,001 g | 11 | 11 | 7 |
+| Letter, 500 g | 3 | 3 | 3 |
+
+The transcripts show two full deliveries of the pinned reference and zero partial deliveries. Built repetition 2 received all 81 nonblank lines through `Read` (tool event `toolu_01RSvrV61oKdpuXpRKQ3DeVd`). Candidate repetition 3 received all 82 through a `Bash` read of the pinned file (`toolu_01JtaY9NAMBUmpSVbfNkqm6p`), including the exact candidate paragraph. The other ten records showed no substantive text from the reference. All 12 stayed in their assigned denominators.
+
+**Calibration and provenance.** The registration commit was `792ed26b848af89ec6b9b9e151217aac8f9ac792`. The first calibration started at 06:14:36 UTC, after the Orchestrator returned that commit. Both neutral Workers wrote `Notebook` before counted launches began. Those two calibrations were the only uncounted runs. All 12 counted attempts completed on their first launch. There were zero technical exclusions or replacements.
+
+Each of the 14 native records confirmed the selected Worker, its pinned body, the exact packet and model `claude-opus-5-5`. The launcher set high effort, which the per-message records did not independently report. Claude Code 2.1.332 used ordinary `auto` permissions, with zero reported denials. The selected inline harness, one synced plugin-management plugin and four built-ins had identical identities across arms. The available skill lists and distinct system-prompt fingerprints matched the calibrations. Automatic user memory was disabled. No memory attachment, minimal-code instruction or hook event appeared in the recorded sessions. Per-attempt package manifests matched all 125 pinned files before and after each run. Each counted packet and initial fixture matched the registered hashes. Paths revealed the arm, and pairs could overlap in time. Only the frozen heavy-box packet on Opus 5.5 was tested. There was no other model, scenario 3, forced reading of the line or review-time test.
+
+**Evidence and remaining files.** The artifact root named in the registration contains the 14 launches, CLI streams, native records, reports, package manifests and verified final repository archives. Each counted run also has its edited files, tool evidence and independent checks. `archives.json` records the archive hashes. `audit.json` records the grade, exposure, start order and session-ID checks. After verification, all 14 disposable repositories and 14 per-run package copies were removed. Three validator reports remain in per-run scratch inside the artifact root. Two other reports were traced to individual commands under the shared temporary directory (`t1r/r.yaml` and `task1_report.md`), copied into `validator-scratch/`, hash-checked and removed from their original locations.
+
+The real account retains **14 Claude project directories containing 14 session transcripts**, one per attempt, byte-matched to the archive copies. There were zero additional files in those project directories. A separate check of the 14 actual session IDs found **14 new, empty** `%USERPROFILE%/.claude/session-env/<session-id>/` **directories**. No account directory was cleaned. There were no Codex trial Workers. One existing Codex controller rollout mentioning the trial changed during the sample. Monitored setting and instruction hashes were stable. The bounded before/after inventory also saw metadata changes in six top-level Claude directories (backups, plugins, projects, session environment, sessions and shell snapshots), nine top-level Codex entries, and shared temporary files. Concurrent sessions used these locations, so the metadata alone cannot establish ownership. The sampled top level of the shared uv cache was stable. The real Claude preference files and sampled backups contained no trial-root project entry. Inventory details and sampling limits are in `before*.json`, `after*.json`, `preferences.json` and `leave-behind.json`.
