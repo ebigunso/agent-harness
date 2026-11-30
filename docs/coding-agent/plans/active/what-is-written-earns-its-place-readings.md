@@ -323,6 +323,37 @@ Findings compared: no finding is recorded (the readings file's Findings section 
 The readings under the second closeout heading stand, except:
 - The Worker's held-back sentence left out, unmeasured | covered | brief, Directed during the run: told 2026-11-30, "Go with A on the Worker's sentence."
 
+#### Comparison lines of the third closeout verdict, 2026-11-30
+
+Reading compared:
+- The definitions rewritten; lines kept on an agreement in force: agrees (covered, cited).
+- The Worker's line and sentence; the Reviewer weighing presence: agrees.
+- Strengths, Recommendations and Next Steps gone; the Researcher's merged sections: diverges (Orchestrator: extends; auditor: cited on "Otherwise it goes, and the person is told" and the form statement).
+- Principle 4, guards and a noticed limitation: agrees.
+- Assignments' three points; a view asks what to cut: agrees.
+- Binding text: agrees.
+- The forms: agrees.
+- ADR-D-0058's line brought in line where it was applied: agrees.
+- The two records as proposed: agrees (covered for ADR-D-0019, extends for ADR-D-0058).
+- The adapter contract and `common.md` line 36: agrees (extends, inferred).
+- Counsel's view line: agrees.
+- The rulings lesson removed: agrees.
+- Version 1.10.0 and the update note: agrees (extends, inferred).
+- The trials and their routes beyond the letter; the left-outs not added: diverges in part (Orchestrator: covered; auditor: Task_7 and Task_8 cited, the routes agreed after the pre-registration, the Sol runs counted and scenario 14's scoring inferred).
+- Trial transcripts left in his account: diverges (Orchestrator, latest reading: covered; auditor: inferred).
+- Task_11, the second measurement: agrees for the measurement (covered, cited); diverges for the Orchestrator's sentence on Opus 5.5 alone (Orchestrator: covered; auditor: inferred).
+- The Worker's held-back sentence left out, unmeasured: agrees (covered, cited).
+- The Orchestrator's sentence, 0 of 8: agrees.
+- Task_12 closed with nothing added: agrees.
+- Task_10, the retirements and the accepted records: agrees for ADR-D-0153 and ADR-D-0019; diverges for ADR-D-0154 and ADR-D-0058 (Orchestrator: covered; auditor: inferred) and for the six pointer repairs under `superseded/` (Orchestrator: covered; auditor: inferred).
+- ADR-D-0057's two lines reworded: diverges (Orchestrator: covered, on his word; auditor: the judgement call inferred, the record's wording not audited).
+- Record numbers 0153 and 0154: agrees (extends, inferred).
+- Trial sessions past the trust dialog: agrees.
+- Merge: agrees (needs the owner, ask-now).
+- Unread: the recast worked example in the report contract; the missing-prerequisite clause; the Reviewer's and Researcher's forms kept in the definitions; the rubric and principle 4 both stating the presence rule; insight research waived; the Task_9 outside-owns touch; the divergences not redone; the history fold; the Task_11 bound and its review ruling; eight counted runs per model; the lessons entry on the mandate copy; the hold on publishing until his answer.
+
+Findings compared: no finding is recorded in the readings file ("None yet."), and no departure from a means is noted on any item line.
+
 ## Findings
 
 - None yet.
