@@ -96,6 +96,25 @@ The plan is unchanged since the first plan-draft audit. The readings under the f
 
 `Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
 
+### good-design-by-default-plan, closeout
+
+- core-principles.md: the five qualities once, as a default for every kind of work, naming no pattern, layer or measure; framing for building and review of any kind | covered | brief, "What good design means by default"; Pass conditions
+- SKILL.md precedence line: the repository's text on how its work is structured governs, stricter or looser | covered | brief, "Where the repository's philosophy speaks"
+- architecture-gates.md deleted with its grading, tiers and template; every pointer gone; At Risk out of the routing note and stop condition; the rubric's gate-fail line keeps language, framework and repository gates | covered | brief: "This statement takes the place of the plugin's present gate"; "Go with C."
+- the "Abstraction-first design" anti-pattern deleted | extends | brief, the redundancy constraint; quality 4
+- the "If tripped" paragraph cut to a pointer to the Replan Procedure | extends | engineering philosophy §5
+- core-principles.md reach of a consumer: migrated within reach, built around beyond it | covered | brief, "Existing structure in the way"
+- pointer lines in durable-docs-authoring and rule-writing-style.md | covered | brief scenario 6
+- lifecycle-gates.md, Existing Structure in the Way: the three branches once, each tied to a step-1 reading; what a Worker hands over, when it meets it | covered | brief, "Existing structure in the way"
+- lifecycle-gates.md step 3: only the act asked about and what depends on it wait; independent work goes on | extends | brief, "the rest of the work goes on meanwhile"; product philosophy §3
+- final-response-contract.md, subagent-report-contract SKILL.md, schema.yaml note: what was left out or built around, why, what putting it right would take; existing structure put right told in a line | covered | brief, "the person is told what was left and what putting it right would take"; "told in a line"
+- trials: scenarios 3 and 8 measured, pre-registered, both models; neither failing condition met | covered | brief, "Left out, and measured on what is built"; Pass conditions
+- Task_4 closed with nothing added | covered | brief: "a sentence goes in only if the measurement shows the need"
+- README update note, two lines in the stack's one note | extends | product philosophy §3
+- Judgement call: the gate's review benefit goes unmeasured, told at closeout | extends | product philosophy §2 and §3
+- Judgement call: arms pinned by local tags; the default arm measured at ba503597, before Task_5 | extends | brief, "with what counts as failing fixed beforehand"
+- Merge, with the stack | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
