@@ -132,4 +132,4 @@ The following is the only sanctioned dispatch wording. Its fill-ins are the posi
 You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: <plan draft | wave boundary | closeout>. Plan: <path>. Governing brief: <path | none>. Changes since: <git revision | none>.
 ```
 
-`Governing brief` is `none` only when no brief governs the run. `Changes since` is `none` only at plan draft. The Orchestrator logs the actual dispatch text verbatim in the plan's Progress Log (for a small change, in its section of the run's changes file), followed by the verdict record as returned without its two comparison lines, which go in the readings file.
+`Governing brief` is `none` only when no brief governs the run. `Changes since` is `none` only at plan draft. The Orchestrator logs the actual dispatch text verbatim in the plan's Progress Log (for a small change, in its section of the run's changes file), each path of the machine in it written relative to the working tree as `<working tree>/...`, followed by the verdict record as returned without its two comparison lines, which go in the readings file.

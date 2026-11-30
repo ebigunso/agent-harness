@@ -30,7 +30,7 @@ Use this checklist before any commit-affecting Git mutation.
 
 7) Before claiming the branch clean or opening a PR
 - Verify `git status` AND a targeted `git diff` of the last-touched files; a clean-looking status alone is not proof after follow-up edits.
-- Before pushing documentation-heavy changes, run a privacy sweep for machine-specific paths (`C:/Users`, `/c/Users`, `%USERPROFILE%`, `%APPDATA%`) and replace hits with repo-relative or environment-agnostic forms.
+- Before pushing documentation-heavy changes, run a privacy sweep over every commit to be pushed, not only the tip's diff, for machine-specific paths (`C:/Users`, `/c/Users`, `%USERPROFILE%`, `%APPDATA%`) and replace hits with repo-relative or environment-agnostic forms.
 
 Notes:
 - This checklist does not define branch naming conventions beyond the branch gate in step 2.
