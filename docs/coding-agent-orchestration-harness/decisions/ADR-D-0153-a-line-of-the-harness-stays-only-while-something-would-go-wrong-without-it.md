@@ -1,15 +1,15 @@
 ---
-status: proposed
+status: accepted
 adr_type: design
 date: 2026-11-30
 deciders: ["ebigunso"]
 consulted: ["Claude Opus 5.5"]
 informed: []
-supersedes: ["ADR-D-0019-remove-harness-content-only-with-class-matched-evidence.md"]
+supersedes: ["superseded/ADR-D-0019-remove-harness-content-only-with-class-matched-evidence--superseded-by-ADR-D-0153.md"]
 superseded_by: null
 ---
 
-# A line of the harness stays only while something would go wrong without it, and whoever wants it kept says what
+# ADR-D-0153: A line of the harness stays only while something would go wrong without it, and whoever wants it kept says what
 
 ## Context and Problem Statement
 

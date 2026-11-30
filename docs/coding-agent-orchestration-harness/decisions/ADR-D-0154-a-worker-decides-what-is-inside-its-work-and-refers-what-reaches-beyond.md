@@ -1,16 +1,16 @@
 ---
-status: proposed
+status: accepted
 adr_type: design
 date: 2026-11-30
 deciders: ["ebigunso"]
 consulted: ["Claude Opus 5.5"]
 informed: []
-supersedes: ["ADR-D-0058-a-worker-acts-alone-only-within-the-acceptance-criteria.md"]
+supersedes: ["superseded/ADR-D-0058-a-worker-acts-alone-only-within-the-acceptance-criteria--superseded-by-ADR-D-0154.md"]
 superseded_by: null
 depends_on: ["ADR-D-0057-a-discovered-issue-reopens-the-design-and-never-slips-into-the-change.md"]
 ---
 
-# A Worker decides and does what is inside its work and can be undone, and says what it did; what reaches beyond that work goes to its Orchestrator when it is met
+# ADR-D-0154: A Worker decides and does what is inside its work and can be undone, and says what it did; what reaches beyond that work goes to its Orchestrator when it is met
 
 ## Context and Problem Statement
 
