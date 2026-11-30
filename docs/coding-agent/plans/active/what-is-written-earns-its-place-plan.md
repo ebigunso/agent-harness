@@ -1025,6 +1025,7 @@
 
   Scenarios: none
 - 2026-11-30 Acting on the verdict: the only `ask-now` item is the merge, on the outward-facing test alone and stated as waiting, so it does not count against authorization. Every other item is `cited` or `inferred`, and the revision's plan review closed with no finding open: the reopened plan is authorized by the ratified brief. The Auditor read this tree's mandate. Carried to closeout: he is told the first measurement's result as well as the second's (the brief: "He is told the result at closeout either way."), the merged DoD line no longer saying so in words; if a fixture is not shown able to fail within the bound, the closeout says so plainly and that the DoD line is unmet. Divergences recorded, not redone, on his answer of 2026-11-30.
+- 2026-11-30 Wave 5 dispatched: Task_11 to the Researcher seat (agent-harness-researcher, GPT-6.2 Astra), rigor research by the record of models, queued after the seat's trial for `good-design-by-default` and ahead of the one for `the-persons-own-scope`, this branch merging first. The dispatch carries the models, the bound on showing runs, the trust-dialog skip on the brief's third statement, the first trials' corrections, and that the Orchestrator commits the pre-registration before any counted run.
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-11-30 Decision: a record replacing ADR-D-0058 is proposed, since the amendment's Worker line changes what a Worker decides alone; it goes to him by name with the record replacing ADR-D-0019.
