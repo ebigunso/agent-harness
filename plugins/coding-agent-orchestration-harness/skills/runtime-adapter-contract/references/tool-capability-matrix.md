@@ -16,4 +16,4 @@ Tool names vary by runtime. This reference describes capability boundaries rathe
 - Copilot tool labels are defined in plugin-root-relative `agents/*.md` frontmatter.
 - Claude tool support should be kept minimal unless the plugin schema and runtime behavior are confirmed.
 - Codex templates should use sandbox/tool settings appropriate to each role and rely on bootstrap for installation.
-- Counsel's dispatch limits are tool configuration in Copilot (`agents: ['Researcher']`, user-invocable only, absent from the Orchestrator's `agents` list) and a stated rule in Claude and Codex. Its reading limits are a stated rule in every runtime.
+- Counsel's dispatch limits are tool configuration in Copilot (`agents: ['Researcher']`, user-invocable only, absent from the Orchestrator's `agents` list) and a stated rule in Claude and Codex. Its reading limits are stated in the `counsel` skill, which its definition in every runtime routes to.
