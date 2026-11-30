@@ -61,10 +61,20 @@ Triggers: `SKILL.md` Replan Triggers. The procedure covers every issue discovere
 
 1. Read the issue as one of three: within the task as given, fixed in place because it was always part of it, which is no revision and asks nothing; a change to the design, which revises or extends the plan; or a matter for later, noted for its own task. No issue is absorbed into the current change as if it had been part of the task. Record the reading, and for a change to the design its impact and the plan delta (tasks, waves, validation), in the plan Decision Log.
 2. Surface it in the next report or wave integration.
-3. Pause for user confirmation when the change is contract-shape (Escalation Ruling below), irreversible, or outward-facing: stop dispatching further Workers, ask at most three questions (under a brief, by the Carrier, below), and continue only after confirmation.
+3. Pause for user confirmation when the change is contract-shape (Escalation Ruling below), irreversible, or outward-facing: ask at most three questions (under a brief, by the Carrier, below). The act asked about, and whatever depends on it, waits for confirmation, and no Worker is dispatched for either; work that does not depend on it goes on meanwhile.
 4. A plan revised or extended mid-run goes back through the gate that admitted it, for what changed, before any of the change is built. First the plan review of the revision, closed with nothing open. Then, under a governing brief, a value audit of the plan as it now stands at position `plan draft` with `Changes since: none`, graded as a whole against the brief and the philosophies and not against the issue that prompted it, and the revision is authorized by the brief route or does not run, as Plan Gate Details states. A plan without a brief, which the user's explicit approval or explicit waiver naming the approval step authorized, as the Plan Gate states, is authorized again the same way for the revision, approval or waiver, after the review and any audit. The audit's scope test applies to the revision as to a draft, and the plan review's two questions to each piece it adds. Nothing is extended on the Orchestrator's judgement alone, and the pause for user confirmation replaces none of this. Where the repository's engineering philosophy or rules say otherwise, they win (`engineering-quality-baselines` Precedence).
 
 When value-level operation is on (`SKILL.md` Repository Rule Entry), `references/value-level-operation.md` states who is asked at step 3 and for a ruling under Escalation Ruling that needs the owner, how the question travels, and what counts as the answer. The pause cases and what each confirmation must say are unchanged.
+
+### Existing Structure in the Way
+
+Where something that already exists keeps new work from having the qualities of good design (`engineering-quality-baselines/references/core-principles.md`, Good Design by Default), how far putting it right reaches decides which of step 1's readings it is:
+
+- Putting it right stays inside the work: within the task as given, since good structure in the new parts is part of every task. It is put right in place, and the person directing the work is told in a line.
+- Putting it right would reach beyond the work: a matter for later. The work is built around it, and the person is told what was left and what putting it right would take.
+- What was asked cannot be done without putting it right, and that reaches beyond the work: a change to the design, and a contract-shape one, paused for as step 3 states. The person is asked, and the rest of the work goes on meanwhile.
+
+A Worker that meets something whose remedy reaches beyond the work it was given hands it to the Orchestrator when it meets it, not held back to the end of its task: what it found, and what putting it right would take (`subagent-report-contract`, Design alerts). It does not put it right first and refer it afterwards; the Orchestrator reads it as above.
 
 ## Escalation Ruling
 
