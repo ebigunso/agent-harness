@@ -286,6 +286,21 @@ Reading compared: (readings taken from the heading "plan draft (the reopened pla
 
 Findings compared: none found (the readings file's Findings section says "None yet."; no departure from a means is noted on an item line)
 
+### what-is-written-earns-its-place-plan, closeout (second, the plan reopened)
+
+The readings under the first closeout heading stand for the changes of Tasks 1 to 9. The changes and calls since:
+- Brief, second and third statements under Directed during the run | value documents changed in range, carrying his words | brief
+- Task_11: the second measurement, pre-registered, fixtures shown able to fail before counted runs, the Worker's sentence on Opus 5.5 and GPT-6.2 Sol, the Orchestrator's on Opus 5.5 | covered | brief, second statement
+- Task_11 result: the Worker's sentence not measurable within the bound, the DoD line on the second measurement unmet for it, said at closeout | needs the owner | brief, second statement ("each on a fixture on which failing is possible"); the plan's bound is the Orchestrator's
+- Task_11 result: the Orchestrator's sentence, 0 of 8 counted failures | covered | brief, second statement
+- Task_12 closed with nothing added | covered | brief: "a sentence shown needed goes in before the merge"
+- Task_10: ADR-D-0019 and ADR-D-0058 retired, ADR-D-0153 and ADR-D-0154 accepted and numbered, pointers repaired, the six pointers under superseded/ included | covered | brief: "The record that replaces it reaches him by name"; his acceptance of 2026-11-30
+- ADR-D-0057's two lines reworded on his word, its decision untouched | covered | his word of 2026-11-30, the plan's acceptance ask
+- Record numbers 0153 and 0154, past the open pull requests' 0117 to 0152 | extends | engineering philosophy §2
+- Trial sessions past the trust dialog in throwaway folders | covered | brief, third statement
+- What the trials left in his account, copied and reported, nothing deleted | covered | product philosophy §3
+- Merge, with the stack | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
