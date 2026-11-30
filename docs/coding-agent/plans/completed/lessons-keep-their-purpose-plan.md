@@ -915,6 +915,10 @@ Append-only editing rule (applies to both logs below): when appending an entry, 
   - Trigger / new insight: the owner's answer.
   - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
   - Record proposed: none
+- 2026-11-30 Decision: his answer on the divergences, relayed by Counsel 2026-11-30T03:35Z in his words: "Go with A. I think how that rule is worded seems to not reflect the underlying principles as closely as is ideal, so probably it's a candidate for rework." The plan's close on its verdict, with the divergences recorded and not redone, is his decision and no longer a departure waiting on him; nothing reopens. The rule's wording is a separate matter, which Counsel takes up with him.
+  - Trigger / new insight: the owner's answer.
+  - User approval: yes, the owner's word by Counsel's relay, admitted by the Standing Approvals entry "Relays from Counsel"
+  - Record proposed: none
 
 ## Notes
 - Risks: the lookup depends on a session noticing a new action (A1). Workers of one wave share a tree, so a repository-wide validator sees peer edits; the Orchestrator runs the validators again at integration. A log whose own header still tells sessions to promote is met by the reference saying the plugin's handling governs.
