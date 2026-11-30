@@ -60,6 +60,11 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
 
 `Findings compared:` none recorded; no departure from a means is noted on any item line (the brief marks no statement as a means).
 
+### good-design-by-default-plan, plan draft (second audit, after the brief's amendment of 2026-11-30)
+
+The plan is unchanged since the first plan-draft audit. The readings under the first heading stand, except:
+- The trust-dialog skip in Task_3's trials | covered | brief, Directed during the run: told 2026-11-30, "Yes, all three briefs in the run are covered."
+
 ## Findings
 
 - None yet.
