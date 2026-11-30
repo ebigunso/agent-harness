@@ -301,6 +301,23 @@ The readings under the first closeout heading stand for the changes of Tasks 1 t
 - What the trials left in his account, copied and reported, nothing deleted | covered | product philosophy §3
 - Merge, with the stack | needs the owner | standing approvals
 
+#### Comparison lines of the second closeout verdict, 2026-11-30
+
+Reading compared:
+- The definitions; the Worker's line and sentence; the Reviewer weighing presence; principle 4; assignments and views; binding text; the forms; the ADR-D-0058 line brought in line; Counsel's view line; the rulings lesson; the trust dialog; Task_11's design; the Orchestrator's sentence 0 of 8: agrees (`covered` against `cited`).
+- The adapter contract and `common.md` line 36; the version and note; the record numbers: agrees (`extends` against `inferred`).
+- The Worker's sentence unmeasured: agrees (`needs the owner` against `ask-now`).
+- Merge: agrees (`needs the owner` against `ask-now`).
+- Strengths, Recommendations and Next Steps gone, the Researcher's merged sections: diverges (the Orchestrator read `extends`; graded `cited`).
+- The trials' routes and model choices (Task_7), and the Orchestrator's sentence on Opus 5.5 alone (Task_11): diverges (read `covered` within the trials lines; graded `inferred`).
+- Task_10, ADR-D-0058 retired and ADR-D-0154 accepted: diverges (read `covered`; graded `inferred`). The ADR-D-0019 and ADR-D-0153 half: agrees.
+- Task_12 closed with nothing added: agrees for the Orchestrator's sentence; for the Worker's sentence diverges (read `covered`; graded with the `ask-now` item).
+- ADR-D-0057's two lines reworded: agrees on the ruling (`covered` against `cited`); the record itself is `not audited`.
+- What the trials left in his account: diverges under the second closeout heading (read `covered`; graded `inferred`); agrees under the first (`extends`).
+- unread: the recast worked example; the lesson on the mandate copy; the Reviewer and Researcher form rulings other than the one above; the rubric and principle 4 both stating the presence rule; the insight research waiver; the history fold; the eight-runs requirement; the four-showings bound; the Task_11 review ruling; the pointer repairs under `superseded/`; each decision record's wording line.
+
+Findings compared: no finding is recorded (the readings file's Findings section reads "None yet."), and no departure from a means is noted on an item line.
+
 ## Findings
 
 - None yet.
