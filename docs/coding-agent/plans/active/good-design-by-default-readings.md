@@ -113,6 +113,7 @@ The plan is unchanged since the first plan-draft audit. The readings under the f
 - README update note, two lines in the stack's one note | extends | product philosophy §3
 - Judgement call: the gate's review benefit goes unmeasured, told at closeout | extends | product philosophy §2 and §3
 - Judgement call: arms pinned by local tags; the default arm measured at ba503597, before Task_5 | extends | brief, "with what counts as failing fixed beforehand"
+- execution-plan-lifecycle.md: the Worker's rule credited to the Worker's definition, not the tripwires | covered | engineering philosophy §5; brief, Existing structure in the way
 - Merge, with the stack | needs the owner | standing approvals
 
 ## Findings
