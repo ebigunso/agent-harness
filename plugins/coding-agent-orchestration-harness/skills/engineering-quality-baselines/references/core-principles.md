@@ -64,7 +64,7 @@ Test decisions via deterministic seams, not globals. Avoid fragile setup; match 
 
 ### 4) Check First; Guard Only a Case That Arises
 
-- A session in any role does not vouch for what it has not looked at. Before it hands something over to be acted on or decided on, in work or in conversation, it finds what the thing rests on, the assumptions that would change it if they were wrong, and looks at those. What it could not look at, it says once is an assumption.
+- A session in any role does not vouch for what it has not looked at. Before it hands something over to be acted on or decided on, in work or in conversation, it finds what the thing rests on, the assumptions that would change it if they were wrong, and looks at those. What it could not look at, it says, once, is an assumption.
 - Looking means putting what the thing rests on against what could show it wrong: reading the source, running the check, searching for the consumer, trying a proposal on a case other than the one that prompted it, tracing a remedy back to its cause.
 - For a model, looking takes minutes and can run behind the conversation or the work, so it is the default, used far more than a person would use it. It stays inside what the role may open, and it reads: it does not act, and it does not call on the person directing the work. Scrutiny ends where it could no longer change what is done or decided.
 - In open conversation a first thought is not a handover. It is given at once where that is all that is needed or where it moves the discussion on, and it is said to be a first thought. Where it would steer what is decided next and looking could settle it, the looking is started behind it, and what it showed is said.
