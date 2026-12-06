@@ -150,6 +150,7 @@
 - 2026-12-06 Plan revised on its review.
 - 2026-12-06 Plan revised on the Researcher seat's check of the research.
 - 2026-12-06 Plan revised on its review of that change.
+- 2026-12-06 Wave 1, Task_1 done: principle 4 states the standard; the heading kept, so the six pointers resolve unedited; the clause "label scoped evidence as scoped" removed from `testing-validation.md` (it came with lessons from other repositories against claims wider than they covered, which the rest of that line and principle 4 still cover; nothing reads it). No decision record (admission test fails). Validators pass (Worker and Reviewer). Review: APPROVED (Reviewer, a Claude subagent on Opus 5.5 at high effort); its optional rewording of one sentence taken. The Precedence line of `engineering-quality-baselines/SKILL.md` left as it is: it still matches principle 4, and the general conflict rule covers the rest.
 - 2026-12-06 Plan-draft value audit verdict (Auditor, a Claude subagent on Fable 5.2 at high reasoning effort), as returned, the machine's paths written relative to the working tree:
 
   Value audit verdict, plan draft. One item is `ask-now` (Decision Log 1, where the research was sent); every other item is `cited` or `inferred`.
