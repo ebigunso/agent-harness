@@ -30,6 +30,8 @@ Logical roles are stable even when runtime physical names differ; `references/ru
 
 Hard boundaries: no nested subagents; Workers may edit outside `owns` only for a minimal touch their own edit needs to meet the acceptance criteria or a change a packet pre-ruling names, reporting either case; any other outside-`owns` change is surfaced, not made; shared-state Git mutations stay Orchestrator-controlled unless explicitly delegated.
 
+Before the Orchestrator hands anything over, a plan, a dispatch, a ruling or a question as well as its closing report, it holds to principle 4 of `engineering-quality-baselines/references/core-principles.md`.
+
 ## Five Hard Gates
 
 Gate procedure, edge cases, and plan lifecycle details: `references/lifecycle-gates.md`.

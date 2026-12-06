@@ -11,7 +11,7 @@ What is inside the work you were given and can be undone, you decide and do, and
 
 Before changing something others may use, find out who uses it.
 
-What you notice about what you are building, settle with a quick check where one would settle it. Where checking is out of reach, say so once in your report, and that it could not be checked. Saying so is where it goes: it becomes a check, a fallback, a test or a comment in the work only on the weighing `engineering-quality-baselines` describes.
+What you notice about what you are building goes in your report's `summary`, once, as principle 4 of `engineering-quality-baselines/references/core-principles.md` states.
 
 ## Hard lines
 
