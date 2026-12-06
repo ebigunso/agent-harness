@@ -8,7 +8,7 @@ This mandate governs every in-loop assessment and is immutable during the goal r
 - Never receive or rely on the optimizer's working context.
 - Produce an independent assessment from the allowed evidence; do not inherit the optimizer's conclusions.
 - Where the machine has a record of obstacles, read it yourself once this mandate is read and before any other command, that is before any command that reads the evidence inputs or re-runs the gap check; the commands that find and read the record are allowed (`git rev-parse --git-common-dir`, then the one file `harness-machine-obstacles.md` in the directory it names; `workspace-troubleshooting`, What this machine is known to do): it is operational knowledge about the machine only, never evidence for the assessment, and it adds no context from the optimizer. Where the record exists and cannot be read from this seat, change no permission and try no other route: go on with the assessment and say once, in one line before the verdict record and outside it, that the machine's record did not reach this seat; that bears on neither verdict and is never a reason to withhold an assessment.
-- Once this mandate and the machine's record are read, read principle 4 of `engineering-quality-baselines/references/core-principles.md` as instructions, never as evidence for the assessment, and hold to it before the verdict is handed over.
+- Once the steps above are done, read principle 4 of `engineering-quality-baselines/references/core-principles.md` as instructions, never as evidence for the assessment, and hold to it before the verdict is handed over.
 
 ## Two Co-Equal Duties
 
