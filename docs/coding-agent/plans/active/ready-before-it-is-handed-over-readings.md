@@ -27,6 +27,15 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
 - Task_4 | extends | as the planner-added line
 - Merge | needs the owner | standing approvals
 
+#### Plan draft, first audit, 2026-12-06
+
+- `Reading compared:` The plan's Context names no readings file; I compared against `docs/coding-agent/plans/active/ready-before-it-is-handed-over-readings.md`, heading "ready-before-it-is-handed-over-plan, plan draft".
+  - agrees: DoD 1, 2, 5, 6; Planner-added 1 and 2; Design (principle 4's place); Design (no role's home, role map); Compatibility; trust dialog; Task_1; Task_2; Task_3; Task_4.
+  - diverges: DoD 3 (read `covered`, graded `inferred`); DoD 4 (read `extends`, graded `cited`); Non-goals (read `covered` as one; graded `cited` for the four left-out entries, `inferred` for the repository's rule files and the guard-weighing half); Context, moments decided (read `extends`, graded `cited`).
+  - unread: Design (plugin text for any repository); Assumptions; Context (stacked branches); Decision Log 1, 2 and 3; Notes.
+  - The readings file reads two things I graded no item for: "Context: the what-is-written brief in force..." (`extends`) and "Merge" (`needs the owner`; the plan holds no merge item).
+- `Findings compared: none found` (the readings file's Findings says "None yet."; no departure from a means was noted on an item line)
+
 ## Findings
 
 - None yet.
