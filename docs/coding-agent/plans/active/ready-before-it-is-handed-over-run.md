@@ -17,4 +17,4 @@ State is one of: not yet; demonstrated (with how to observe); ready for the owne
 
 | Unit | State | What its closeout audit found |
 | --- | --- | --- |
-| `docs/coding-agent/plans/active/ready-before-it-is-handed-over-plan.md` | draft | |
+| `docs/coding-agent/plans/active/ready-before-it-is-handed-over-plan.md` | in progress | |

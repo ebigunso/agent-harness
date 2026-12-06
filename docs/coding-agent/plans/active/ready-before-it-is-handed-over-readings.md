@@ -62,6 +62,14 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
 - Decision Log: research checked on the seat, held item settled | covered | the record of options
 - Decision Log: plan revised on reviews | extends | product philosophy §2
 
+#### Plan draft, second audit, 2026-12-06
+
+- `Reading compared:` The plan's Context names no readings file; I compared against `<working tree>\docs\coding-agent\plans\active\ready-before-it-is-handed-over-readings.md`, heading "ready-before-it-is-handed-over-plan, plan draft, second audit".
+  - agrees: DoD 1 to 6; Planner-added 1 and 2; Non-goals (the four left out; the rule files and the guard-weighing half); Design (principle 4's place); Design (no role's home, role map); Compatibility; Context (models); Context (moments decided); Context (trust dialog); Task_1; Task_2; Task_3; Task_4; Decision Log 2 and 5 (read together as "plan revised on reviews", `extends`; I graded 2 `inferred` and 5 `cited`, so 5 diverges if read singly).
+  - diverges: Context, the what-is-written brief in force (read `extends`, graded `cited`); Decision Log 1 and 4 (read `covered` on the record of options, graded `inferred`: the record is not a value document and the original research still ran elsewhere than it names).
+  - unread: Design (plugin text for any repository); Assumptions; Context (stacked branches); Decision Log 3 and 6; Notes.
+- `Findings compared: none found` (the readings file's Findings says "None yet."; no departure from a means was noted on an item line)
+
 ## Findings
 
 - None yet.
