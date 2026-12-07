@@ -70,6 +70,32 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
   - unread: Design (plugin text for any repository); Assumptions; Context (stacked branches); Decision Log 3 and 6; Notes.
 - `Findings compared: none found` (the readings file's Findings says "None yet."; no departure from a means was noted on an item line)
 
+### ready-before-it-is-handed-over-plan, closeout
+
+- DoD: validators pass | covered | brief, Pass conditions
+- DoD: seven statements once, in principle 4's place, no new named standard | covered | brief, The standard; Where it is said
+- DoD: every role has a route, every runtime | extends | brief, "stated once, where every role meets it"; a pointer counting as meeting it is inferred, and the measurement did not test it
+- DoD: one moment, the Orchestrator's triage | covered | brief, Where it is said (means); core scenario 5
+- DoD: redundant lines gone; guards stay | covered | brief, Where it is said
+- DoD: measured on past moments, present text first, told either way | covered | brief, Pass conditions: where the present text already looks, unmeasured
+- Planner-added: README note; the pre-registration and its account | extends | product philosophy §3; brief, Pass conditions
+- Non-goals: the four left out | covered | brief, Left out on purpose
+- Non-goals: this repository's rule files; the guard-weighing half | extends | brief, Where it is said
+- Design: principle 4's place, pointers; no role's home, role map | covered for the place, extends for the role map | brief, Where it is said; engineering philosophy §5
+- Compatibility: migrate; the heading kept, so no link moved | extends | engineering philosophy §7
+- Change: principle 4 reshaped | covered | brief, The standard
+- Change: `testing-validation.md`, one clause removed | covered | brief, Where it is said
+- Change: pointers in the Worker, Researcher and Reviewer definitions, the two mandates, the `counsel` and `orchestration-harness` skills, the role map | extends | brief, "stated once, where every role meets it"
+- Change: the triage's fourth disposition | covered | brief, core scenario 5
+- Change: README note | extends | product philosophy §3
+- Judgement call: the Reviewer's definitions gain a pointer | extends | brief, "It holds for every role"
+- Judgement call: Task_3 in subfolders of the folder he trusted, the cancelled calibration started again | covered | brief, Limits; his word "Folder trust is granted."
+- Judgement call: the trials not run again on harder cases after the result | extends | brief, "Scrutiny ends where it could no longer change what is done or decided"
+- Judgement calls: the Researcher's on Task_3 (moments, synthetic files, opening line, one session per arm) | extends | brief, Pass conditions
+- Judgement call: no pointer added for better-design findings in the README; Precedence line left | extends | brief, Where it is said
+- Scenarios 1 to 5 | not yet or ready for his judgement | the text is in place; none was observed
+- Merge | needs the owner | standing approvals
+
 ## Findings
 
 - None yet.
