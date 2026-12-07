@@ -96,6 +96,15 @@ The Orchestrator's reading of each item before its audit: covered (a line of the
 - Scenarios 1 to 5 | not yet or ready for his judgement | the text is in place; none was observed
 - Merge | needs the owner | standing approvals
 
+#### Closeout, 2026-12-07
+
+- `Reading compared:` against the heading "ready-before-it-is-handed-over-plan, closeout".
+  - agrees: DoD 1 to 6; Planner-added (both); Non-goals (both lines); Design (cited for the place, inferred for the role map); Compatibility; principle 4 reshaped; the `testing-validation.md` clause; the pointers; the triage's fourth disposition; the README note; the Reviewer's pointer; Task_3 in the trusted folder; the trials not run again; the Researcher's four judgement calls; no README pointer for better-design findings and the Precedence line left; Scenarios (read "not yet or ready for his judgement", stated ready for the owner's judgement, none demonstrated).
+  - diverges: none.
+  - unread: Assumptions; Context (models; the other brief in force; trust dialog; stacked branches); Tasks 1 to 4 as plan items; Notes; the Worker's line as a removal (read only as a pointer); the trials file as a change; the rulings on Reviewers' rewordings; the ruling on the first plan-draft verdict; the hold at the trust prompt.
+  - The readings file reads one thing I graded no item for: "Merge" (`needs the owner`). The range holds no merge, and none is covered by a standing approval.
+- `Findings compared: none found` (the readings file's Findings says "None yet."; no departure from a means was noted on an item line)
+
 ## Findings
 
 - None yet.
