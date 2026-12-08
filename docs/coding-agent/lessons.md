@@ -1798,6 +1798,46 @@ Prevention:
 Evidence:
 - `docs/coding-agent/plans/active/decision-records-at-intent-altitude-rules-and-runtimes-plan.md`, Decision Log entries of 2026-11-24; `plugins/coding-agent-orchestration-harness/skills/plan-format/scripts/validate_plan.py` lines 249 to 252.
 
+## 2026-12-08 - A Change Made After The Closing Audit Is Audited Before It Is Pushed  [tags: governance, workflow, decision-records]
+
+Context:
+- Two small changes had been reviewed and audited at closeout. Before the push, a review comment on an earlier pull request showed a gap in a proposed record's Decision.
+
+Symptom:
+- The Orchestrator reworded the line, had it reviewed, and published it with no new closing audit. Readings that diverged from the verdict were also logged as changing nothing, where the closeout rule asks for a new audit. Found when Counsel asked what the audit had seen.
+
+Root cause:
+- The push was checked against the rule file's line on review, which names no audit, and the fix was taken as too small to count. Second occurrence of "A Proposed Entry Is Still A Change" (2026-11-17).
+
+Fix:
+- The miss told to Counsel; a new closing audit of both changes.
+
+Prevention:
+- Promoted: `docs/coding-agent/rules/orchestrator.md`, the line on what reaches the remote, names the audit and the revision it covered.
+
+Evidence:
+- `docs/coding-agent/plans/active/decision-records-at-intent-altitude-changes.md`, "The final set of records"; commit 6d96a981.
+
+## 2026-12-08 - A Term Defined In A Rewrite Is Read Back Into Every Clause That Uses It  [tags: review, decision-records]
+
+Context:
+- ADR-D-0120 rewrites ADR-D-0036 and defines "a request as received" under Terms, where the old record left it undefined.
+
+Symptom:
+- The definition covers only a product owner who does not direct the work, so a Decision line carried over word for word left out the case where that owner does. Two reviews and two audits passed it; a Copilot comment found it.
+
+Root cause:
+- Each Decision line was compared with the old line. The words were the same, and the definition that narrowed them stood in another section.
+
+Fix:
+- The line reworded to state the case the definition had dropped.
+
+Prevention:
+- When a rewritten record defines a term the old one did not, each Decision line that uses it is read with the definition put in place of the term before it is compared with the old line.
+
+Evidence:
+- Pull request 113's review comment on ADR-D-0120; commit 6d96a981.
+
 ## Promotion drain note (2026-10-16)
 
 Removed from this log on 2026-10-16, each prevention line already held by a rule or a plugin skill:

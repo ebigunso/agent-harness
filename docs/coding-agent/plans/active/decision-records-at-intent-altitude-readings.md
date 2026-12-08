@@ -664,6 +664,18 @@ Reading compared: item 1 agrees. Item 2 diverges (Orchestrator: covered; auditor
 
 Findings compared: none found
 
+### The plan checker has one way of running; The final set of records (small changes), closeout, again
+
+The reading above stands, with these corrected or added:
+
+- The checker's option removed with its settings, and the modes out of the plugin's text | extends | brief: "I think this is a feature that was never needed."; he named the settings and not the option
+- The seven folds | extends | brief: "Plain, with the fold."; which splits fold is the run's to establish
+- ADR-D-0058 left to pull request 119's run | covered | brief: "Records a run in progress proposes or supersedes are left to that run"
+- One pull request to main in place of 113, 114, 116 and 117 | covered | brief, 2026-12-08: "Go with A."
+- The seven unchecked records after this set | covered | brief: "The rest reaches him in batches by area"
+- ADR-D-0120's line on what a brief traces to, reworded so that a brief in the product owner's own words is not left out | covered | brief: "The decisions themselves do not change."
+- The rule file's line that a change after the closing audit is audited before the push, and two lessons | extends | no statement of the brief; the harness's own upkeep, cheap to undo
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
