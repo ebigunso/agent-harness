@@ -2,7 +2,7 @@
 rule_schema_version: 2
 suite_id: "rules-20260513-b80f05e"
 rule_file: "common"
-last_updated: "2026-11-20"
+last_updated: "2026-12-08"
 ---
 
 # Common Repository Rules
@@ -53,7 +53,7 @@ This is the workspace's record of options for dispatch. Each role's reason is st
 - What this workspace has: Claude subagents dispatched from the Orchestrator or Counsel session, on Fable 5.2, Opus 5.5 or Fable 5.1; and three Codex peer seats reached over agmsg in team `AgentHarness`: `agent-harness-researcher` (Researcher role; GPT-6.2 Astra), `agent-harness-worker` (Worker role) and `agent-harness-reviewer` (Reviewer role), both on GPT-6.2 Sol. Settings: a Claude subagent's reasoning effort is chosen at each dispatch, and each resolution below names the one it runs at; a Codex seat's reasoning effort is set on the seat by the owner, and each resolution below names the one he stated on 2026-11-11.
 - Observed tendencies: this workspace's observation of the Claude and GPT families is the one the plugin's seed carries (`subagent-strategy/references/model-tendencies-seed.md`, Claude observed 2026-10-28, GPT 2026-10-29); nothing else is recorded.
 - What the environment runs on: not recorded. The owner's cost setting below is what cost-bounded roles are judged against.
-- Resolutions, the owner's, of 2026-10-28 unless a row carries a later date, each role by its reason:
+- Resolutions, the owner's, each role by its reason:
   - Orchestrator: Opus 5.5 at high reasoning effort, the owner's setting of 2026-11-24, mostly because the Fable allowance is half of his weekly token limit. The Orchestrator's model is the owner's to set, and this resolution is his setting: where he opens the session he opens it on it, and where Counsel starts the session Counsel starts it on this model and at this effort by the means recorded in `docs/coding-agent/rules/sessions.md`, or, where it could not be started so, tells him what it runs on.
   - Auditor: Fable 5.2 at high reasoning effort, the owner's setting of 2026-11-11, moved on his word without the comparison the line below asks for ("Move the Auditor now, no comparison needed."). Until then Fable 5.1, as the best this workspace had for open-ended insight; the comparison of 2026-10-23 below is of that time.
   - Researcher: rigor and fact assembly to `agent-harness-researcher` (GPT-6.2 Astra at high reasoning effort); insight and ideas to a Claude subagent on Fable 5.2 at high reasoning effort. Cost notwithstanding, for the Orchestrator and Counsel alike.
