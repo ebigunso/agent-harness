@@ -30,7 +30,7 @@ What is built is to be what a gate admitted, and the work is to go on when somet
 - That reading is of the implementation design. A finding that bears on the design in ADR-D-0130's sense, because acting on it would change what someone experiences from the feature, is still escalated at once as a value question with the part it concerns held, as ADR-D-0130 states.
 - Material discoveries are written into the plan record and surfaced at the next report or integration point.
 - Within work already authorized, a discovery that calls for an irreversible or outward-facing action always needs the confirmation of the person directing the work, and so does, without a brief, one that is a change to the design.
-- For a discovery that changes the shape of something other work could rely on, the run makes the change and tells that person in a line, where what it can read settles that nothing relies on it. That person is asked only where that is not settled, which includes where something is found to rely on it; the same holds of whether a consumer exists (ADR-D-0072). Only that confirmation falls away: the change still goes back through the gate above.
+- For a discovery that changes the shape of something other work could rely on, the run makes the change and tells that person in a line, where what it can read settles that nothing relies on it. That person is asked only where that is not settled, which includes where something is found to rely on it; the same holds of whether a consumer exists (ADR-D-0072). Only that confirmation falls away: a change that revises or extends the plan still goes back through the gate above.
 - The initial authorization of a plan and every other consent gate stay governed by their own records (ADR-D-0132, ADR-D-0134).
 
 ## Why
