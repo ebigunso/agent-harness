@@ -658,6 +658,12 @@ Item | reading | statement relied on
 - One pull request to main in place of 113, 114, 116 and 117 | extends | his word of 2026-12-08 to "show you the final set once"; before that, batches each their own pull request
 - The seven unchecked records outside this set | extends | the same word
 
+#### Comparison lines of that closing verdict, 2026-12-08
+
+Reading compared: item 1 agrees. Item 2 diverges (Orchestrator: covered; auditor: inferred). Item 3 diverges (covered; inferred). Item 4 agrees. Item 5 agrees. Item 6 agrees. Item 7 agrees. Item 8 unread. Item 9 agrees. Item 10 unread. Item 11 agrees on the grade; the Orchestrator relies on a line tagged inferred. Item 12 agrees. Item 13 unread. Item 14 agrees. Items 15 to 19 diverge (covered; inferred). Item 20 unread. Item 21 agrees. Item 22 agrees. Item 23 diverges (extends; cited). Item 24 agrees. Item 25 unread. Item 26 diverges (extends, on his word of 2026-12-08; ask-now, that word being in no value document). Item 27 diverges (extends, on the same word; cited on the brief's batches by area).
+
+Findings compared: none found
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
