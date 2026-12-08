@@ -3,6 +3,7 @@
 - Governing brief: `docs/coding-agent/briefs/active/good-design-by-default-brief.md`
 - Hand-over: Counsel's message of 2026-11-29, quoting the owner's ratification of that day: "I ratify the 'Good design by default' brief."; taken on his word of 2026-11-30: "It can take those briefs and work on them just fine."
 - Run starts from revision: 92a880e3 (the tip of `feature/2026-11-30/what-is-written-earns-its-place`, closed, as this branch was last rebased onto it; the run first started from fdb87286, a commit of that branch's history before its fold, then d58d9f72).
+- Brought onto main without pull request 115 on 2026-12-08, on top of 119 rebuilt there (`what-is-written-earns-its-place-changes.md`). The revisions this run's records name, the one above included, are of the old history, which ends at b3d8674b; an audit of this run from here starts at the tip of 119's branch.
 - Readings file: `docs/coding-agent/plans/active/good-design-by-default-readings.md`.
 
 ## Scenarios
