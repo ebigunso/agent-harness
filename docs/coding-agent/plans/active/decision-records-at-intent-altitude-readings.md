@@ -676,6 +676,24 @@ The reading above stands, with these corrected or added:
 - ADR-D-0120's line on what a brief traces to, reworded so that a brief in the product owner's own words is not left out | covered | brief: "The decisions themselves do not change."
 - The rule file's line that a change after the closing audit is audited before the push, and two lessons | extends | no statement of the brief; the harness's own upkeep, cheap to undo
 
+#### Comparison lines of that second closing verdict, 2026-12-08
+
+Reading compared: 1 agrees (covered / cited). 2 agrees (extends / inferred). 3 agrees (extends / inferred). 4 agrees. 5 agrees. 6 agrees. 7 unread. 8 agrees (extends / inferred). 9 unread. 10 agrees. 11 unread. 12 agrees on the grade; the Orchestrator relies on the line tagged inferred, the auditor on "exact mechanics ... not covered". 13 agrees. 14 unread. 15 unread. 16 agrees (extends / inferred); the auditor adds the `direction` mark. 17 to 21 agree (extends / inferred). 22 unread. 23 agrees (extends / inferred); the auditor adds the `direction` mark. 24 agrees (extends / inferred). 25 agrees (covered / cited). 26 agrees. 27 unread. 28 agrees (covered / cited); the reading names no standing approval for the two acts. 29 agrees (covered / cited). 30 diverges. Orchestrator: covered, on "The decisions themselves do not change." Auditor: inferred, because the new line states a case ADR-D-0036's line does not word. 31 agrees (extends / inferred). 32 agrees (extends / inferred). 33 unread.
+
+Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; since built. Task_2 of the raised plan (four more places where the checker fails on prose): agrees. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees. BUNDLE-W1-F1 (two decisions joined in one record): agrees. The census's counts not surviving his test: agrees. No finding is recorded for these two small changes. Departures from a means: none; the brief marks no statement as a means.
+
+### The plan checker has one way of running; The final set of records (small changes), closeout, third
+
+The readings above stand, with these corrected or added:
+
+- ADR-D-0120's line on what a brief rests on | extends | brief: "The decisions themselves do not change."; it words a case ADR-D-0036's line does not
+- ADR-D-0142's clause on the scope test and on what each added piece is for and costs, restored | covered | brief: "A clause of an old record's Decision that a rewrite does not carry must be held by a named accepted record"
+- The folds kept on corrected grounds, ADR-D-0134 the closest call | extends | brief: "Plain, with the fold."; the wording does not say whether one weighed way is enough
+- ADR-D-0127's Validation brought to its own Decision | covered | brief: "The decisions themselves do not change."
+- ADR-D-0142's confirmation and approval lines without a brief | extends | brief: "Go with B."
+- ADR-D-0141 without a rejected alternative for a fixed list; ADR-I-0010's second reason and the models named; dates and the wording of closeout in pointers; the pairs kept apart | extends | the statements each answers to
+- Pointers renumbered and drafting commentary removed; the result table brought to the final names | covered | the brief's record of results and its line on sentences that would go false
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.

@@ -1745,7 +1745,7 @@ Prevention:
 - When a plan pre-rules a clause as mechanics, it names which of the brief's listed mechanics it is; a clause that says when, who or whether is not one. When a rewrite replaces a word with a pointer, the target's scope and Not covered are checked against every kind of run the old clause reached. A record task's report also lists each term the new record defines that the old did not, and each old Validation line not carried with where its content lives.
 
 Evidence:
-- `docs/coding-agent/plans/active/decision-records-at-intent-altitude-audit-area-plan.md`, Progress Log entries of 2026-11-24 (the review, the rulings on the review); the Reviewers' findings on ADR-D-0133, ADR-D-0134 and ADR-D-0137.
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-audit-area-plan.md`, Progress Log entries of 2026-11-24 (the review, the rulings on the review); the Reviewers' findings on ADR-D-0133, ADR-D-0134 and ADR-D-0137.
 
 ## 2026-11-24 - A Seat's Missing Placement Record Is Not A Dead Seat  [tags: dispatch, peers, routing]
 
@@ -1779,7 +1779,7 @@ Prevention:
 - Before a plan has a list restated as its criterion, check whether the decision closes it ("only", "no other", "every"): a closed list stays as written. Before a subject is generalized, check that the general subject admits nothing the old one did not.
 
 Evidence:
-- `docs/coding-agent/plans/active/decision-records-at-intent-altitude-authorization-area-plan.md`, Progress Log entries of 2026-11-24 (the review by the reviewer seat, the rulings on it).
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-authorization-area-plan.md`, Progress Log entries of 2026-11-24 (the review by the reviewer seat, the rulings on it).
 
 ## 2026-11-24 - A Ruling That A Record Is Not Contradicted Opens The Code That Does The Thing  [tags: planning, decision-records]
 
@@ -1796,7 +1796,7 @@ Prevention:
 - Before ruling that a record is not contradicted by the plugin, open the code or text that does the thing the record governs and quote the line; where it conflicts with the record's Decision, the brief's route to the owner applies.
 
 Evidence:
-- `docs/coding-agent/plans/active/decision-records-at-intent-altitude-rules-and-runtimes-plan.md`, Decision Log entries of 2026-11-24; `plugins/coding-agent-orchestration-harness/skills/plan-format/scripts/validate_plan.py` lines 249 to 252.
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-rules-and-runtimes-plan.md`, Decision Log entries of 2026-11-24; `plugins/coding-agent-orchestration-harness/skills/plan-format/scripts/validate_plan.py` lines 249 to 252.
 
 ## 2026-12-08 - A Change Made After The Closing Audit Is Audited Before It Is Pushed  [tags: governance, workflow, decision-records]
 

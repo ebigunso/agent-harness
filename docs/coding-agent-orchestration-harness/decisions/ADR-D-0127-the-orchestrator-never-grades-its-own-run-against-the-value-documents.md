@@ -52,7 +52,7 @@ The decision is broken where:
 - the Orchestrator judged how an item of its own run stands against the value documents, or overruled, changed or worked around a grade;
 - a summary or account of the work by the Orchestrator reached the auditor before its grades were fixed, or a grade was supported by anything other than a value document or an accepted standing approval, a statement of the Orchestrator's and unratified discussion notes included;
 - an item whose grade requires a decision above the run went ahead without that decision;
-- an item went ahead on a verdict that left it without a grade, or on a verdict that was missing or malformed.
+- an item went ahead on a verdict that left it without a grade for want of an input, or on a verdict that was missing or malformed.
 
 ## Revisit When
 
