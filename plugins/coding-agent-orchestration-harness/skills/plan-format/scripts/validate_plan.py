@@ -138,7 +138,7 @@ def has_e2e_visual_spec(text: str) -> bool:
     return bool(has_provider and has_artifact_root)
 
 
-def validate(text: str, mode: str) -> tuple[list[str], list[str]]:
+def validate(text: str) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
     for section in REQUIRED_SECTIONS:
@@ -227,10 +227,8 @@ def validate(text: str, mode: str) -> tuple[list[str], list[str]]:
     if ui_impact and has_reviewer_e2e and not has_waiver and not has_e2e_visual_spec(text):
         error(errors, "UI-impact plan requires ## E2E / Visual Validation Spec with provider and artifact_root")
 
-    if mode == "strict" and len(task_ids) > 8:
-        warn(warnings, "strict mode: large task count; consider reviewing decomposition manually")
-    elif mode == "balanced" and len(task_ids) > 8:
-        warn(warnings, "balanced mode: large task count may need decomposition review")
+    if len(task_ids) > 8:
+        warn(warnings, "large task count may need decomposition review")
 
     return errors, warnings
 
@@ -238,20 +236,16 @@ def validate(text: str, mode: str) -> tuple[list[str], list[str]]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--file", required=True, type=Path)
-    parser.add_argument("--mode", choices=["strict", "balanced", "relaxed"], default="balanced")
     args = parser.parse_args()
     text = args.file.read_text(encoding="utf-8")
-    errors, warnings = validate(text, args.mode)
+    errors, warnings = validate(text)
     for message in warnings:
         print(f"WARNING: {message}", file=sys.stderr)
     for message in errors:
         print(f"PLAN ERROR: {message}", file=sys.stderr)
-    if errors and args.mode != "relaxed":
-        return 3
     if errors:
-        print("Plan validation completed with errors ignored in relaxed mode.")
-    else:
-        print("Plan validation passed.")
+        return 3
+    print("Plan validation passed.")
     return 0
 
 
