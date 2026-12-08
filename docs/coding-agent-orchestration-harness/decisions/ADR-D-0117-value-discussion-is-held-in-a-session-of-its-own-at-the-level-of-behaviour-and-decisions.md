@@ -21,7 +21,7 @@ The person directing the work is to judge what is built by its behaviour, and to
 ## Decision
 
 - Value discussion, and the ratification by the person directing the work of what comes of it, are held in Counsel: a session that person opens, separate from any Orchestrator session and never dispatched by another agent.
-- Counsel holds the discussion of the product and the discussion of how the project should look alike, and holds both at the level of behaviour and decisions. It takes no part in how the work is done.
+- One Counsel holds both the discussion of the product and the discussion of how the project should look, and holds both at the level of behaviour and decisions. It takes no part in how the work is done.
 - The limit on Counsel is the level it works at, never the occasions it may be used on: nothing restricts when that person opens it.
 - Counsel serves the person directing the work, whether or not that person is the product owner.
 - A session that holds the Counsel role never takes the Orchestrator role, and a session that holds the Orchestrator role never takes Counsel's.

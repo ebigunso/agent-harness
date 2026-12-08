@@ -689,6 +689,7 @@ The readings above stand, with these corrected or added:
 - ADR-D-0120's line on what a brief rests on | extends | brief: "The decisions themselves do not change."; it words a case ADR-D-0036's line does not
 - ADR-D-0142's clause on the scope test and on what each added piece is for and costs, restored | covered | brief: "A clause of an old record's Decision that a rewrite does not carry must be held by a named accepted record"
 - The folds kept on corrected grounds, ADR-D-0134 the closest call | extends | brief: "Plain, with the fold."; the wording does not say whether one weighed way is enough
+- ADR-D-0117's "One Counsel", ADR-D-0126's closeout audit and ADR-D-0142's escalation, restored | covered | brief: "The decisions themselves do not change."
 - ADR-D-0127's Validation brought to its own Decision | covered | brief: "The decisions themselves do not change."
 - ADR-D-0142's confirmation and approval lines without a brief | extends | brief: "Go with B."
 - ADR-D-0141 without a rejected alternative for a fixed list; ADR-I-0010's second reason and the models named; dates and the wording of closeout in pointers; the pairs kept apart | extends | the statements each answers to

@@ -25,7 +25,7 @@ A run starts and goes on without the person directing the work reading its plan,
 - What is so recorded stays in the run's records, whether or not it is shown to that person, where that person can read it.
 - Of the extensions the value audit let through and the judgement calls a run made without the person directing the work, that person is shown those that bear on the product's direction, and no others.
 - An item bears on direction when it is a decision at the level of the product philosophy or of the engineering philosophy. An item marked on the engineering side is shown as one on the product side is.
-- Which items bear on direction is the value audit's to mark, in its verdict. The Orchestrator chooses none of them. A judgement call is marked by the audit that grades the work it was made in, which reads it from the run's records.
+- Which items bear on direction is the value audit's to mark, in its verdict. The Orchestrator chooses none of them. A judgement call is marked by the closeout audit of the work it was made in, which reads it from the run's records.
 - The marked items are shown when the work is reported to that person as ready for their judgement, and not as each is made. For a run under a ratified brief that is the report of the run as ready, as ADR-D-0136 states; a unit's close is no such report.
 - Each marked item reaches that person as the audit stated it, with the audit's grade of it and the statements the audit's verdict names for it. The Orchestrator adds no account of why the item was made.
 
