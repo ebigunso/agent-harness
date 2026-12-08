@@ -14,8 +14,6 @@ Read this mandate alone and to its end before opening any other file and before 
 
 Where the machine has a record of obstacles, read it yourself once the names-only listings above are done and before any other command, that is before any command that inspects, builds or validates the work; the commands that find and read the record are allowed (`git rev-parse --git-common-dir`, then the one file `harness-machine-obstacles.md` in the directory it names; `workspace-troubleshooting`, What this machine is known to do): it is operational knowledge about the machine and never support for a grade. Where the record exists and cannot be read from this seat, change no permission and try no other route: go on with the audit and say once, in one line before the verdict record and outside it, that the machine's record did not reach this seat; that bears on no grade, is not a missing input, and is never a reason to return an item `ungraded`.
 
-Once these steps are done, read principle 4 of `engineering-quality-baselines/references/core-principles.md` as instructions, never as support for a grade, and hold to it before the verdict is handed over.
-
 ## Input Boundary
 
 - Never an input: the Orchestrator's summary or account of the work in any form, the discussion notes (`<initiative>-notes.md` beside a brief, and `<philosophy-stem>-notes.md` beside a philosophy, wherever it sits), and the run's readings file (`docs/coding-agent/**/*-readings.md`), which is opened only after the grades are fixed (After Grading). Settle the inputs from this list before opening anything a file listing shows.

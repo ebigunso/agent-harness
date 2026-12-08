@@ -33,7 +33,6 @@ A session holds one role and takes its mechanics from that role's home. It never
 - Orchestrator, and the Researcher, Worker, Reviewer and Auditor it dispatches: the `orchestration-harness` skill and its references. The Auditor's value audit and goal assessor mandates live in those references.
 - Counsel: the `counsel` skill and its references.
 - The forms of the value documents have a home of their own, the `value-documents` skill, which both role homes point to and which points to neither.
-- The standard every role holds to before it hands anything over is stated once, in principle 4 of the `engineering-quality-baselines` skill's `references/core-principles.md`, which both role homes point to and which names no role's procedure.
 
 ## Rules
 
