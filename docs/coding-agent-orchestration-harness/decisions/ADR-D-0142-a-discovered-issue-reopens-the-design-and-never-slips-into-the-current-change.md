@@ -10,7 +10,7 @@ superseded_by: null
 depends_on: ["ADR-D-0132-non-trivial-work-is-authorized-only-by-the-person-directing-the-work.md", "ADR-D-0134-a-brief-authorizes-a-plan-or-goal-envelope-only-on-a-closed-review-and-an-audit-holding-nothing.md", "ADR-D-0130-a-finding-that-would-change-what-someone-experiences-reaches-the-person-at-once.md", "ADR-D-0058-a-worker-acts-alone-only-within-the-acceptance-criteria.md", "ADR-D-0072-whether-a-consumer-exists-is-asked-only-where-no-accessible-source-settles-it.md"]
 ---
 
-# ADR-D-0142: A discovered issue reopens the design and never slips into the current change
+# ADR-D-0142: What is found during authorized work never slips into the current change; a change to the design goes back through the gate that admitted the plan
 
 ## Context and Problem Statement
 
@@ -26,11 +26,11 @@ What is built is to be what a gate admitted, and the work is to go on when somet
   - A change to the design: it revises or extends the current plan.
   - A matter for later: it is noted for its own task.
 - An issue is never absorbed into the current change as if it had been part of the task, whoever found it.
-- A plan revised or extended mid-run goes back through the gate that admitted it before any of the change is built. The revision is reviewed, and the plan as it now stands is then admitted as a whole, on the terms a draft meets and not against the issue that prompted it: by the value audit under a ratified brief, and without one by the explicit approval of the person directing the work or that person's explicit waiver naming the approval step (ADR-D-0132). No extension is built on the Orchestrator's judgement alone.
+- A plan revised or extended mid-run goes back through the gate that admitted it, for what changed, before any of the change is built. The revision is reviewed. Then, under a ratified brief, the plan as it now stands is judged as a whole, and not against the issue that prompted it, on the conditions ADR-D-0134 states; without a brief, the person directing the work explicitly approves the revision or explicitly waives the approval step (ADR-D-0132). No extension is built on the Orchestrator's judgement alone.
 - That reading is of the implementation design. A finding that bears on the design in ADR-D-0130's sense, because acting on it would change what someone experiences from the feature, is still escalated at once as a value question with the part it concerns held, as ADR-D-0130 states.
 - Material discoveries are written into the plan record and surfaced at the next report or integration point.
 - Within work already authorized, a discovery that calls for an irreversible or outward-facing action always needs the confirmation of the person directing the work, and so does, without a brief, one that is a change to the design.
-- For a discovery that changes the shape of something other work could rely on, the run makes the change and tells that person, where what it can read settles that nothing relies on it. That person is asked only where that is not settled, which includes where something is found to rely on it; the same holds of whether a consumer exists (ADR-D-0072). A change made on this ground still passes the gate a change to the design passes: only asking that person falls away.
+- For a discovery that changes the shape of something other work could rely on, the run makes the change and tells that person in a line, where what it can read settles that nothing relies on it. That person is asked only where that is not settled, which includes where something is found to rely on it; the same holds of whether a consumer exists (ADR-D-0072). Only that confirmation falls away: the change still goes back through the gate above.
 - The initial authorization of a plan and every other consent gate stay governed by their own records (ADR-D-0132, ADR-D-0134).
 
 ## Why

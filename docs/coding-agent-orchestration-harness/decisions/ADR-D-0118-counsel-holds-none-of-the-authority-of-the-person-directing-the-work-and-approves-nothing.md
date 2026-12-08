@@ -45,4 +45,4 @@ The decision is broken where something stands as ratified that rests on Counsel'
 
 ## More Information
 
-With ADR-D-0117, replaces ADR-D-0034 in full; the decision carried here is the same. Carried here from it: that Counsel holds none of that person's authority, that only that person's own act ratifies, and that Counsel approves nothing. It is a record of its own because it would still bind if value discussion were held in a session that also did the work. Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "What Counsel is" and "Roles and sessions". Related: ADR-D-0103 (Counsel's advice goes to that person).
+With ADR-D-0117, replaces ADR-D-0034 in full; the decision carried here is the same. Carried here from it: that Counsel holds none of that person's authority, that only that person's own act ratifies, and that Counsel approves nothing. Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "What Counsel is" and "Roles and sessions". Related: ADR-D-0103 (Counsel's advice goes to that person).

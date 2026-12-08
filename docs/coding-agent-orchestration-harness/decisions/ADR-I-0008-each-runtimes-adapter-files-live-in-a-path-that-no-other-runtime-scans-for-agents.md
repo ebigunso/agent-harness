@@ -44,4 +44,4 @@ The decision is broken where:
 
 ## More Information
 
-With ADR-I-0009 and ADR-I-0010, replaces ADR-I-0006 in full; the decision carried here is the same. Carried here from it: that each runtime's adapter files live outside every other runtime's discovery scan, with its reason, its rejected alternative and the revisit condition on Copilot's discovery of nested directories. It is a record of its own because it binds however Codex agents are installed. Related: ADR-D-0104 (no runtime surface restates a role's workflow).
+With ADR-I-0009 and ADR-I-0010, replaces ADR-I-0006 in full; the decision carried here is the same. Carried here from it: that each runtime's adapter files live outside every other runtime's discovery scan, with its reason, its rejected alternative and the revisit condition on Copilot's discovery of nested directories. Related: ADR-D-0104 (no runtime surface restates a role's workflow).
