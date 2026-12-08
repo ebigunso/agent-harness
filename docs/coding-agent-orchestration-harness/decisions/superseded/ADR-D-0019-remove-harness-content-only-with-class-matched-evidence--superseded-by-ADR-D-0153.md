@@ -1,15 +1,17 @@
 ---
-status: accepted
+status: superseded
 adr_type: design
 date: 2026-09-06
 deciders: ["ebigunso"]
 consulted: ["Claude Fable 5.1", "GPT-6 Astra"]
 informed: []
-supersedes: ["superseded/ADR-D-0015-remove-obsolete-guidance-as-models-improve--superseded-by-ADR-D-0019.md"]
-superseded_by: null
+supersedes: ["ADR-D-0015-remove-obsolete-guidance-as-models-improve--superseded-by-ADR-D-0019.md"]
+superseded_by: ../ADR-D-0153-a-line-of-the-harness-stays-only-while-something-would-go-wrong-without-it.md
 ---
 
 # ADR-D-0019: Remove harness content only with evidence matched to what it protects
+
+Retired on 2026-11-30. Replaced by ADR-D-0153.
 
 ## Context and Problem Statement
 
