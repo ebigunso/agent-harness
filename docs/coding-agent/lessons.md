@@ -1810,10 +1810,10 @@ Root cause:
 - The push was checked against the rule file's line on review, which names no audit, and the fix was taken as too small to count. Second occurrence of "A Proposed Entry Is Still A Change" (2026-11-17).
 
 Fix:
-- The miss told to Counsel; a new closing audit of both changes.
+- The miss told to Counsel, and a new closing audit owed before anything more is pushed.
 
 Prevention:
-- Promoted: `docs/coding-agent/rules/orchestrator.md`, the line on what reaches the remote, names the audit and the revision it covered.
+- Promoted: `docs/coding-agent/rules/orchestrator.md`, the line on what reaches the remote: work changed after its closing verdict is audited again before the push.
 
 Evidence:
 - `docs/coding-agent/plans/active/decision-records-at-intent-altitude-changes.md`, "The final set of records"; commit 6d96a981.
