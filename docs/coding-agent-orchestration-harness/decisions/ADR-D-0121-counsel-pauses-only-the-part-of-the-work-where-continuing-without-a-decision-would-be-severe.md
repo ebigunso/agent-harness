@@ -44,7 +44,7 @@ A stop is different from a direction: waiting costs time and can be made up, whi
 
 ## Decision Boundary
 
-Not covered: when that person is told of anything else that needs them (ADR-D-0116); what else Counsel may say to an Orchestrator session and where its advice goes (ADR-D-0097, ADR-D-0100, ADR-D-0102, ADR-D-0103); how a matter comes to Counsel's notice while a run is under way (ADR-D-0122); what the value audit holds, which is a separate stop (ADR-D-0052); when that person's answer counts as that person's word (ADR-D-0112); the names given to degrees of severity; the wording of a pause, how it travels between sessions, that it needs no admitting as a relay of that person's words does, and where a pause and its end are written down, all of which the plugin's text states.
+Not covered: when that person is told of anything else that needs them (ADR-D-0116); what else Counsel may say to an Orchestrator session and where its advice goes (ADR-D-0097, ADR-D-0100, ADR-D-0102, ADR-D-0103); how a matter comes to Counsel's notice while a run is under way (ADR-D-0122); what the value audit holds, which is a separate stop (ADR-D-0127); when that person's answer counts as that person's word (ADR-D-0112); the names given to degrees of severity; the wording of a pause, how it travels between sessions, that it needs no admitting as a relay of that person's words does, and where a pause and its end are written down, all of which the plugin's text states.
 
 ## Validation
 
@@ -67,4 +67,4 @@ The decision is broken where:
 
 ## More Information
 
-Replaces ADR-D-0044 in full. ADR-D-0044 stated what Counsel does with a matter as three named levels of severity; this record states the same three by what continuing would cost and carries no names for them. Related: ADR-D-0116 (when that person is told of what needs them); ADR-D-0102, whose one exception this record is; ADR-D-0103 (where Counsel's advice goes); ADR-D-0052 (what the value audit holds); ADR-D-0112 (that person's word). Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "Roles and sessions".
+Replaces ADR-D-0044 in full. ADR-D-0044 stated what Counsel does with a matter as three named levels of severity; this record states the same three by what continuing would cost and carries no names for them. Related: ADR-D-0116 (when that person is told of what needs them); ADR-D-0102, whose one exception this record is; ADR-D-0103 (where Counsel's advice goes); ADR-D-0127 (what the value audit holds); ADR-D-0112 (that person's word). Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "Roles and sessions".

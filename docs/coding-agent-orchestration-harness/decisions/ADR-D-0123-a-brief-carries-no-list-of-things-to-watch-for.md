@@ -31,7 +31,7 @@ A list of things to watch for is wrong in kind: what can be foreseen is a constr
 
 ## Decision Boundary
 
-Not covered: what a brief carries in place of such a list, which is its constraints, and how Counsel draws them out before ratification; that the audit holds an item that goes against a constraint, and its grades, positions and dispatch (ADR-D-0052); what Counsel does hear from the audit during a run (ADR-D-0122); that Counsel's first read of a result is formed without what the audit marks, apart from what reached Counsel during the run (ADR-D-0126); what is shown at closeout (ADR-D-0042); the questions the Orchestrator session escalates and a finding that bears on the design (ADR-D-0053); the forms of a brief and of the audit's verdict, which the plugin's text states.
+Not covered: what a brief carries in place of such a list, which is its constraints, and how Counsel draws them out before ratification; that a constraint binds the run and is graded against (ADR-D-0131), that an item the audit holds does not go ahead (ADR-D-0127), and the audit's dispatch (ADR-D-0050); the audit's grades and positions, which the plugin's text states; what Counsel does hear from the audit during a run, and that its first read of a result is formed without the rest of what the audit marks (ADR-D-0122); what the person directing the work is shown of what a run decided (ADR-D-0126); the questions the Orchestrator session escalates and a finding that bears on the design (ADR-D-0130); the forms of a brief and of the audit's verdict, which the plugin's text states.
 
 ## Validation
 
@@ -43,4 +43,4 @@ The decision is broken where a brief carries a list of things to watch for, or w
 
 ## More Information
 
-With ADR-D-0122 and ADR-D-0126, replaces ADR-D-0045 in full. Related: ADR-D-0052 (the value audit), ADR-D-0054 (how a brief's statements bind). Source of intent: `docs/coding-agent/briefs/completed/design-led-long-runs-brief.md`, "Watch list" and "What reaches you, and what does not".
+With ADR-D-0122, replaces ADR-D-0045 in full. Related: ADR-D-0127 (the value audit), ADR-D-0131 (how a brief's statements bind). Source of intent: `docs/coding-agent/briefs/completed/design-led-long-runs-brief.md`, "Watch list" and "What reaches you, and what does not".

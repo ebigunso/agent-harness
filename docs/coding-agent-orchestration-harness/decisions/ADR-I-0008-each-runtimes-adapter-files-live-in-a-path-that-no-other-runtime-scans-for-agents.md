@@ -29,7 +29,7 @@ Duplicate or malformed agent registrations surface only when a user opens that r
 
 ## Decision Boundary
 
-Not covered: the specific directory names and manifest formats, which change through the runtime-adapter-contract skill; whether a live Codex agent may be in the plugin source tree, and how Codex agents ship and are installed, which ADR-I-0009 and ADR-I-0010 state; where skills live, which ADR-I-0011 states.
+Not covered: the specific directory names and manifest formats, which change through the runtime-adapter-contract skill; whether a live Codex agent may be in the plugin source tree, and how Codex agents ship and are installed, which ADR-I-0009 states; where skills live, which ADR-I-0010 states.
 
 ## Validation
 
@@ -44,4 +44,4 @@ The decision is broken where:
 
 ## More Information
 
-With ADR-I-0009, ADR-I-0010 and ADR-I-0011, replaces ADR-I-0006 in full; the decision carried here is the same. Carried here from it: that each runtime's adapter files live outside every other runtime's discovery scan, with its reason, its rejected alternative and the revisit condition on Copilot's discovery of nested directories. It is a record of its own because it binds however Codex agents are installed and wherever skills live. Related: ADR-D-0104 (no runtime surface restates a role's workflow).
+With ADR-I-0009 and ADR-I-0010, replaces ADR-I-0006 in full; the decision carried here is the same. Carried here from it: that each runtime's adapter files live outside every other runtime's discovery scan, with its reason, its rejected alternative and the revisit condition on Copilot's discovery of nested directories. It is a record of its own because it binds however Codex agents are installed. Related: ADR-D-0104 (no runtime surface restates a role's workflow).

@@ -33,7 +33,7 @@ An agent that ratified or approved for the person directing the work would hold 
 
 ## Decision Boundary
 
-Not covered: where value discussion and ratification are held, and the level Counsel works at (ADR-D-0117); how that person's word reaches an Orchestrator session, and what admits Counsel's relays of it (ADR-D-0112, ADR-D-0111); what Counsel gives an Orchestrator session as that person's and what it gives as its own (ADR-D-0100, ADR-D-0097); Counsel's stop of part of the work, which decides nothing for that person (ADR-D-0121); which questions Counsel settles without bringing them to that person (ADR-D-0125); when a ratified brief is handed over (ADR-D-0115); what authorizes work, and whether a plan is put to anyone for approval (ADR-D-0064, ADR-D-0065); who states a product's values (ADR-D-0119); the form an act of ratification takes and how it is recorded, which the harness text states.
+Not covered: where value discussion and ratification are held, and the level Counsel works at (ADR-D-0117); how that person's word reaches an Orchestrator session, and what admits Counsel's relays of it (ADR-D-0112, ADR-D-0111); what Counsel gives an Orchestrator session as that person's and what it gives as its own (ADR-D-0100, ADR-D-0097); Counsel's stop of part of the work, which decides nothing for that person (ADR-D-0121); which questions Counsel settles without bringing them to that person (ADR-D-0125); when a ratified brief is handed over (ADR-D-0115); what authorizes work, and whether a plan is put to anyone for approval (ADR-D-0132, ADR-D-0133, ADR-D-0134); who states a product's values (ADR-D-0119); the form an act of ratification takes and how it is recorded, which the harness text states.
 
 ## Validation
 
