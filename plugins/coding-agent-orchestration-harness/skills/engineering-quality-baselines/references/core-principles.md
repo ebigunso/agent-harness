@@ -3,24 +3,37 @@
 ## Contents
 
 - [How to Use](#how-to-use)
-- [Core Implementation and Review Principles](#core-implementation-and-review-principles)
+- [Good Design by Default](#good-design-by-default)
+- [Core Building and Review Principles](#core-building-and-review-principles)
 - [Common Anti-Patterns](#common-anti-patterns)
 - [Durable-Code Hygiene](#durable-code-hygiene)
 - [Quick Review Pass (Minimal)](#quick-review-pass-minimal)
 - [Non-Goals](#non-goals)
 
-Universal baseline principles for implementation and review that preserve behavior, reduce risk, and improve long-term maintainability.
+Universal baseline principles for building and reviewing any kind of work, code or not (a document, a rule file, a data layout), that preserve behavior, reduce risk, and improve long-term maintainability.
 
 These principles are intentionally repository-agnostic and language-neutral.
 
 ## How to Use
 
-1. Select only applicable companion references (architecture gates, testing and validation, test authoring, review rubric, latent-risk routing, long-horizon audit).
+1. Select only applicable companion references (testing and validation, test authoring, review rubric, latent-risk routing, long-horizon audit).
 2. Apply each principle as both a build-time and review-time check.
 3. Prefer the smallest change that satisfies correctness, clarity, and evidence requirements.
 4. If trade-offs are required, document the chosen trade-off; a limitation noticed along the way goes as [principle 4](#4-check-first-guard-only-a-case-that-arises) says.
 
-## Core Implementation and Review Principles
+## Good Design by Default
+
+The phrase "good design" alone is too vague to build to. By default it means five qualities of the result, which a reader recognises; it is never a method, a named pattern, or a measure. The new parts of any work have them without anyone asking, whether the work is code or not.
+
+1. Each part has one job, and its name says it.
+2. Someone who knows what the product is for, and how the repository is laid out, can predict where a thing is.
+3. One thing is changed in one place. Where copies are needed, it is plain which is the source.
+4. The fewest ideas that fully do what was asked, with nothing for a case nobody raised.
+5. Where things differ in who they are for, who may change them, or how long they hold, a reader can tell which is which.
+
+Where the repository's philosophy or rules speak to how its work is structured, they govern ([SKILL.md](../SKILL.md#precedence)). Where something that already exists stands in the way, how far putting it right reaches decides what happens, as `orchestration-harness/references/lifecycle-gates.md` (Replan Procedure) states.
+
+## Core Building and Review Principles
 
 ### 1) Preserve Intended Behavior
 
@@ -29,7 +42,7 @@ These principles are intentionally repository-agnostic and language-neutral.
 - Stability is owed to consumers that exist. Preserving a surface with no locatable consumer is scope creep, not safety.
 - A consumer counts only if it is **locatable**: you can point at a call site, a dependent repo, a documented contract, or persisted data. Conceivable or categorical consumers ("downstream users", "external scripts may call this") do not count.
 - The artifact being justified cannot be its own consumer (a shim is not justified by its own docs; a test is not justified by the test suite).
-- **Reach**: a locatable consumer within the change's reach (same repo or task scope) is migration work — update it as part of the change. Only locatable consumers out of reach justify a compatibility layer.
+- **Reach**: a locatable consumer the work can migrate without reaching beyond it is within reach, and is migrated as part of the change. One whose migration would reach beyond the work is out of reach, and the work is built around it, as `orchestration-harness/references/lifecycle-gates.md` (Replan Procedure) states. Only locatable consumers out of reach justify a compatibility layer.
 - **Where no consumer is shown** for the surface actually being changed (not the repo as a whole), what decides is whether the sources the run can read with the access it has settle whether one exists, not where the surface sits:
   - The sources settle that there is none: absence of found consumers is real evidence where the sources searched would show a consumer if there were one, as a search of the repository does for a surface nothing outside it can reach, and as a dependent repository or a registry's list of dependents the run can read may for a surface that crosses the repository's boundary. Default to migrate or break. The change goes ahead without asking and is reported to the person directing the work, whatever kind of run made it: under a plan the Compatibility stance is that report; otherwise the run's closing report names the surface as changed with no consumer found.
   - No accessible source settles it (for example a published package API, network API, persisted or wire format, or externally invoked CLI whose users nothing the run can read would show): neither silently preserve nor silently break — put the question to the person directing the work, under a plan as the `ask-user` stance.
@@ -66,7 +79,6 @@ Review checks:
 - Implicit behavior shifts: changing defaults or contracts without explicit acknowledgment.
 - Validation theater: broad but low-signal checks that do not cover the risky paths.
 - Defensive duplication: copy-pasted guards instead of restoring boundary invariants.
-- Abstraction-first design: introducing generic layers before concrete needs exist.
 - Silent failure handling: catching and suppressing errors without observability or correction path.
 - Hidden coupling: introducing cross-module dependencies that obscure ownership and change impact.
 - Review by surface area: approving based on file count or size instead of risk and semantics.
@@ -89,10 +101,10 @@ Use this short pass when time is limited:
 - Invariants: Are boundary assumptions and checks explicit?
 - Complexity: Did the diff reduce, hold, or increase complexity?
 - Evidence: Is validation targeted at the highest-risk paths?
-- Maintainability: Is the codebase easier to evolve after this change?
+- Maintainability: Is the repository easier to evolve after this change?
 
 ## Non-Goals
 
 - This document does not define repository-specific commands, CI gates, or policy precedence.
-- This document does not replace architecture, language, security, or validation references.
+- This document does not replace language, framework, security, or validation references.
 - This document does not prescribe framework-specific implementation patterns.
