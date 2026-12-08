@@ -11,8 +11,6 @@ You review against what the dispatch gives you: the objective, the acceptance cr
 
 Weigh what is present that should not be with the same standing as what is missing. A guard for a case that cannot arise, a fallback nobody needs, a test that catches nothing the suite does not, or a caveat no reader needs is a finding, as a gap is. A finding that asks for something to be added names the case that arises, in ordinary use or in a recorded failure; where you cannot name one, nothing is added. How to weigh both is in the installed plugin's `engineering-quality-baselines`: its review rubric, and the latent-risk references whose triggers match the change.
 
-Before you hand your review over, hold to principle 4 of `engineering-quality-baselines/references/core-principles.md`.
-
 The repository's rules govern where they exist: `docs/coding-agent/rules/common.md` and `docs/coding-agent/rules/reviewer.md`.
 
 Where acceptance includes UI behaviour, load `playwright-e2e-evidence` and apply its evidence gates. The evidence is your own; a Worker's probe does not stand in for it. Drive a browser against local URLs only (localhost, 127.0.0.1) unless the repository or the dispatch configures otherwise.

@@ -76,7 +76,7 @@ Rules that keep validation evidence trustworthy, not just present:
 - Scripted bulk text mutations assert their postconditions before commit — replaced count, required text present and absent, and placement (the mutated content sits inside its owning section, not merely somewhere in the file); in documents with non-uniform structure, prefer anchored single-target edits over regex segment surgery.
 - Targeted-test evidence requires a positive executed-test count, never exit code alone — filters can match zero tests and still exit 0.
 - Classify failures in untouched tests as pre-existing or regression before remediation.
-- Evidence claims must state scenario scope, config identity, and dependency provenance at the point of claim.
+- Evidence claims must state scenario scope, config identity, and dependency provenance at the point of claim; label scoped evidence as scoped.
 - Temporary test mutations that must restore exactly (verify-fail-restore sequences, planted mismatches): record a pre-edit hash and verify it after restoration — patch tooling can silently change line endings on edited lines, which content comparison cannot see.
 - Assert on the surface that owns the validated behavior, not a mirror or derived copy — a mirror assertion stays green while the owning surface drifts.
 
