@@ -68,7 +68,7 @@ Run these commands from this plugin directory (`plugins/coding-agent-orchestrati
 ```bash
 python scripts/validate_harness_package.py
 python scripts/run_validation_smoke_tests.py
-python skills/plan-format/scripts/validate_plan.py --file ../../tests/coding-agent-orchestration-harness/fixtures/valid-plan.md --mode balanced
+python skills/plan-format/scripts/validate_plan.py --file ../../tests/coding-agent-orchestration-harness/fixtures/valid-plan.md
 python skills/subagent-report-contract/scripts/validate_worker_report.py --file ../../tests/coding-agent-orchestration-harness/fixtures/valid-worker-report.yaml
 ```
 

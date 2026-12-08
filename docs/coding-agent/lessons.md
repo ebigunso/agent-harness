@@ -1713,6 +1713,131 @@ Also, in the same closeout:
 Evidence:
 - Pull request 109, merged 2026-11-20 at a52a3f3; the owner's note relayed by Counsel at 2026-11-20T07:13Z; pull request 112 and its review of 2026-11-20T07:21Z.
 
+## 2026-11-24 - A Ruling That A Record Holds A Clause Quotes The Record's Line  [tags: review, governance, decision-records]
+
+Symptom:
+- In the unit "Counsel and the value discussion" of the run "Decision records at intent altitude", the Orchestrator ruled twice that a Decision clause a rewrite did not carry was held by a named accepted record: that ADR-D-0042 holds "Counsel's first read of a result is formed without it", and that ADR-D-0116 holds ADR-D-0044's timing for a matter that would cost rework. The review found that ADR-D-0042 says nothing of Counsel's first read, and that ADR-D-0116 states the timing only by inference. On the first, a proposed record held two decisions; on the second, a clause of an accepted decision would have rested on no record.
+
+Root cause:
+- The first ruling was written from a Researcher's summary line and the plugin's text, without opening ADR-D-0042. The second took "can be read as covering" for "states". The brief's rule is that such a clause is held by a named accepted record, and the plan's acceptance had Workers and the review check it, but nothing had the Orchestrator's own ruling meet the same test.
+
+Fix applied:
+- Both rulings withdrawn in the plan's Progress Log. The first-read clause became a record of its own (ADR-D-0126); the timing is carried in ADR-D-0121's Decision.
+
+Prevention:
+- Before ruling that a named record holds a clause, open the record and quote the line that states it in the ruling; a clause the record only implies is not held by it.
+
+Evidence:
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-counsel-area-plan.md`, Progress Log entries of 2026-11-24 ("Wave 1 completed", the review, the rulings on the review); the Reviewer's finding on ADR-D-0122.
+
+## 2026-11-24 - A Pre-Ruling That Leaves Something To The Plugin's Text Or To Another Record Is Checked Against The Old Clause's Reach  [tags: planning, review, decision-records]
+
+Symptom:
+- In the unit "the value audit and what it shows" of the run "Decision records at intent altitude", two pre-rulings the Orchestrator wrote into the plan were found wrong by the review of the records built from them. One left "at the audit's next position" to the plugin's text as route, though it says when a comparison is made and is none of the brief's listed mechanics. The other named the moment of ADR-D-0042's "at closeout" by pointing at ADR-D-0051, which covers only runs under a ratified brief, where the old clause reached every audited run. Two Workers also added a definition of a term the old record left undefined, each narrowing the record's scope, and an old Validation line that held a real allowance fell out because only Decision clauses were tracked.
+
+Root cause:
+- The pre-rulings were checked for whether the target says the quoted words, and not for whether the target reaches as far as the old clause. The clause table covers Decision lines only, so a new definition and a dropped Validation line appear in no list.
+
+Fix applied:
+- Both pre-rulings withdrawn in the plan's Progress Log; the timing is carried in ADR-D-0137's Decision and the moment is stated for any run in ADR-D-0133. The definitions were cut or made by contrast only, and the allowance is carried in ADR-D-0134's Validation.
+
+Prevention:
+- When a plan pre-rules a clause as mechanics, it names which of the brief's listed mechanics it is; a clause that says when, who or whether is not one. When a rewrite replaces a word with a pointer, the target's scope and Not covered are checked against every kind of run the old clause reached. A record task's report also lists each term the new record defines that the old did not, and each old Validation line not carried with where its content lives.
+
+Evidence:
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-audit-area-plan.md`, Progress Log entries of 2026-11-24 (the review, the rulings on the review); the Reviewers' findings on ADR-D-0133, ADR-D-0134 and ADR-D-0137.
+
+## 2026-11-24 - A Seat's Missing Placement Record Is Not A Dead Seat  [tags: dispatch, peers, routing]
+
+Symptom:
+- In the run "Decision records at intent altitude", the session holding `agent-harness-orchestrator-records` sent every research, review and writing dispatch to Claude subagents, recording each time that the Codex seats "show no placement in the roster and were not seen live". The record of models in `docs/coding-agent/rules/common.md` gives rigorous research and rigorous review to those seats. The owner, told of it through Counsel, said: "Codex is live by the way. I don't see why it was not picked up."
+
+Root cause:
+- The roster's placement fields read "no placement record" for every seat but Counsel's, the dispatching session's own included, so they say nothing of whether a seat answers. The session took that field as the liveness check `subagent-strategy/references/seats.md` asks for, and never sent the seat a message to see.
+
+Fix applied:
+- Liveness checks sent to the worker and reviewer seats; the rigorous review of the next records goes to the reviewer seat once it answers; Counsel told.
+
+Prevention:
+- Before routing a seat's work elsewhere for want of a live path, send the seat a message and wait for its answer; a roster field that reads the same for the dispatching session's own live seat is not evidence either way.
+
+Evidence:
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-audit-area-plan.md`, Progress Log (Research, review and Worker dispatches of 2026-11-24); Counsel's relay of 2026-11-24T11:00Z.
+
+## 2026-11-24 - A Closed List Under "Only" Is Not Restated As Its Criterion  [tags: planning, decision-records]
+
+Symptom:
+- In the unit "authorization and the run" of the run "Decision records at intent altitude", the plan had ADR-D-0051's line "Between units the person directing the work is reached only by what already reaches that person during a unit: an item the audit holds, a question the Orchestrator escalates, or Counsel's pause" restated as its criterion alone, so that a further kind of stop would not make it false. The review found that this widens the Decision (anything that reaches the person during a unit may now reach them between units) and narrows the reopen condition built on the same list. The same plan generalized fresh authorization's subject from "the verdict" to "an authorization", which let an approval of one version cover another.
+
+Root cause:
+- The standard's line that a sentence a change the decision does not decide would make false is "restated as its criterion or left out" was applied to a list that the decision itself closes with "only". A closed list is what the decision decides; a change to it is a change the decision does decide. Generalizing a subject was taken for removing incidental detail.
+
+Fix applied:
+- The list and its reopen condition restored word for word; the subject of fresh authorization restored; both noted in the plan's Progress Log.
+
+Prevention:
+- Before a plan has a list restated as its criterion, check whether the decision closes it ("only", "no other", "every"): a closed list stays as written. Before a subject is generalized, check that the general subject admits nothing the old one did not.
+
+Evidence:
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-authorization-area-plan.md`, Progress Log entries of 2026-11-24 (the review by the reviewer seat, the rulings on it).
+
+## 2026-11-24 - A Ruling That A Record Is Not Contradicted Opens The Code That Does The Thing  [tags: planning, decision-records]
+
+Symptom:
+- In the first unit of the area "Roles, routing, runtimes and rules" of the run "Decision records at intent altitude", the plan ruled that the plugin's relaxed validation mode beside ADR-I-0007 was a matter for later, "whether a mode changes a script's exit or a run's gate" being "not settled by the text". The plan review opened the plan checker and found it settled: in relaxed mode a plan with contract errors exits as passed, against the record's Decision that validators hard-fail malformed plan and task contracts. The record went to the owner as raised, a unit later than it could have.
+
+Root cause:
+- The ruling was written from a researcher's summary and from the reference's prose about the mode, not from the script that implements it.
+
+Fix applied:
+- The ruling withdrawn in the plan's Decision Log; ADR-I-0007 raised to the owner through Counsel and held out of the unit.
+
+Prevention:
+- Before ruling that a record is not contradicted by the plugin, open the code or text that does the thing the record governs and quote the line; where it conflicts with the record's Decision, the brief's route to the owner applies.
+
+Evidence:
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-rules-and-runtimes-plan.md`, Decision Log entries of 2026-11-24; `plugins/coding-agent-orchestration-harness/skills/plan-format/scripts/validate_plan.py` lines 249 to 252.
+
+## 2026-12-08 - A Change Made After The Closing Audit Is Audited Before It Is Pushed  [tags: governance, workflow, decision-records]
+
+Context:
+- Two small changes had been reviewed and audited at closeout. Before the push, a review comment on an earlier pull request showed a gap in a proposed record's Decision.
+
+Symptom:
+- The Orchestrator reworded the line, had it reviewed, and published it with no new closing audit. Readings that diverged from the verdict were also logged as changing nothing, where the closeout rule asks for a new audit. Found when Counsel asked what the audit had seen.
+
+Root cause:
+- The push was checked against the rule file's line on review, which names no audit, and the fix was taken as too small to count. Second occurrence of "A Proposed Entry Is Still A Change" (2026-11-17).
+
+Fix:
+- The miss told to Counsel, and a new closing audit owed before anything more is pushed.
+
+Prevention:
+- Promoted: `docs/coding-agent/rules/orchestrator.md`, the line on what reaches the remote: work changed after its closing verdict is audited again before the push.
+
+Evidence:
+- `docs/coding-agent/plans/active/decision-records-at-intent-altitude-changes.md`, "The final set of records"; commit 6d96a981.
+
+## 2026-12-08 - A Term Defined In A Rewrite Is Read Back Into Every Clause That Uses It  [tags: review, decision-records]
+
+Context:
+- ADR-D-0120 rewrites ADR-D-0036 and defines "a request as received" under Terms, where the old record left it undefined.
+
+Symptom:
+- The definition covers only a product owner who does not direct the work, so a Decision line carried over word for word left out the case where that owner does. Two reviews and two audits passed it; a Copilot comment found it.
+
+Root cause:
+- Each Decision line was compared with the old line. The words were the same, and the definition that narrowed them stood in another section.
+
+Fix:
+- The line reworded to state the case the definition had dropped.
+
+Prevention:
+- When a rewritten record defines a term the old one did not, each Decision line that uses it is read with the definition put in place of the term before it is compared with the old line.
+
+Evidence:
+- Pull request 113's review comment on ADR-D-0120; commit 6d96a981.
+
 ## Promotion drain note (2026-10-16)
 
 Removed from this log on 2026-10-16, each prevention line already held by a rule or a plugin skill:
