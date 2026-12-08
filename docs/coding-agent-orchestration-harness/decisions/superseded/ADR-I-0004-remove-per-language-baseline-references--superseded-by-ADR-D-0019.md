@@ -11,7 +11,7 @@ warrant:
   cost_of_wrong_preservation: "if a future fleet model regresses on language-level review quality, keeping this removal in force silently lowers review depth until the regression is noticed downstream"
   cost_of_over_extension: "reading this as license to delete other reference categories (latent-risk routing, security boundaries, validation/evidence contracts) that were explicitly out of the experiment's scope"
 supersedes: []
-superseded_by: ../ADR-D-0019-remove-harness-content-only-with-class-matched-evidence.md
+superseded_by: ADR-D-0019-remove-harness-content-only-with-class-matched-evidence--superseded-by-ADR-D-0153.md
 supersession_scope: null
 implements: ["superseded/ADR-D-0015-remove-obsolete-guidance-as-models-improve--superseded-by-ADR-D-0019.md"]
 ---

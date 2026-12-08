@@ -18,7 +18,7 @@ These principles are intentionally repository-agnostic and language-neutral.
 1. Select only applicable companion references (architecture gates, testing and validation, test authoring, review rubric, latent-risk routing, long-horizon audit).
 2. Apply each principle as both a build-time and review-time check.
 3. Prefer the smallest change that satisfies correctness, clarity, and evidence requirements.
-4. If trade-offs are required, document the chosen trade-off and residual risk.
+4. If trade-offs are required, document the chosen trade-off; a limitation noticed along the way goes as [principle 4](#4-check-first-guard-only-a-case-that-arises) says.
 
 ## Core Implementation and Review Principles
 
@@ -48,6 +48,17 @@ One cohesive goal; separate unrelated refactors. Limit rollback scope; require s
 ### 3) Build for Testability and Verifiability
 
 Test decisions via deterministic seams, not globals. Avoid fragile setup; match evidence to risk/surface.
+
+### 4) Check First; Guard Only a Case That Arises
+
+- A limitation noticed in what is being built or written is settled with a quick check where one would settle it: read the code that produces the value, run the case, search for the consumer. Where checking is honestly out of reach, say so once, in the report, naming what could not be checked and that checking was out of reach. Saying it is where it goes: it becomes part of the work, as a check, a fallback, a test, a comment, or a line of text that binds, only when it passes the weighing below.
+- A guard is weighed against the whole it joins, not at the spot where it was noticed: which case that arises it covers that nothing else covers, and what everyone who carries it pays for it. In code a guard is a check, a fallback, a validation, or a test; in text it is a limit, an exception, a closed list, or a caution.
+- A case arises when ordinary use meets it or a recorded failure shows it can recur. As with consumers under principle 1, a case that can only be imagined has no claim.
+- A guard that passes states what it is for ([Durable-Code Hygiene](#durable-code-hygiene)). Where the repository's own text asks for more protection than this, it governs ([SKILL.md](../SKILL.md#precedence)).
+
+Review checks:
+- Is anything present that should not be: a guard for a case that does not arise, or one that something else already covers? This weighs the same as what is missing.
+- Does a finding that asks for something to be added name the case that arises? Without one, nothing is added.
 
 ## Common Anti-Patterns
 

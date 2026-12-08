@@ -9,6 +9,16 @@ This skill prevents recurring structural defects in durable documentation: ambig
 
 ---
 
+## Text that binds
+
+Text that binds a later session or the person directing the work (a rule, a decision record, a brief, a plan's requirement, a skill, an agent definition) says what the thing is for and why, and leaves the case it does not list to its reader, who decides it from that purpose.
+
+- A hard line is kept where something cannot be undone, where the person's consent is at stake, where a program reads the exact words, or where it has been shown that the model does not do the thing unaided.
+- What the harness does by default is stated as a default. An explicit decision of the person directing the work passes; the most a session does is advise against it.
+- A form keeps its sections. A section with nothing to say says so in a word and is not filled for the sake of filling, so that its reader can tell a judgement from a slip. In work on the harness, a section that has nothing to say in most uses is taken out of the form itself.
+
+---
+
 ## Progressive disclosure
 
 When this skill triggers, read the authoring rules and pre-finalization check before drafting or restructuring:

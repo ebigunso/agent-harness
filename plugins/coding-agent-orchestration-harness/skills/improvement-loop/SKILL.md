@@ -16,7 +16,7 @@ It introduces a repo-local Lessons Log and a promotion mechanism:
   - harness migration drafts (`docs/coding-agent/skill-drafts/*.md`)
   - troubleshooting notes under `docs/coding-agent/`
 
-During ordinary target-repository work, runtime agents must not edit bundled/global harness skills, references, agents, validators, or plugin files. Cross-repo harness improvements must be staged in repo-local migration candidates or drafts. The exception is explicit harness-maintenance work where the target repository is the harness repository itself.
+During ordinary target-repository work, by default runtime agents do not edit bundled/global harness skills, references, agents, validators, or plugin files. Where the person directing the work explicitly decides one is to be edited, a session may advise against it, then makes the edit. Cross-repo harness improvements must be staged in repo-local migration candidates or drafts. Explicit harness-maintenance work, where the target repository is the harness repository itself, is not ordinary work.
 
 ---
 
