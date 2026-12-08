@@ -22,7 +22,7 @@ Work is to go ahead without anybody being asked what the product owner has alrea
 - The value audit judges the product side of work against what the product owner ratified, in a product philosophy or in a brief, whoever worded it.
 - What the product owner ratified is written to be reasoned from: an item it does not state may be judged an extension of what it states, as well as covered by it.
 - A request as received is not reasoned from. Against one, an item is supported only where the request explicitly covers it, and no item is judged an extension of it.
-- A brief traces to the product philosophy where there is one, and to the request as received where there is not.
+- A brief traces to the product philosophy where there is one. Where there is none, it rests on the product owner's own words, as that owner ratified them where that owner directs the work, and otherwise on the request as received.
 - Every other product-side item goes to the product owner, through the person directing the work.
 - How the engineering side of work is judged does not turn on who owns the product.
 
