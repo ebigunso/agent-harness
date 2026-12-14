@@ -175,6 +175,8 @@
 
 ## Progress Log (append-only)
 - 2026-12-15: Plan drafted; main 32dad2f8 merged in.
+- 2026-12-15: Plan review by a Codex session on GPT-6.3 Astra (high, standard speed) started through Orca: six open, then two, then one, each taken in; closed with nothing open at 66ddd505. The Orchestrator's reading written to the readings file before the plan-draft audit.
+- 2026-12-15: Plan-draft audit dispatched to `coding-agent-orchestration-harness:harness-auditor`, Fable 5.2 at high reasoning effort, verbatim: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: plan draft. Plan: <working tree>/docs/coding-agent/plans/active/decision-records-at-intent-altitude-corrections-plan.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md. Changes since: none.`
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-12-15: Plan review (GPT-6.3 Astra through Orca) found six open; all taken into the tasks: the sole-reason discount reaches ADR-D-0136's coverage and no-hold lines too; ADR-D-0085 kept for outward acts in a goal run; ADR-D-0132 for audited and unaudited goal runs; the ADR-D-0128 and ADR-D-0138 split candidates tested; `rule-suite-templates.md` and `index.md` added for ADR-D-0143; independent work only in `lifecycle-gates.md`.

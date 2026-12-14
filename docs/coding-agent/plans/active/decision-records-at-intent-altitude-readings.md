@@ -821,6 +821,21 @@ Findings compared: no finding is recorded for this small change, and no item lin
 - BUNDLE-W1-F1: agrees.
 - The census's counts: agrees.
 
+### The corrections before acceptance (decision-records-at-intent-altitude-corrections-plan.md), plan draft
+
+Item | reading | statement relied on
+
+- Correcting the proposed records' discrepancies before the owner accepts them, from Counsel's research note and the open review threads | covered | the owner's words relayed by Counsel on 2026-12-15, "Send the discrepancies for correction, then bring back the final set"; the brief's purpose, that each record states its decision at intent altitude and no outcome changes unless he says so
+- The sole-reason discount for a deferred outward act (ADR-D-0145, ADR-D-0136) | extends; a changed outcome in the edge case where the act is also held for another reason, named to Counsel and written as changed in More Information | Counsel's message of 2026-12-15 (its own direction, not his words); the product philosophy's "The line": "What cannot be undone, and what reaches outside the work, waits for the person's yes"; the plugin's audit mandate already has "when that test is the only reason for the grade"
+- An accepted standing approval counts for the act it covers and overrules no separate condition, merge included; ADR-D-0075 and ADR-D-0085 kept (ADR-D-0129, 0131, 0136) | extends; a changed outcome where the old record's wording let it count for nothing or for more, named to Counsel | Counsel's message of 2026-12-15; ADR-D-0131's own title, "never stands in for an act that keeps its own acceptance"
+- The other wording corrections of Tasks 1 to 4 (ADR-D-0119, 0120, 0123, 0124, 0127, 0128, 0132, 0133, 0134, 0138, 0140, 0144, ADR-I-0008) | covered | the brief: each record states what it decides and why, and no outcome changes; a correction that would change one is reported and not made
+- Split tests for ADR-D-0128 and ADR-D-0138, a split only where every weighed alternative agrees, mixed results raised | covered | the brief, his answers of 2026-11-25 ("Plain, with the fold.") and 2026-12-14 (the general reading left open)
+- Aligning the plugin's sidecar occasions with ADR-D-0143, and this repository's index.md | covered | the brief, his answer of 2026-11-25 on ADR-D-0024: "B with the added line of clarification seems good", with the criterion "never as a step of a task that is not about the rules"
+- The replan text's special case asks only where step 3 pauses | covered | his answer of 2026-11-25 on ADR-D-0057: "Go with B."
+- Rule dates set to the date of their edit | covered | the rulebook's rule that every rules-file edit updates `last_updated`
+- Whether an unbriefed goal envelope starts on a waiver or a relay: raised, unchanged | needs the owner | no statement settles it; the note says so
+- Building with parallel Writing Workers, an Astra Reviewer through Orca, the Fable Auditor | covered | `docs/coding-agent/rules/common.md` as of 32dad2f8, and his words of 2026-12-15 on dispatch through Orca
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
