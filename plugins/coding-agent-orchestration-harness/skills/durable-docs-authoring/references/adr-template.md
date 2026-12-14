@@ -24,7 +24,7 @@ superseded_by: null   # null while the record governs; the retired record carrie
 {One or two sentences of prose, present tense. No tables, commit hashes, or evidence sections; see references/adr.md.}
 
 ## Rejected Alternatives
-{One line per alternative: why it lost, and the condition that would legitimately reopen it, or "rejected outright". Omit only when nothing needs explaining.}
+{One line per alternative: why it lost, and the condition that would legitimately reopen it, or "rejected outright"; "None" when nothing needs explaining.}
 
 ## Decision Boundary
 Not covered: {the calibrated surfaces that may change through skill text, configuration, or a plan record}.
@@ -36,4 +36,4 @@ Not covered: {the calibrated surfaces that may change through skill text, config
 {The premise whose expiry reopens the decision. When the premise is model behavior, name the models and the date they were checked. No time-relative wording; see references/adr.md.}
 
 ## More Information
-{Optional: related records by ID, and the location of records or experiments, as a pointer only.}
+{Related records by ID, and the location of records or experiments, as a pointer only; None where there is none.}

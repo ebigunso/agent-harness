@@ -39,9 +39,7 @@ This skill standardizes how the Orchestrator uses subagents to:
   - Evidence requirements (validation artifacts / screenshots)
   - Sources to consult (file paths)
 
-- Context / Rationale:
-  - Include ONLY if it materially steers decisions (constraints, tradeoffs, risk, why scope is bounded).
-  - For deeper background, reference file paths (plan/rules/docs) instead of pasting narrative.
+- Context / Rationale: what the dispatcher knows and the subagent could not find, with sources pointed at and not restated, as `references/dispatch-checklists.md` (Every dispatch) states.
 
 5) Consolidate results deterministically
 - The Orchestrator must reconcile parallel Researcher outputs into one coherent plan.

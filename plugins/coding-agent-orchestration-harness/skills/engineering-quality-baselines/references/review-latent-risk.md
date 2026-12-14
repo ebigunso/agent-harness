@@ -4,7 +4,9 @@ Purpose: route reviewers to deeper risk checks only when the change shape warran
 
 Core review question:
 
-> What future condition would make this code lie, drift, scale poorly, silently degrade, or admit an invalid state?
+> What condition that arises, in ordinary use or as a recorded failure shows it can recur, would make this code lie, drift, scale poorly, silently degrade, or admit an invalid state? And what does this code carry for a condition that does not arise?
+
+The second question weighs the same as the first ([core-principles.md](core-principles.md#4-check-first-guard-only-a-case-that-arises)).
 
 ## Conditional References
 
@@ -34,6 +36,6 @@ Do not print the full checklist when most criteria are irrelevant. Report latent
 - status: PASS | AT_RISK | FAIL
 - evidence:
 - issue, if any:
-- required regression test, if applicable:
+- required regression test, if applicable, with the case that arises it covers:
 
 Approval is blocked when an applicable latent-risk item is FAIL and no waiver or accepted residual-risk note exists.

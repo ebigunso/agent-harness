@@ -4,16 +4,7 @@ Use this reference when preparing Researcher, Worker, and Reviewer prompts.
 
 ## General Prompt Framing
 
-Provide a short Context / Rationale section only when it materially changes decisions.
-
-Prefer:
-
-- source paths over pasted background;
-- one objective per subagent invocation;
-- explicit `owns`, acceptance, validation, and output contracts;
-- concise constraints and what to ignore.
-
-Avoid long narrative background that does not change deliverables.
+What every prompt carries, and what it points at rather than restates, is in `subagent-strategy` (Core rule 4, and `references/dispatch-checklists.md` Every dispatch).
 
 ## Researcher Dispatch
 
@@ -53,12 +44,13 @@ Include:
 - Worker-owned validation items;
 - expected YAML report contract;
 - explicit permission for bounded UI probes when the task includes UI/frontend work;
-- pre-rulings for foreseeable findings the acceptance criteria do not decide (for example "tests that encoded the old behavior are to be updated", "the documented setup step is pre-authorized"), so the Worker resolves those without a round trip.
+- pre-rulings for what foreseeably reaches beyond the task's work (for example "the documented setup step, whose output lands outside `owns`, is pre-authorized"), so the Worker does it without a round trip.
+
+What is inside the work it was given and can be undone, the Worker decides and does, and says what it did; what reaches beyond that work comes to the Orchestrator, with what it found, when it is met (the Worker's definition). A pre-ruling is needed only for the second.
 
 Worker must not:
 
 - modify outside `owns`, except a minimal touch its own edit needs to meet the acceptance criteria or a change a pre-ruling in the packet names, either one reported;
-- resolve a finding the acceptance criteria or a pre-ruling did not decide; it is surfaced with a proposed remedy and waits for a ruling;
 - perform shared-state Git mutations unless explicitly delegated;
 - claim Reviewer-owned validation is satisfied.
 
