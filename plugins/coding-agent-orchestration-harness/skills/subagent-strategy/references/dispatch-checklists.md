@@ -17,6 +17,7 @@ These hold for every Researcher, Worker and Reviewer dispatch, by whatever relay
   - what is still open;
   - what may already have been done outside the repository.
 - The hand-off is there so that whatever takes the work up neither repeats an act already performed nor undoes a decision already made. That the earlier messages are stored somewhere is not enough: a store of messages does not say which of them still hold.
+- The dispatch passes what the record of options says the model it goes to needs passed to it (`model-routing.md`, The record of options).
 - The dispatch names the machine's record of obstacles, or carries the entries that apply where what receives it cannot read the record (`workspace-troubleshooting`, What this machine is known to do). The Auditor's template carries no entry, because its mandate has the auditor read the record itself.
 
 ## Researcher dispatch checklist

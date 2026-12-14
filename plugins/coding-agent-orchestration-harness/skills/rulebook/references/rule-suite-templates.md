@@ -39,7 +39,6 @@ Read these files by role:
 - `worker.md`: Worker execution and validation mapping.
 - `orchestrator.md`: planning, dispatch, integration, git, and rule maintenance.
 - `reviewer.md`: review-specific repository policy and recurring risk hotspots.
-- `sessions.md`, where the workspace has one: its means to start, message, watch and end a session. Read only by a session that does one of these.
 
 ## Rule Freshness
 
@@ -81,24 +80,9 @@ last_updated: "YYYY-MM-DD"
 ## Repo Naming / Structure
 
 - None recorded yet.
-
-## Models And Peers In This Workspace
-
-This is the workspace's record of options that `subagent-strategy/references/model-routing.md` routes on; the Orchestrator and Counsel both read it. Re-observe and redate it when a model changes.
-
-- Status: recorded <YYYY-MM-DD>; <awaits the owner's confirmation | confirmed by <owner> on <YYYY-MM-DD>>.
-- Options: <each option some role resolves to or falls back to, among what the runtime offers (the session's own model, each model the subagent mechanism can be dispatched on, each kind of peer seat a session can create, any other relay the environment offers): the option a resolution below gives and the option it names for the unavailable case, and no others; with its model, the setting it runs at (its reasoning effort: as the dispatch or the creation of the seat can choose it | as the runtime fixes it | not known) and the role it can hold; one model at two settings that differ for some role's work or in cost is two options, each listed only where a role resolves to it or falls back to it>.
-- Tendencies: <per family: the workspace's observation with its date | the seed's entry with the seed's date | not yet observed>.
-- Runs on: <which subscription plan, with its usage limits as the owner knows them | a pay-as-you-go budget and how large it is; as the owner states it | awaits the owner's word>; <where he named the plan or budget without its limits or size: researched limits: <what setup found, its source, the date found> | none found, <YYYY-MM-DD>>.
-- Budget allowance: <as the owner states it | none stated | awaits the owner's word>.
-- Orchestrator: <the option its reason resolves to, its setting named>; rests on <the capability finding, where it was found, its date>; where unavailable: <the one option named for that case, on a different model or seat from the option it backs, its setting named, and in a few words the capability finding it rests on | none named, where no option on a different model or seat is capable for the work and accepted by the role's cost setting>.
-- Auditor: <the option its reason resolves to, its setting named>; rests on <the capability finding, where it was found, its date>; where unavailable: <the one option named for that case, on a different model or seat from the option it backs, its setting named, and in a few words the capability finding it rests on | none named, where no option on a different model or seat is capable for the work and accepted by the role's cost setting>.
-- Researcher: <per work type: the option its reason resolves to, its setting named; rests on the capability finding, where it was found, its date; where unavailable: the one option named for that case, on a different model or seat from the option it backs, its setting named, and in a few words the capability finding it rests on | none named, where no option on a different model or seat is capable for the work and accepted by the role's cost setting>.
-- Worker: <per work type: the option its reason resolves to, its setting named; rests on the capability finding, where it was found, its date; where unavailable: the one option named for that case, on a different model or seat from the option it backs, its setting named, and in a few words the capability finding it rests on | none named, where no option on a different model or seat is capable for the work and accepted by the role's cost setting>.
-- Reviewer: <per work type: the option its reason resolves to, its setting named; rests on the capability finding, where it was found, its date; where unavailable: the one option named for that case, on a different model or seat from the option it backs, its setting named, and in a few words the capability finding it rests on | none named, where no option on a different model or seat is capable for the work and accepted by the role's cost setting>.
 ```
 
-Fill the Models And Peers In This Workspace section as `references/bootstrap-lifecycle.md` (Models Record) states.
+No rule file holds the person's record of models or the machine's record of sessions: setup writes them into the person's own scope, in the forms The Person's Part and The Machine's Part give below.
 
 For fresh suites, add one optional Decision Records line under Repository Reference Documents, chosen during the bootstrap detection/placement procedure in `references/bootstrap-lifecycle.md`:
 
@@ -231,14 +215,32 @@ Repo-local checks that could eventually move into:
 If the proposed check belongs in bundled harness validators or plugin package validation, stage it as a harness migration candidate in `docs/coding-agent/skill-candidates.md` instead.
 ```
 
-## sessions.md
+## The Person's Part
 
-Not one of the suite's required files and without its front matter. Write and fill it as `references/bootstrap-lifecycle.md` (Sessions Record) states.
+Not a rule file and in no repository: the record of models that setup writes into the person's part of their own scope (`subagent-strategy/references/persons-own-scope.md`), as `references/bootstrap-lifecycle.md` (Models Record) states. It names no seat, relay, path or tool, so it holds as it stands on another machine of the person's.
 
 ```md
-# Sessions In This Workspace
+## Models
 
-How a session is started, messaged, watched and ended in this workspace. Only a session that does one of these reads it: Counsel and the Orchestrator. As of <YYYY-MM-DD>. What was seen, how often, and what was not tried is kept with the evidence, in `<path>`; an instruction here says what to do, not how well it is supported.
+- Status: <awaits the person's confirmation | confirmed by the person>.
+- <each model the person has, one line each; where its settings differ, one line for each setting some role below resolves to or falls back to>: suited to <the kinds of ask it serves>, because <what it tends to do and what it was found able to do for that work>; needs passed: <what an ask to it must carry | nothing beyond the ask>.
+- Runs on: <which subscription plan, with its usage limits as the person knows them | a pay-as-you-go budget and how large it is; as the person states it | awaits the person's word>; <where they named the plan or budget without its limits or size: researched limits: <what setup found> | none found>.
+- Budget allowance: <as the person states it | none stated | awaits the person's word>.
+- Orchestrator: <the model at a setting its reason resolves to>; where unavailable: <the one model at a setting named for that case, a different model, capable for the work and accepted by the role's cost setting | none named, where no other model is>.
+- Auditor: <the model at a setting its reason resolves to>; where unavailable: <the one model at a setting named for that case, a different model, capable for the work and accepted by the role's cost setting | none named, where no other model is>.
+- Researcher: <per work type: the model at a setting its reason resolves to; where unavailable: the one model at a setting named for that case, a different model, capable for that work and accepted by the role's cost setting | none named, where no other model is>.
+- Worker: <per work type: the model at a setting its reason resolves to; where unavailable: the one model at a setting named for that case, a different model, capable for that work and accepted by the role's cost setting | none named, where no other model is>.
+- Reviewer: <per work type: the model at a setting its reason resolves to; where unavailable: the one model at a setting named for that case, a different model, capable for that work and accepted by the role's cost setting | none named, where no other model is>.
+```
+
+## The Machine's Part
+
+Not a rule file and in no repository: the record of sessions, and of how each model the person's part names is reached, that setup writes into the machine's part of the person's own scope, as `references/bootstrap-lifecycle.md` (Sessions Record) states.
+
+```md
+## Sessions
+
+How a session is started, messaged, watched and ended on this machine. An instruction here says what to do, not how well it is supported.
 
 - To start a session in a role with a first message and without a person: <what to do>.
   - <each condition, one to a line: Only where <what must already be so> | Do not <use this way> where <when it must not be used>>
@@ -247,9 +249,13 @@ How a session is started, messaged, watched and ended in this workspace. Only a 
 - To see whether a session is alive, and working or waiting: <what to read>.
 - To give a session a further message: <what to do, for each time it can reach the session (while it works | only between its turns | only once it is stopped), with its conditions>.
 - To end a session: <what to do>.
+
+## Models Here
+
+- <each model at a setting the person's part names>: <reached by <the subagent type | the kind of seat a session creates | the relay>, which can hold <the roles>; its setting <chosen by the dispatch or the creation of the seat | fixed by the runtime at <setting> | not known>>[; or by <each further way of reaching the same model, in the same form>].
 ```
 
-Each line takes conditions as the first does. Where setup established no means for a line, or for part of one, the line says so plainly in place of an instruction: `There is no means here to <what cannot be done>.`
+Each line takes conditions as the first does. Where setup established no means for a line, or for part of one, or found no way to start a model here, the line says so plainly in place of an instruction: `There is no means here to <what cannot be done>.` A line that holds in one repository only begins `In <repository>:`.
 
 ## Default Role Block
 
