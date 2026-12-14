@@ -947,6 +947,15 @@ Item | reading | statement relied on
 - `Reading compared: Task_1 agrees. Task_2 agrees. Task_3 diverges: read as covered whole; the records part is cited, the plugin's delivery is inferred and marked direction. ADR-D-0097:26 agrees, though the statement the reading relies on ("Any further change of outcome remains a question for the owner.") is tagged inferred with no ratification record of its own; the grade rests on the ratified constraint under What the work gives. Task_4 diverges in part: the consultation is cited, the trade-offs to Counsel and the `consulted` line are inferred. Changes named in More Information diverges: read as covered, graded inferred. Nothing accepted, retired or merged agrees. Every other item is unread.`
 - `Findings compared: no finding is recorded for this plan and no departure from a means is noted on an item line; nothing to compare`
 
+### The owner's three answers, plan draft, again (Neon dispositions, delivery, ADR-D-0148)
+
+The readings above stand for the items unchanged, with these added:
+
+- Task_4, the Neon consultation held and its dispositions recorded | covered | the brief: "Try out the Neon consultation idea in this work where applicable, so we can also test if that helps."
+- Task_5, the record edits taken from Neon, no case decided differently from the drafts | covered | the brief's three answers; the brief's constraint that a further change of outcome is a question for the owner
+- Task_6, ADR-D-0148 proposed to replace ADR-D-0097, and the plugin's delivery of a design finding through Counsel | covered | the brief, under the third answer: "The same answer covers proposing the corresponding correction where that record would prevent delivery, for the owner to consider by name with the set. The treatment of ordinary task questions and Counsel's authority on other matters stay as they were." (Counsel's inference)
+- Neon's broadening of a standing approval's support, named to Counsel and not made | needs the owner | the brief's constraint
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
