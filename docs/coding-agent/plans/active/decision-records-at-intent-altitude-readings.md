@@ -920,6 +920,16 @@ Item | reading | statement relied on
 - The lesson on reading the source brief where old records conflict | extends | engineering philosophy section 2: "A guess is not written as a finding."
 - The set named for acceptance, 32 records, ADR-D-0119 to ADR-D-0147 and ADR-I-0008 to ADR-I-0010 | covered | brief, Limits: "Acceptance is by name"
 
+#### Comparison lines of the corrections' closing verdict, 2026-12-15
+
+- Reading compared: corrections to the sixteen records as one item: agrees for thirteen (covered against cited); diverges for ADR-D-0123, 0132 and 0138 (Orchestrator: covered, on the brief's constraint and the Workers' and review's reports; Auditor: inferred, the last two marked direction; the reports are accounts and no support). The two splits: agrees; marked direction. ADR-D-0128's rename: diverges (extends; cited). ADR-D-0133 restored and raised: diverges in name only (needs the owner, for a matter raised and not built; cited for what the range does). Sidecar text and `index.md`: agrees. `lifecycle-gates.md` line 75: agrees. Task_6 held: diverges in name only, as ADR-D-0133; the reading's support, an earlier verdict, is no support. Standing-approval change and goal envelope, raised and not built: the same. Threads, description, push: agrees. Lesson: agrees (extends; inferred). The set of 32 named for acceptance: agrees. Unread: the rule dates, the merge of main, Decision Log 4, the run record's rows.
+- Findings compared: Task_1 of the raised plan: bears on the design though read as trivial (answered by the owner 2026-11-11, as the readings file records). Task_2 of the raised plan: agrees. The goal-mode wave's finding: agrees. BUNDLE-W1-F1: agrees. The census's counts: agrees. No finding is recorded for this plan. Departures from a means noted on an item line: none.
+
+Outside the record, for the Orchestrator:
+
+- The brief's note of 2026-12-14 still names the set for acceptance as ADR-D-0119 to ADR-D-0145; it is Counsel's to bring to 32.
+- ADR-D-0138's More Information says the decision is the same and does not name the added case between units; ADR-D-0132 likewise does not name the unaudited-run limit. He accepts both by name, so the two `direction` lines are how he learns of them.
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
