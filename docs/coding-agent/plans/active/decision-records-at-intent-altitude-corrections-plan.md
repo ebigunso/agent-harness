@@ -25,7 +25,7 @@
   - The note's findings on accepted records outside the set (the M rows with no P successor, the L and S rows): unrelated records are left out.
   - Marking records accepted, retiring the 18 old records, the plugin version: the change that follows acceptance.
   - The seven unchecked records of the last area.
-  - The two changes Counsel's message of 2026-12-15 proposes, which the plan-draft audit held for the owner as changing accepted decisions: that an action stated as waiting for its moment lets its unit start only where the timing of that decision is the sole reason to hold it (ADR-D-0145, ADR-D-0136, from ADR-D-0065:32); and that an accepted standing approval counts as the authority for the act it covers and nothing more, settling no separate question of scope or value, standing in for neither merge authorization nor a person's judgement of a result, and never admitting an outward act to a goal run's autonomous execution (ADR-D-0129, ADR-D-0131, ADR-D-0136). Raised to the owner through Counsel; built only on his answer, by a revision of this plan.
+  - The second change Counsel's message of 2026-12-15 proposed, which the plan-draft audit held for the owner as changing an accepted decision: that an accepted standing approval counts as the authority for the act it covers and nothing more, settling no separate question of scope or value, standing in for neither merge authorization nor a person's judgement of a result, and never admitting an outward act to a goal run's autonomous execution (ADR-D-0129, ADR-D-0131, ADR-D-0136). Pending with Counsel, who puts it to the owner in terms of experience; built only on his answer, by a revision of this plan. The first change is no longer a Non-goal: checked against the original intent on the owner's word, it is Task_6.
   - Any answer the owner has not given: whether an unbriefed goal envelope can start on a waiver or a relay (ADR-D-0134, ADR-D-0137, carried unchanged from ADR-D-0064 and ADR-D-0065) is raised to Counsel and not changed.
 
 ## Design
@@ -54,7 +54,7 @@
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0145-*.md
 - depends_on: []
 - description: |
-  The note's section "Audit, permission and scope of a grant", rows naming P129, P131, P134, P136 and P145, in the parts that restate accepted records; the changes to ADR-D-0065 and ADR-D-0052 that Counsel proposed are not built (Non-goals). (2) ADR-D-0129:22-26: the Decision states what its own Validation (line 53) and ADR-D-0052:66 already have, that a grade may be supported by an accepted standing approval, which is its giver's word and not the Orchestrator's; ADR-D-0131 and ADR-D-0145 point to ADR-D-0075 and ADR-D-0085 for the limits those records already decide, a person's judgement of a goal run's result and no outward act in autonomous execution, without adding to them. (3) ADR-D-0136:35 (the shortcuts "only a verdict that grades every item" and "An item stated in no document but cheaply undone is let through"), with line 28 that refers to such extensions: limited to auditable items and extensions of statements the verdict names, as its own Decision line 26 has it. (4) ADR-D-0129:52: the Validation line tests who set or could change the binding grade, not that the Orchestrator formed its own reading (ADR-D-0130). (5) ADR-D-0134:31 ("once a judge has checked the unit" made timing-neutral) and 0134:53 (non-trivial work). ADR-D-0145's discount line (note row M65 → P136/145) is left as it stands.
+  The note's section "Audit, permission and scope of a grant", rows naming P129, P131, P134, P136 and P145, in the parts that restate accepted records; the changes to ADR-D-0065 and ADR-D-0052 that Counsel proposed are not built here (Non-goals; the first, checked against the original intent, is Task_6). (2) ADR-D-0129:22-26: the Decision states what its own Validation (line 53) and ADR-D-0052:66 already have, that a grade may be supported by an accepted standing approval, which is its giver's word and not the Orchestrator's; ADR-D-0131 and ADR-D-0145 point to ADR-D-0075 and ADR-D-0085 for the limits those records already decide, a person's judgement of a goal run's result and no outward act in autonomous execution, without adding to them. (3) ADR-D-0136:35 (the shortcuts "only a verdict that grades every item" and "An item stated in no document but cheaply undone is let through"), with line 28 that refers to such extensions: limited to auditable items and extensions of statements the verdict names, as its own Decision line 26 has it. (4) ADR-D-0129:52: the Validation line tests who set or could change the binding grade, not that the Orchestrator formed its own reading (ADR-D-0130). (5) ADR-D-0134:31 ("once a judge has checked the unit" made timing-neutral) and 0134:53 (non-trivial work). ADR-D-0145's discount line (note row M65 → P136/145) is left to Task_6.
 - acceptance:
   - Each line the description names is corrected or reported kept with the reason; nothing decides a case differently from ADR-D-0052, ADR-D-0064 or ADR-D-0065.
   - The records stay separate as the owner directed on 2026-12-14; no new split or join.
@@ -166,10 +166,32 @@
     owner: reviewer
     detail: "As Task_1"
 
+### Task_6: The waiting action restated to its original intent
+- type: docs
+- owns:
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0136-*.md
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0145-*.md
+- depends_on: [Task_5]
+- description: |
+  The owner's word of 2026-12-15, relayed by Counsel on the first of the two raised changes: "Can't just decide from that. Both could be going too far towards either extremes. I'd like it checked against the original intent and modified or trimmed accordingly." The original intent: the source brief has the action stop because "a brief covers the intent, not the moment" (`docs/coding-agent/briefs/completed/value-level-operation-brief.md`:48, the record's source of intent); the plugin's text from its first implementation (d73be9ea, pull request 73: `lifecycle-gates.md`:25, `value-audit-mandate.md`:45) discounts the action "when that test is the verdict's only reason for it"; ADR-D-0065's Why and its rejected alternative concern only not making every plan with a publish one the person directing the work must read. ADR-D-0065:32 dropped the "only reason" in its wording, and its line 26, read literally, blocks even a correctly deferred action. Restate in ADR-D-0145:23-24 and ADR-D-0136:26, 46 and 53 (and line 31 if it reads otherwise): an action stated as waiting for the decision of whoever holds the authority for it does not count against the unit's authorization, under either of line 26's tests, when that waiting is the only reason it would be held; any other reason holds it as any item; the action itself waits in every case. More Information of each says the wording restores the qualification the plugin's text has had since its first implementation, from the same source, and that the decision carried is ADR-D-0065's. Nothing else.
+- acceptance:
+  - The restatement decides no case differently from the original implementation; where it reads differently from ADR-D-0065's wording, the case is named in the report.
+  - Planner-added requirements met.
+- validation:
+  - kind: command
+    required: true
+    owner: worker
+    detail: "As Task_1"
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "Each changed line against the original intent named in the description, ADR-D-0065 and the brief"
+
 ## Task Waves (explicit parallel dispatch sets)
 
 - Wave 1 (parallel): [Task_1, Task_2, Task_3, Task_4]
 - Wave 2: [Task_5]
+- Wave 3: [Task_6]
 
 ## Rollback / Safety
 - Edits to proposed records and three plugin references on an unmerged branch; reverting the commits undoes them. Nothing is accepted, retired or merged by this plan. The push goes under the standing approval for a reviewed change whose closing audit holds nothing; acceptance and merge wait for the owner.
@@ -293,5 +315,6 @@
 - 2026-12-15: Kept by the Orchestrator, with the note's own verdict: the rows the note marks "covered" or "keep" on proposed records (M24 → P143, M25 → P141/142, M I6 → P I8/9/10 beyond line 28, M46 → P126, M45 → P124/125's directed join, M52 → P129/130/131's structure, M54 → P133's kind, M55 → P140 beyond line 19), and in mixed rows every part the tasks above do not name. Raised to Counsel and not changed: whether an unbriefed goal envelope starts on a waiver or a relay (ADR-D-0134:23-25, ADR-D-0137:24,44). The remaining dispositions are filled in from the Worker reports and the review.
 - 2026-12-15: Task_4 named four further plugin texts listing the sidecar's occasions without "never as a step" (`rulebook/SKILL.md`:23, `rulebook/references/rules-files.md`:20, `rulebook/references/lifecycle-sidecar.md`:5, `subagent-strategy/references/prompt-snippets.md`:151). Not changed: each names lifecycle occasions only, none a task that is not about the rules, and the review thread named neither; the plan's scope stays as audited.
 
+- 2026-12-15: Re-planned on the owner's word relayed by Counsel (the first raised change "checked against the original intent and modified or trimmed accordingly"; the second to be put to him in terms of experience). Task_6 added for the first; the second stays a Non-goal. The revision goes to plan review and a new plan-draft audit; the review of Waves 1 and 2 goes on meanwhile.
 ## Notes
 - The rule dates of `orchestrator.md` and `worker.md` (review threads of 2026-12-14) are set by the Orchestrator to the date of their edit, 2026-12-08; `common.md` carries main's 2026-12-15, later than its edit here.

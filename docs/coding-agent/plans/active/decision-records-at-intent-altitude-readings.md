@@ -879,6 +879,13 @@ The readings above stand for the items unchanged, with these changed:
   - Unread: DoD 3; DoD 4; the three planner-added requirements; the non-goals on outside records, acceptance and retirement, the plugin version and the seven records; the assumption; Task_1's acceptance on no new split or join; Task_5; the push; the three Decision Log entries.
 - Findings compared: no finding is recorded for this plan and position, and no item line notes a departure from a means (the brief marks no statement as a means). The five findings of earlier units under `Findings`: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial, since built. Task_2 of the raised plan, the goal-mode wave's finding, BUNDLE-W1-F1 and the census's counts: agrees.
 
+### The corrections before acceptance, plan draft, third (Task_6 added)
+
+The readings above stand for the items unchanged, with these changed:
+
+- Task_6: the action stated as waiting for its moment does not count against the unit when that waiting is the only reason it would be held; any other reason holds it; the action always waits | covered | the owner's word of 2026-12-15 as Counsel relays it, "I'd like it checked against the original intent and modified or trimmed accordingly"; the source brief of the record, `value-level-operation-brief.md`: "a brief covers the intent, not the moment"; the brief's constraint that the decision does not change, the plugin's text having carried the qualification since its first implementation
+- The second raised change (a standing approval as authority for its act only) stays out, pending with Counsel | needs the owner | his word of 2026-12-15 as relayed: "Bring me the decisions in experience terms instead."
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
