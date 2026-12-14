@@ -942,6 +942,11 @@ Item | reading | statement relied on
 - Changes named in More Information as changed on his word | covered | the brief, the same section
 - Nothing accepted, retired or merged; the set returns to him by name | covered | brief, Limits: "Acceptance is by name"
 
+#### Comparison lines of the owner-answers plan's draft verdict, 2026-12-15
+
+- `Reading compared: Task_1 agrees. Task_2 agrees. Task_3 diverges: read as covered whole; the records part is cited, the plugin's delivery is inferred and marked direction. ADR-D-0097:26 agrees, though the statement the reading relies on ("Any further change of outcome remains a question for the owner.") is tagged inferred with no ratification record of its own; the grade rests on the ratified constraint under What the work gives. Task_4 diverges in part: the consultation is cited, the trade-offs to Counsel and the `consulted` line are inferred. Changes named in More Information diverges: read as covered, graded inferred. Nothing accepted, retired or merged agrees. Every other item is unread.`
+- `Findings compared: no finding is recorded for this plan and no departure from a means is noted on an item line; nothing to compare`
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
