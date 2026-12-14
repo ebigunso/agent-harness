@@ -142,6 +142,12 @@ His answer of 2026-12-14 to the question the last closing audit of pull request 
 - The other four joins stay: in ADR-D-0122, ADR-D-0139, ADR-D-0140 and ADR-I-0009. **gives** *(told 2026-12-14, the words above)*
 - He has not said which reading of the wording of 2026-11-25 holds in general, one weighed way or every one; his answer settles these five joins. *(Counsel's statement of fact, its own)*
 
+His words of 2026-12-14 on what this run left behind once pull requests 113, 114, 116 and 117 were closed unmerged. To Counsel, quoted whole: "The Orchestrator told me there were still a few closed branches from the other Orchestrator, and it held off from deleting them. I'd like you to ping that one and have it delete those as well." Counsel relayed that to the Orchestrator session of this run, whose own permission check refused a deletion asked by relay, so that session put its list to him in its own window. There, as that session reports his words, quoted whole: "Delete those branches and folders." What he had been shown just before, by that session's account: the branches of those four pull requests on GitHub and their local copies, every commit on them being in pull request 122's history; and that the working tree of pull request 113 with its local branch could go too, now that Counsel had saved the 24 uncommitted lines of notes it held.
+
+- The branches of the closed pull requests 113, 114, 116 and 117 are deleted, on GitHub and locally, and the working tree of pull request 113 is removed. **gives** *(told 2026-12-14: to Counsel, the first words above; in the Orchestrator's session, the second, as that session reports them)*
+- Nothing else of this run is deleted by those words. *(inferred)*
+- The 24 lines of Counsel's notes that the working tree held were saved first and are kept in the run's notes file. *(Counsel's statement of fact, its own)*
+
 ## Limits
 
 - The work runs beside the two runs in progress, as he asked, and lands by its own acceptance. **constraint** *(told 2026-11-02: "as a parallel task")*
