@@ -795,6 +795,13 @@ Findings compared: no finding is recorded for this small change, and no item lin
 - BUNDLE-W1-F1: agrees.
 - The census's counts: agrees.
 
+### Two pointers left by the renumbering, and Counsel's notes (small change), closeout, third
+
+The readings above stand, with these added:
+
+- The working tree of pull request 113 removed | covered | brief, 2026-12-14, his answer to the audit's question: "I figured there was nothing unsaved left there, so told to delete that as well."
+- The Scenarios preface cites the closing verdicts in the changes file, no particular one | extends | engineering philosophy, section 2: "A fact that may change carries the date it was seen."
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
