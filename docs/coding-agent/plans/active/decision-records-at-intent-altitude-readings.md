@@ -748,6 +748,12 @@ Reading compared:
 
 Findings compared: none found for this small change. The readings file records no finding for it, and no departure from a means is noted on an item line.
 
+### Two pointers left by the renumbering, and Counsel's notes of 2026-11-24 and 2026-11-25 (small change), closeout
+
+- ADR-D-0144's Related pointer moved from ADR-D-0058 to ADR-D-0118 | covered | brief: "The decisions themselves do not change."
+- The run record's ADR-D-0020 row and scenario 4's way to observe brought to the tree | covered | brief: "The check's result for every record is recorded"
+- Counsel's 24 lines appended to the notes file as written | internal mechanics | the notes are Counsel's document; committing them is the Orchestrator's
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
