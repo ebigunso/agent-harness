@@ -1,6 +1,6 @@
 ---
 name: engineering-quality-baselines
-description: Routes validation depth and evidence expectations, including required checks, through progressive disclosure across architecture gates, testing and validation, test authoring, review rubric, latent-risk routing, and long-horizon audit. Use when doing non-trivial implementation, PR/code review, or bug fix/refactor work.
+description: States what good design means by default and routes validation depth and evidence expectations, including required checks, through progressive disclosure across core principles, testing and validation, test authoring, review rubric, latent-risk routing, and long-horizon audit. Use when doing non-trivial implementation, PR/code review, or bug fix/refactor work.
 ---
 
 # Engineering Quality Baselines
@@ -31,8 +31,7 @@ If all are low and local, use the default targeted validation depth. If any are 
 Escalate to broader coverage on unresolved high-risk findings, unclear boundary ownership, failing validation evidence, or reviewer-identified uncertainty.
 
 Load only relevant categories:
-- Core principles: `references/core-principles.md` (read for every non-trivial implementation or review; also when intent/scope or tradeoffs are unclear)
-- Architecture gates: `references/architecture-gates.md` (when boundaries, layering, or contracts change)
+- Core principles: `references/core-principles.md` (read for every non-trivial piece of building or review, code or not, since it states what good design means by default; also when intent/scope or tradeoffs are unclear)
 - Validation and evidence model: `references/testing-validation.md` (when selecting required checks and evidence depth)
 - Test authoring: `references/test-authoring.md` (when writing, modifying, or reviewing tests)
 - Review checks: `references/review-rubric.md` (when performing PR/code review or final Reviewer approval; symmetric checks and gate-fail precedence)
@@ -47,13 +46,13 @@ Load only relevant categories:
 - Trip when the fix goes around a type, schema, boundary, or constraint that this task could change, or that sits outside `owns` and the plan could change on request (a shared type lacking a field is the usual case).
 - Trip when adding a compatibility shim, wrapper, or dual code path for a consumer you cannot locate.
 
-If tripped: what is inside the work you were given and can be undone, decide and do, and say in the report what you did. What reaches beyond that work, such as a type, schema, boundary, or contract others use, goes to the Orchestrator when you meet it, with what you found, the cleaner alternative, and its cost delta. Read `references/long-horizon-audit.md` when the pattern looks systemic.
+If tripped: it is settled as `orchestration-harness/references/lifecycle-gates.md` (Replan Procedure) states; what reaches beyond the work you were given goes to the Orchestrator, who applies it. Read `references/long-horizon-audit.md` when the pattern looks systemic.
 
 ### Required Evidence Note (fallback template)
 
 Two fields already have a home: a Worker report supplies required and optional checks as `validation_results` entries (`subagent-report-contract/references/schema.yaml`: `required`, `status: pass|fail|skipped`, `evidence`; a waived required check is `skipped` with the waiver evidence in `evidence`). No other field has an equivalent in the plan template or the report schema.
 
-Include the note in the task output whenever the output does not already supply a field under a surviving obligation, and it adds no key to any schema. In a standalone Reviewer or Orchestrator output the note appears as the block below. In a Worker report, whose final message is exactly one YAML block, every field the report schema lacks is carried in an existing free-text key, each prefixed with the field name: risk profile with rationale and validation depth as lines in `summary`; in-scope docs, out-of-scope docs with their reason, and At Risk items as `assumptions` entries:
+Include the note in the task output whenever the output does not already supply a field under a surviving obligation, and it adds no key to any schema. In a standalone Reviewer or Orchestrator output the note appears as the block below. In a Worker report, whose final message is exactly one YAML block, every field the report schema lacks is carried in an existing free-text key, each prefixed with the field name: risk profile with rationale and validation depth as lines in `summary`; in-scope docs and out-of-scope docs with their reason as `assumptions` entries:
 
 ```
 Quality routing note
@@ -63,14 +62,14 @@ Quality routing note
 - Validation depth: [targeted|extended|full-sweep]
 - Required checks: `validation_results` entries with `required: true` when the output is a Worker report; otherwise [{name: ..., status: pass|fail|waived, evidence: ...}]
 - Optional recommended checks: `validation_results` entries with `required: false` when the output is a Worker report; otherwise [{name: ..., status: pass|fail|skipped, evidence: ...}]
-- At Risk items: [{item: ..., owner: ..., target_date: ...}] or []
 ```
 
-Stop condition: stop only when acceptance is fully met, all required validations are `pass` or explicitly `waived` with rationale and evidence, no remaining `Fail` gates exist at the selected validation depth, and every `At Risk` item has an owner and target date recorded.
+Stop condition: stop only when acceptance is fully met, all required validations are `pass` or explicitly `waived` with rationale and evidence, and no remaining `Fail` gates exist at the selected validation depth.
 
 ## Precedence
 
 - This skill guides engineering decisions, checks, and evidence expectations.
 - Repository-local documents define canonical required commands, mandatory validations, and policy precedence.
 - If there is any conflict, follow repository-local required validation mappings and governance docs.
+- Where a repository's philosophy or rules speak to how its work is structured, stricter or looser than the default in `references/core-principles.md`, the repository's text governs; the default applies where it is silent and where there is none.
 - Where a repository's engineering philosophy or rules say otherwise on any of the process principles the harness states (the plan review's two questions, the reading of a discovered issue, what a report says it left out, did not verify, or could not check within reach, evidence artifacts left behind, and the weighing of a guard and the reason an addition carries), the repository's text is the legible authority and wins.

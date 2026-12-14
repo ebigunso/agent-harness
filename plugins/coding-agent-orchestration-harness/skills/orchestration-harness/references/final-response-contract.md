@@ -2,7 +2,7 @@
 
 Use this structure for user-facing closeout after harness work.
 
-Whatever the outcome, under a brief or not, the response says what was left out and why, what was not verified or could not be checked within reach (a surface changed with no consumer found included, per "Where no consumer is shown" in `engineering-quality-baselines/references/core-principles.md`; a limitation is said once, as principle 4 there states), and where the work scoped down, out loud rather than quietly building more to be safe; it does not describe what was done in a way that cannot be faulted. Where the repository's own text says otherwise, it wins (`engineering-quality-baselines` Precedence).
+Whatever the outcome, under a brief or not, the response says what was left out or built around, why, and what putting it right would take, and in a line what existing structure was put right in place (`references/lifecycle-gates.md`, Existing Structure in the Way), what was not verified or could not be checked within reach (a surface changed with no consumer found included, per "Where no consumer is shown" in `engineering-quality-baselines/references/core-principles.md`; a limitation is said once, as principle 4 there states), and where the work scoped down, out loud rather than quietly building more to be safe; it does not describe what was done in a way that cannot be faulted. Where the repository's own text says otherwise, it wins (`engineering-quality-baselines` Precedence).
 
 1. Outcome: `done` or `blocked`, per `SKILL.md` Validation Gate; `candidate ready` in place of `done` when a run under a brief is reported ready (below).
 2. Changed files/artifacts: only those from the completed work.
