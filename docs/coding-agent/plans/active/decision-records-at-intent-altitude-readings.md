@@ -802,6 +802,25 @@ The readings above stand, with these added:
 - The working tree of pull request 113 removed | covered | brief, 2026-12-14, his answer to the audit's question: "I figured there was nothing unsaved left there, so told to delete that as well."
 - The Scenarios preface cites the closing verdicts in the changes file, no particular one | extends | engineering philosophy, section 2: "A fact that may change carries the date it was seen."
 
+#### Comparison lines of that closing verdict, 2026-12-14, the follow-up, third
+
+Reading compared:
+- Item 1: agrees (covered against cited).
+- Items 2 and 3, read as one line: agrees (covered against cited). The reading rests both on the pass condition; my item 3 rests on core scenario 4.
+- Item 4: agrees (covered against cited). The reading rests on the pass condition; my grade rests on core scenario 1.
+- Item 5: agrees (extends against inferred), both on engineering philosophy section 2.
+- Item 6: diverges. Orchestrator: "internal mechanics | the notes are Counsel's document; committing them is the Orchestrator's", a side and no reading. Auditor: inferred, on engineering philosophy sections 5 and 7.
+- Item 9, read on one line with item 10 in the earlier reading: agrees (covered against cited). My grade rests on the standing approval as well as on the brief.
+- Item 10: agrees (covered against cited), both on his answer of 2026-12-14 in the brief. My grade also rests on the standing approval for acts that reach outside the repository.
+- Items 7, 8 and 11: unread.
+
+Findings compared: no finding is recorded for this small change, and no item line notes a departure from a means. The five recorded findings are of units of 2026-11-11, compared from their text in the readings file:
+- Task_1 of the raised plan: bears on the design though read as trivial.
+- Task_2 of the raised plan: agrees.
+- The goal-mode wave's finding: agrees.
+- BUNDLE-W1-F1: agrees.
+- The census's counts: agrees.
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
