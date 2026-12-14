@@ -101,7 +101,7 @@
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0146-*.md
 - depends_on: []
 - description: |
-  The note's section "Discussion, visibility and timing" and the P132 row of the last section. ADR-D-0124: withholding tied to the first read, distinct from closing the run. ADR-D-0127: the priority of required consent and acceptance (irreversible or outward-facing acts, acceptances) over option comparison at both handoffs, as ADR-D-0059 had it. ADR-D-0128: a notice required by another record stays outside the selection test ("and no others"). ADR-D-0132: the title promises what the body says (escalated at once), the file name kept so that pointers (ADR-D-0144:10 and others) stay valid; and at lines 28-30, 46 and 57, where the protections apply in a goal run, audited or not: the reading sealed until grades are fixed and the comparison both ways only where an audit runs (ADR-D-0082:23,38; ADR-D-0129:46 and ADR-D-0130:41 leave goal mode out), with no new audit implied for a run that has none; anything broader is reported as a possible change and not made. ADR-D-0133: whose experience counts, read as ADR-D-0132 reads it; if the record then decides a case differently from ADR-D-0054, report it as a possible change and do not make it. ADR-D-0128 (note row M42 → P128): apply the one-decision test as the brief reads it plainly (brief, answer of 2026-11-25) to keeping every extension in the records against the selection of what is shown, under each alternative the record weighs; report the result. Where the clause binds under every weighed alternative, write it as a record of its own, ADR-D-0146, and report it as a new split; where it turns on one weighed way against every one, which the owner left open (brief, answer of 2026-12-14), make no split and report it as raised.
+  The note's section "Discussion, visibility and timing" and the P132 row of the last section. ADR-D-0124: withholding tied to the first read, distinct from closing the run. ADR-D-0127: the priority of required consent and acceptance (irreversible or outward-facing acts, acceptances) over option comparison at both handoffs, as ADR-D-0059 had it. ADR-D-0128: a notice required by another record stays outside the selection test ("and no others"). ADR-D-0132: the title promises what the body says (escalated at once), the file name kept so that pointers (ADR-D-0144:10 and others) stay valid; and at lines 28-30, 46 and 57, where the protections apply in a goal run, audited or not: the reading sealed until grades are fixed and the comparison both ways only where an audit runs (ADR-D-0082:23,38; ADR-D-0129:46 and ADR-D-0130:41 leave goal mode out), with no new audit implied for a run that has none; anything broader is reported as a possible change and not made. ADR-D-0133: whose experience counts, read as ADR-D-0132 reads it; if the record then decides a case differently from ADR-D-0054, report it as a possible change and do not make it. ADR-D-0128 (note row M42 → P128): apply the one-decision test as the brief reads it plainly (brief, answer of 2026-11-25) to keeping complete, readable records of every judgement call and every extension with the statements supporting it (lines 23-25, 52-55) against the selection of what is shown, under each alternative the record weighs (lines 39-42); report the result. Where the clause binds under every weighed alternative, draft it as a record of its own under the provisional name ADR-D-0146 and report it as a new split; where it turns on one weighed way against every one, which the owner left open (brief, answer of 2026-12-14), make no split and report it as raised.
 - acceptance:
   - As Task_1's first and third bullets.
 - validation:
@@ -127,7 +127,7 @@
   - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/rule-suite-fast-path.md
 - depends_on: []
 - description: |
-  ADR-D-0119:38 (row M34 → P119/120): the rejected alternative's reason states the risk without the reversed nesting. ADR-D-0120: "only that person's own act ratifies anything" read within that person's remit, if the text leaves it open. ADR-D-0138:31,57: "reached between units" does not suppress a stop report or a required notice. ADR-D-0138 (note row M51 → P138): the one-decision test for the human-only scenario limit against reporting by unit, as Task_3 states for ADR-D-0128; a split, if made, is ADR-D-0147. ADR-I-0008:28: the compatibility condition stated for the runtimes sharing discovery. ADR-D-0143 (review thread on line 21): the plugin text opens the sidecar only for lifecycle work on the rules: a task not about the rules that edits a refresh-source path, CI, validation, build or agent-instruction files does not open it as a step of that task, and the refresh it calls for is lifecycle work of its own, kept as a trigger; in `bootstrap-lifecycle.md`:153-157, `rule-suite-fast-path.md` and `rule-suite-templates.md`:48-53. The ADR-D-0143 record itself is unchanged; the Orchestrator mirrors the template's wording into `docs/coding-agent/rules/index.md`:26-31.
+  ADR-D-0119:38 (row M34 → P119/120): the rejected alternative's reason states the risk without the reversed nesting. ADR-D-0120: "only that person's own act ratifies anything" read within that person's remit, if the text leaves it open. ADR-D-0138:31,57: "reached between units" does not suppress a stop report or a required notice. ADR-D-0138 (note row M51 → P138): the one-decision test for the human-only scenario limit, reporting by scenario kept with it (lines 28, 54, 68), against the run's decision and each alternative the record weighs (lines 39-42), as Task_3 states for ADR-D-0128; a split, if made, is drafted under the provisional name ADR-D-0147. ADR-I-0008:28: the compatibility condition stated for the runtimes sharing discovery. ADR-D-0143 (review thread on line 21): the plugin text opens the sidecar only for lifecycle work on the rules: a task not about the rules that edits a refresh-source path, CI, validation, build or agent-instruction files does not open it as a step of that task, and the refresh it calls for is lifecycle work of its own, kept as a trigger; in `bootstrap-lifecycle.md`:153-157, `rule-suite-fast-path.md` and `rule-suite-templates.md`:48-53. The ADR-D-0143 record itself is unchanged; the Orchestrator mirrors the template's wording into `docs/coding-agent/rules/index.md`:26-31.
 - acceptance:
   - As Task_1's first and third bullets; the plugin text change states only what ADR-D-0143 and ADR-D-0142 already decide.
 - validation:
@@ -140,9 +140,35 @@
     owner: reviewer
     detail: "As Task_1"
 
+### Task_5: Integration of any split
+- type: docs
+- owns:
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0128-*.md
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0136-*.md
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0138-*.md
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0139-*.md
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0146-*.md
+  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0147-*.md
+  - docs/coding-agent/plans/active/decision-records-at-intent-altitude-run.md
+- depends_on: [Task_1, Task_3, Task_4]
+- description: |
+  The Orchestrator's, after Wave 1, only if a split was made. Number the actual splits consecutively from ADR-D-0146; repair pointers and replacement claims to the split clause (ADR-D-0136:46,64 and ADR-D-0138:68 for retention; ADR-D-0139:38,55 for scenario reporting and the joint replacement of ADR-D-0051); update the set to be accepted by name in the run record and the pull request description. No split: nothing to do.
+- acceptance:
+  - Every pointer to a split clause resolves to its new record; the set named for acceptance matches the files.
+- validation:
+  - kind: command
+    required: true
+    owner: orchestrator
+    detail: "As Task_1, and every ADR filename a changed line cites resolves"
+  - kind: review
+    required: true
+    owner: reviewer
+    detail: "As Task_1"
+
 ## Task Waves (explicit parallel dispatch sets)
 
 - Wave 1 (parallel): [Task_1, Task_2, Task_3, Task_4]
+- Wave 2: [Task_5]
 
 ## Rollback / Safety
 - Edits to proposed records and three plugin references on an unmerged branch; reverting the commits undoes them. Nothing is accepted, retired or merged by this plan. The push goes under the standing approval for a reviewed change whose closing audit holds nothing; acceptance and merge wait for the owner.
