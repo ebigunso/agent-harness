@@ -2,9 +2,9 @@
 
 - dated: 2026-10-29
 
-The observation the harness ships for a workspace that has not yet observed a family itself. It says, at the provider level, which tendencies each observed family has shown and when they were observed. A tendency is what a family tends to do when left to itself, not what it can or cannot do.
+The observation the harness ships for a model whose record of options does not yet say what it is suited to. It says, at the provider level, which tendencies each observed family has shown and when they were observed. A tendency is what a family tends to do when left to itself, not what it can or cannot do.
 
-The reasons in `references/model-routing.md` resolve against this seed only for a family the workspace's record holds no observation of. A workspace's own dated observation of a family replaces this seed for that family. The record is re-observed and redated when a model changes, and this seed expires the same way: an entry is redated when it is observed again. A family not listed here is added when it has been observed.
+The reasons in `references/model-routing.md` resolve against this seed only for a model of which the record of options, in the person's part of the person's own scope (`references/persons-own-scope.md`), says nothing of what kinds of ask it is suited to. What that record says a model is suited to, and why, replaces this seed for that model. An entry here is redated when its family is observed again. A family not listed here is added when it has been observed.
 
 ## Anthropic, the Claude family (observed 2026-10-28)
 

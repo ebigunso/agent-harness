@@ -1722,6 +1722,29 @@ Also, in the same closeout:
 Evidence:
 - Pull request 109, merged 2026-11-20 at a52a3f3; the owner's note relayed by Counsel at 2026-11-20T07:13Z; pull request 112 and its review of 2026-11-20T07:21Z.
 
+## 2026-12-15 - A Rule-File Pull Request Pushed Commit By Commit Before Review; A Rebuild Filtered By File  [tags: git-workflow, review, gate-miss]
+
+Context:
+- The Orchestrator recording the owner's relayed choices in pull request 123, and resuming the run of `the-persons-own-scope-plan.md` on main without pull request 115; Counsel relaying; Claude Reviewers.
+
+Symptom:
+- Pull request 123 (rule files only) took seven commits over two days, each pushed as soon as Counsel relayed a choice of the owner's, and was offered for merge with no review. Counsel asked for the review; it found one major and five minors.
+- Rebuilding the person's own scope onto main without pull request 115, the Orchestrator left out the run's edit to 115's `settling-lessons.md` and re-homed nothing, so Task_4's acceptance (lessons about the machine or the person kept in their part) was lost. The review found it.
+
+Root cause:
+- Each relay felt like a one-line record of the owner's word, so the review the rule asks for before a push was not counted as owed; the same miss as pull request 112's above.
+- The rebuild filtered by file ("leave out 115's file") instead of by obligation (each task's acceptance met on the new base).
+
+Fix:
+- 123 was reviewed and fixed before its merge; the rebuild gained the edit in `improvement-loop` and was reviewed again.
+
+Prevention:
+- A rule-file change from a relayed choice is committed locally and pushed only after its review, however small; several relays in a row are reviewed together before the push.
+- When a run is rebuilt onto a new base, each task's acceptance is mapped to the new base's text before any edit is excluded.
+
+Evidence:
+- Pull request 123, merged 2026-12-15 at 32dad2f8 after review at 649f0dfe; `the-persons-own-scope-plan.md` Progress Log, 2026-12-15.
+
 ## Promotion drain note (2026-10-16)
 
 Removed from this log on 2026-10-16, each prevention line already held by a rule or a plugin skill:

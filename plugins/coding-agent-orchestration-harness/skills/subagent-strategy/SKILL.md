@@ -56,6 +56,9 @@ This skill standardizes how the Orchestrator uses subagents to:
 If the runtime launches subagents asynchronously or as background processes:
 - Read references/async-dispatch-lifecycle.md
 
+Whenever a session needs what the person it works for has said about themselves or their machine (which model each role runs on, what may be spent, how a session is started here, what this machine is known to do), and whenever it has learned such a fact:
+- Read references/persons-own-scope.md
+
 Where the relay a dispatch goes by is a peer channel:
 - Read references/seats.md
 

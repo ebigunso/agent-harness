@@ -19,7 +19,7 @@ The rule suite is considered installed only when:
 
 `_lifecycle.json` is the machine-oriented lifecycle sidecar and is read only for bootstrap, repair, schema migration, targeted refresh, source-drift diagnosis, or contradiction handling.
 
-`docs/coding-agent/rules/sessions.md` is optional and no part of the installed suite: the workspace's means to start, message, watch and end a session, stated as what to do and on what conditions, read only by a session that does one of these (Counsel and the Orchestrator), in the form `references/rule-suite-templates.md` gives. Set it only through `references/bootstrap-lifecycle.md` (Sessions Record), which also says where the evidence for it is kept.
+No rule file holds what is the person's or their machine's: that is kept in the person's own scope (`subagent-strategy/references/persons-own-scope.md`), and setup writes the person's record of models and the machine's record of sessions there as `references/bootstrap-lifecycle.md` (Models Record, Sessions Record) states.
 
 Required sections:
 
@@ -58,8 +58,6 @@ Repository Reference Documents may additionally hold one Counsel line, present o
 - `Counsel: <identity>; relays admitted (Standing Approvals).`
 
 `<identity>` is the one the entry names, `<repository>-counsel` by convention or as the owner names it. Setup writes it in the change that records the owner's acceptance in the entry (`references/bootstrap-lifecycle.md`, Counsel Relay Admission); the line records the admission, and the entry is what admits, however Counsel reaches the session.
-
-common.md also holds the Models And Peers In This Workspace section: the workspace's dated record of options (`subagent-strategy/references/model-routing.md`, The record of options), with its status, the options some role resolves to or falls back to, each with its model and the setting it runs at (its reasoning effort), each family's tendencies, what the environment runs on (which subscription plan or how large a pay-as-you-go budget), the budget allowance the owner states, and the option each role's reason resolves to, its setting named, with the dated capability finding it rests on and the one option it names for the case its own is unavailable, with that option's setting and finding, or that none is named, in the form `references/rule-suite-templates.md` gives. Set it only through `references/bootstrap-lifecycle.md` (Models Record), which holds it for the owner's confirmation.
 
 common.md may additionally include an optional Standing Approvals section (approvals given for all future runs), added or changed only as `orchestration-harness/references/value-level-operation.md` states, the entry admitting Counsel's relays included.
 

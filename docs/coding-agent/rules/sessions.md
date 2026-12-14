@@ -2,7 +2,7 @@
 
 How a session is started, messaged, watched and ended in this workspace. Only a session that does one of these reads it: Counsel and the Orchestrator. As of 2026-12-15. What was seen, how often, and what was not tried is kept with the evidence, in `docs/coding-agent/sessions-evidence.md`; an instruction here says what to do, not how well it is supported.
 
-- To start a session in a role for a dispatch, in any runtime Orca knows: `orca orchestration worker-start --agent <agent> --model <model> --effort <level>` with the work as its spec (the options are in `common.md`). Each start is a dispatch with its own id. Trial runs in Codex are not kept, as this workspace's own restriction.
+- To start a session in a role for a dispatch, in any runtime Orca knows: `orca orchestration worker-start --agent <agent> --model <model> --effort <level>` with the work as its spec (the options are in the person's own scope, `~/.coding-agent-harness/`). Each start is a dispatch with its own id. Trial runs in Codex are not kept, as this workspace's own restriction.
 - To give a session a further message:
   - One started through Orca: `orca orchestration send --to dispatch:<id>`, using its latest dispatch id. While it is open, the message is a follow-up in the same session; once it has been released, Orca reopens it with its context.
   - Any other session that works: over Orca's orchestration mail (`orca orchestration send`, `check`, `reply`), addressed to its Orca handle. The owner chose Orca on 2026-12-14; agmsg is no longer used for this.

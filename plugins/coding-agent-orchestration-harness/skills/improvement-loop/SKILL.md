@@ -33,6 +33,7 @@ Before ending the turn, append the lesson entry for each capture trigger in rule
   - a correction changed a durable default (workflow, validation, scope)
 - Low-signal corrections (tone, wording, a one-off format) are applied in the current task without a lessons entry.
 - If the lessons file does not exist, create it using the template in references/lessons-template.md.
+- A lesson about the machine or about the person (it holds for them in another repository of theirs, and is not true for everyone who clones this one) is recorded in that part of the person's own scope (`subagent-strategy/references/persons-own-scope.md`), not in `docs/coding-agent/lessons.md`, and the person is told in a line.
 
 3) Lesson entries must be actionable
 Each entry must contain:
@@ -55,7 +56,7 @@ For each lesson, decide whether to stage:
 - a residual-risk record when prevention is intentionally not added
 
 6) Session-start usage
-Before non-trivial work, skim recent or relevant entries in `docs/coding-agent/lessons.md` and apply them proactively.
+Before non-trivial work, skim recent or relevant entries in `docs/coding-agent/lessons.md`, and the lessons in both parts of the person's own scope, and apply them proactively.
 
 ---
 
