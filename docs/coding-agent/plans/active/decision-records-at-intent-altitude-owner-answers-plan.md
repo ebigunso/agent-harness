@@ -322,6 +322,8 @@
 
 - 2026-12-15: Re-review: the four close; one new, taken in by the Orchestrator: ADR-D-0145:45 restored to checking only that the action waits for permission, so that a plan approved without a brief that asked early is not failed; the timing checks at :23 and :43 stay for the ratification.
 
+- 2026-12-15: Integrated review closed with nothing open at 2f4cbce0. Closeout reading written. Closing audit dispatched, verbatim: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: closeout. Plan: <working tree>/docs/coding-agent/plans/active/decision-records-at-intent-altitude-owner-answers-plan.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md. Changes since: c30e5e40.`
+
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-12-15: The corrections plan's Task_6 is replaced by Task_1 here, on the owner's answer.
 - 2026-12-15: Plan review (GPT-6.3 Astra through Orca): six open, all taken in: the standing-approval interface at ADR-D-0136:26 given to Task_1 with Task_2; the plugin's delivery of a customer-only design finding (`value-level-operation.md`, `counsel/SKILL.md`) owned by Task_3, ADR-D-0097:26 flagged for Counsel; a Neon trade-off goes to Counsel; ADR-D-0133's reasons and revisit lines; the drafts pinned and `consulted` kept; Context and concrete acceptance checks. Re-review: three narrower points taken in (the support test kept as it is on audited sides; the four exclusions and the merge cases tested; Neon credited wherever consulted).
