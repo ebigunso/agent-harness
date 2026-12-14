@@ -709,6 +709,19 @@ Findings compared: Task_1 of the raised plan (no sentence that an internal chang
 - "An item the value audit holds for a decision above the run does not go ahead" kept in ADR-D-0134; "an action so stated does not count as an item held above the run" placed in ADR-D-0143 | extends | the same statements; the placement is the Orchestrator's reading of which decision each clause serves
 - ADR-D-0143's More Information says he chose it on 2026-12-14 and gives no reason of its own; pointers in ADR-D-0129 and ADR-D-0135 moved | covered | brief: "a sentence that a change the decision does not decide would make false is restated as its criterion or left out"
 
+#### Comparison lines of that closing verdict, 2026-12-14
+
+Reading compared:
+- Reading 1 (ADR-D-0143 takes the clause out of ADR-D-0134): agrees (covered / cited), my items 1 and 2.
+- Reading 2 (the other four joins left): agrees (covered / cited), item 7.
+- Reading 3 (ADR-D-0134 names ADR-D-0143's condition; ADR-D-0143 opens with the ratification): agrees (covered / cited), items 4 and 5.
+- Reading 4 (which record keeps "does not go ahead" and which keeps "does not count as an item held above the run"): diverges. Orchestrator: extends, as its own reading of which decision each clause serves. Auditor: cited under items 2 and 3, since both clauses are ADR-D-0065's own, the first is still in both records and the second sits inside the action's clause in ADR-D-0065.
+- Reading 5, first half (More Information says he chose it and gives no reason): diverges. Orchestrator: covered, on "a sentence that a change the decision does not decide would make false is restated as its criterion or left out". Auditor: inferred, item 8; that statement covers leaving a sentence out and does not cover adding the dated one.
+- Reading 5, second half (pointers moved): agrees (covered / cited), item 6.
+- Items 9, 10, 11, 12 and 13: unread.
+
+Findings compared: none found for this small change; the readings file records no finding for it, and no departure from a means is noted on an item line (the brief marks no statement as a means).
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
