@@ -10,7 +10,7 @@
 
 ## Definition of Done
 - Every finding the note makes on a proposed record (the P rows) has one disposition in the Decision Log: corrected (record and line), kept with the reason, or raised to Counsel as a possible change of decision.
-- Every open review thread on pull request 122 is answered on its merits: fixed, or the reason it stands recorded in the run record and the pull request description. No reply is posted on a thread and no thread is resolved on GitHub: no standing approval covers a message sent there, so that waits for the owner.
+- Every open review thread on pull request 122 is answered on its merits, fixed or standing for a stated reason; at the reviewed closeout, whether or not anything was split, the Orchestrator records each thread's fix or reason in the run record and the pull request description. No reply is posted on a thread and no thread is resolved on GitHub: no standing approval covers a message sent there, so that waits for the owner.
 - No proposed record's decision changes. Where a correction would decide a case differently from the old record it replaces, it is reported and not made.
 - The package validator and the smoke tests pass; `git diff --check` is clean; every record filename a changed line cites resolves.
 
@@ -67,7 +67,7 @@
   - kind: review
     required: true
     owner: reviewer
-    detail: "Each changed line against the note's finding, the old record and the brief; no decision changed beyond the two directed corrections"
+    detail: "Each changed line against the note's finding, the old record and the brief; no decision's outcome changes, and any difference is reported and not made"
 
 ### Task_2: Discoveries, overlap and the replan text
 - type: docs
