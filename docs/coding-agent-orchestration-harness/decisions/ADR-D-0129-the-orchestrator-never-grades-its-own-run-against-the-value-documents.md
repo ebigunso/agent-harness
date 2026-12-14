@@ -21,7 +21,7 @@ The person directing the work is to be free of checking each step of a run. A pl
 
 - In a plan-mode run governed by value documents, the judgement of how each item of a plan or a result stands against them is the value audit's and never the Orchestrator's.
 - The audit is made with fresh context each time, at points of the run that the workflow fixes and the Orchestrator does not choose.
-- Its evidence is the value documents that exist and the plan or result under review, each read by the auditor itself from where it is kept.
+- Its evidence is the value documents that exist and the plan or result under review, each read by the auditor itself from where it is kept. A grade may also be supported by an accepted standing approval, which is its giver's word and not the Orchestrator's (ADR-D-0131).
 - Nothing the Orchestrator says or wrote counts as evidence. Its plan and its changes are the thing under review, and no summary or account of the work reaches the auditor before its grades are fixed.
 - Unratified discussion notes are not evidence.
 - The audit grades the items on a side of the work that has a value document.
@@ -43,13 +43,13 @@ A verdict framed by the party it would hold up cannot be what lets that party go
 
 ## Decision Boundary
 
-Not covered: goal mode (ADR-D-0082 states the audit for a goal run); the Orchestrator's own reading of each item and its comparison with the grades (ADR-D-0130); standing approvals (ADR-D-0131); the grade names and their definitions, including which items require a decision above the run; what the product side is graded against, and how, where no product philosophy exists included (ADR-D-0122); the scope test and the verdict's shape; at which points of the run the audit is made; which role holds the audit, and that a dispatch to it carries locations only, with the dispatch wording (ADR-D-0050); what becomes of an item on a side with no value document, beyond its being reported as not audited; what else in a run waits when an item is held or a verdict is incomplete, which the run-side procedure decides; how a held item reaches the person directing the work or the product owner; whether a verdict can authorize a plan, which this record does not grant and the record on plan approval governs (ADR-D-0134).
+Not covered: goal mode (ADR-D-0082 states the audit for a goal run); the Orchestrator's own reading of each item and its comparison with the grades (ADR-D-0130); who may give a standing approval and when its entry counts (ADR-D-0131); the grade names and their definitions, including which items require a decision above the run; what the product side is graded against, and how, where no product philosophy exists included (ADR-D-0122); the scope test and the verdict's shape; at which points of the run the audit is made; which role holds the audit, and that a dispatch to it carries locations only, with the dispatch wording (ADR-D-0050); what becomes of an item on a side with no value document, beyond its being reported as not audited; what else in a run waits when an item is held or a verdict is incomplete, which the run-side procedure decides; how a held item reaches the person directing the work or the product owner; whether a verdict can authorize a plan, which this record does not grant and the record on plan approval governs (ADR-D-0134).
 
 ## Validation
 
 The decision is broken where:
 
-- the Orchestrator judged how an item of its own run stands against the value documents, or overruled, changed or worked around a grade;
+- how an item of the Orchestrator's own run stands against the value documents was set by the Orchestrator and not by the value audit, or the Orchestrator overruled, changed or worked around a grade;
 - a summary or account of the work by the Orchestrator reached the auditor before its grades were fixed, or a grade was supported by anything other than a value document or an accepted standing approval, a statement of the Orchestrator's and unratified discussion notes included;
 - an item whose grade requires a decision above the run went ahead without that decision;
 - an item went ahead on a verdict that left it without a grade for want of an input, or on a verdict that was missing or malformed.

@@ -28,7 +28,7 @@ An Orchestrator session prepares a non-trivial unit of work, such as a plan or t
 
 ## Why
 
-Approving every unit keeps the person directing the work auditing each plan for drift, so a brief that person ratified carries that person's authority to a unit once a judge the Orchestrator cannot frame has checked the unit against it. Every other source leaves the unit with none of that person's authority behind it: a waiver the Orchestrator records is written by the party it benefits and constrains nothing, a request describes a goal and not the unit it produces, and silence carries no authority. This is what the product philosophy's "What it must not be" asks: "Not its own judge. A builder's confidence in its own work is not evidence, and a longer list of rules does not make it so."
+Approving every unit keeps the person directing the work auditing each plan for drift, so a brief that person ratified carries that person's authority to a unit through the check of a judge the Orchestrator cannot frame, made against the brief on conditions a record states for that kind of unit. Every other source leaves the unit with none of that person's authority behind it: a waiver the Orchestrator records is written by the party it benefits and constrains nothing, a request describes a goal and not the unit it produces, and silence carries no authority. This is what the product philosophy's "What it must not be" asks: "Not its own judge. A builder's confidence in its own work is not evidence, and a longer list of rules does not make it so."
 
 ## Rejected Alternatives
 
@@ -50,7 +50,7 @@ The decision is broken where:
 
 - a non-trivial unit of work started on no authority, or on one other than the person directing the work's own explicit approval or waiver or that person's ratified brief carried to it by the value audit on conditions a record states for its kind;
 - a unit of a kind no record states conditions for started on the ratification;
-- work no ratified brief governs, a run audited against a philosophy alone included, started without that person's own approval or waiver;
+- non-trivial work no ratified brief governs, a run audited against a philosophy alone included, started without that person's own approval or waiver;
 - a verdict of the value audit was presented as that person's approval.
 
 ## Revisit When

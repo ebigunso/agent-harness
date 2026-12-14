@@ -25,10 +25,9 @@ Someone who hands over a design in a ratified brief wants to come back to it bui
 - Each unit of a run is authorized on its own, as its kind is: a plan as ADR-D-0134 and ADR-D-0136 state, a small change as ADR-D-0140 states. Being in a run authorizes no unit.
 - A unit of a run closes with its own checks and is not reported as ready for judgement; the run continues into its next unit without the person directing the work.
 - When the work the brief asks for is built, its last unit closed with nothing left to build, the result is reported as ready for that person's judgement, Counsel is told, and the run's reviewed branches are published where a standing approval covers that. The close of a unit is no such report.
-- A run's report as ready leads with behaviour, one scenario of the brief at a time, with how to observe each. A scenario only the person directing the work can judge is reported as ready for that person's judgement and never as met.
 - What a brief gives does not depend on how many units the work takes: a run of a single unit is a run.
 - A run keeps a run record beside its units: each scenario of the brief and each the run added, with the state the latest audit gave it, and each unit, those built for a change directed while the run is open included, with what its closing audit found. The run record holds only what audits stated.
-- Between units the person directing the work is reached only by what already reaches that person during a unit: an item the audit holds, a question the Orchestrator escalates, or Counsel's pause.
+- Between units the person directing the work is reached only by what already reaches that person during a unit: an item the audit holds, a question the Orchestrator escalates, Counsel's pause, or a report or notice another record requires.
 
 ## Why
 
@@ -43,7 +42,7 @@ Someone who hands over a design wants to come back to it built, not to a part of
 
 ## Decision Boundary
 
-Not covered: the conditions for authorizing a plan (ADR-D-0134, ADR-D-0136) and a small change (ADR-D-0140); what follows once the run is reported as ready, and when it closes (ADR-D-0139); what the report shows of the extensions the value audit let through and of the run's judgement calls (ADR-D-0128); how Counsel is told that the run is reported as ready and what the note carries, which the workflow text states; what a standing approval is and who may give one (ADR-D-0131); when a run stops without finishing because it has stopped getting closer, which the workflow text states; that what the Orchestrator writes for the audit to compare is kept apart from the plan or result under review and not opened by the auditor before its grades are fixed (ADR-D-0130), and where it is kept, which the workflow text states; design-level findings during a run (ADR-D-0132); the form of the run record; the form of the report and the rest of what it carries; goal mode itself; work with no brief.
+Not covered: the conditions for authorizing a plan (ADR-D-0134, ADR-D-0136) and a small change (ADR-D-0140); what follows once the run is reported as ready, and when it closes (ADR-D-0139); what the report shows of the extensions the value audit let through and of the run's judgement calls (ADR-D-0128); how Counsel is told that the run is reported as ready and what the note carries, which the workflow text states; what a standing approval is and who may give one (ADR-D-0131); when a run stops without finishing because it has stopped getting closer, which the workflow text states; that what the Orchestrator writes for the audit to compare is kept apart from the plan or result under review and not opened by the auditor before its grades are fixed (ADR-D-0130), and where it is kept, which the workflow text states; design-level findings during a run (ADR-D-0132); the form of the run record; how the report as ready presents the result, scenario by scenario, and what it says of a scenario only the person directing the work can judge (ADR-D-0147); the form of the report and the rest of what it carries; goal mode itself; work with no brief.
 
 ## Validation
 
@@ -51,10 +50,9 @@ The decision is broken where:
 
 - a run's result was reported as ready while a unit of the run had not closed, or a unit was reported as ready for judgement on its own close;
 - a run's result was reported as ready while work the brief asks for remained to build, though every unit of the run had closed, or without Counsel being told;
-- a run's report as ready does not lead with behaviour, does not name each scenario of the brief with its state and how to observe it, or reports as met a scenario only the person directing the work can judge;
 - a unit of a run started on another unit's authorization or on its place in the run, without the authorization its own kind requires;
 - a goal-mode run was taken as a unit of a run;
-- the person directing the work was reached between units by something other than an item the audit holds, a question the Orchestrator escalates, or Counsel's pause;
+- the person directing the work was reached between units by something other than an item the audit holds, a question the Orchestrator escalates, Counsel's pause, or a report or notice another record requires;
 - the run record holds something no audit stated, or lacks a scenario's audited state or a unit's closing audit.
 
 ## Revisit When
@@ -65,4 +63,4 @@ The decision is broken where:
 
 ## More Information
 
-With ADR-D-0139, replaces ADR-D-0051 in full; the decision carried here is the same. Carried here from it: what a brief governs, the kinds of unit and their order, the per-unit authorization, the unit's close without a report, when the result is reported as ready, Counsel told and its branches published, how the report presents the result, the run of a single unit, the run record, and what reaches the person directing the work between units. Source of intent: `docs/coding-agent/briefs/completed/design-led-long-runs-brief.md`, "The run" and "Closeout", which states one thing as a means that this record fixes as a rule: that a scenario only the person directing the work can judge ends as ready for that person's judgement; `docs/coding-agent/briefs/completed/small-change-from-his-word-brief.md`, "A small change and the run". Related: ADR-D-0134 and ADR-D-0136 (authorization), ADR-D-0140 (a small change), ADR-D-0128 (what a run records of what it decided without the person directing the work, and what that person is shown of it), ADR-D-0123 (Counsel's pause).
+With ADR-D-0139 and ADR-D-0147, replaces ADR-D-0051 in full; the decision carried here is the same. Carried here from it: what a brief governs, the kinds of unit and their order, the per-unit authorization, the unit's close without a report, when the result is reported as ready, Counsel told and its branches published, the run of a single unit, the run record, and what reaches the person directing the work between units. Source of intent: `docs/coding-agent/briefs/completed/design-led-long-runs-brief.md`, "The run"; `docs/coding-agent/briefs/completed/small-change-from-his-word-brief.md`, "A small change and the run". Related: ADR-D-0134 and ADR-D-0136 (authorization), ADR-D-0140 (a small change), ADR-D-0146 (what a run records of what it decided without the person directing the work), ADR-D-0128 (what that person is shown of it), ADR-D-0123 (Counsel's pause).

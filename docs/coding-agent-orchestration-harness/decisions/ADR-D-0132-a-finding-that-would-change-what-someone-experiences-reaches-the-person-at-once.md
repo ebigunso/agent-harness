@@ -9,7 +9,7 @@ supersedes: ["ADR-D-0053-a-design-level-finding-is-escalated-by-the-orchestrator
 superseded_by: null
 ---
 
-# ADR-D-0132: A finding that would change what someone experiences reaches the person directing the work at once, whatever acting on it would cost, with only the part it concerns held
+# ADR-D-0132: A finding that would change what someone experiences is escalated at once as a question for the person directing the work, whatever acting on it would cost, with only the part it concerns held
 
 ## Context and Problem Statement
 
@@ -25,7 +25,7 @@ Someone who handed over a design wants to hear of a better one while there is st
 - While that person decides, the Orchestrator holds the part of the work the finding concerns, and only that part: work the finding does not concern goes on.
 - A finding read as trivial is not escalated as a question about the design, however cheap acting on it would be; it stays in the run's records.
 - A finding's reading decides that and nothing else. Whatever else carries a matter is unchanged by it: a judgement call or an extension that bears on direction is marked by the audit and shown to that person as ADR-D-0128 states, and what the audit reports to Counsel during a run is reported as ADR-D-0124 states, whatever reading the finding has.
-- The Orchestrator's reading does not stand unchecked. The value audit compares the reading of every recorded finding, in both directions, the next time it judges the run after the finding is recorded, and only after its own grades are fixed.
+- Where a value audit judges the run, a goal run's included, the Orchestrator's reading does not stand unchecked. The value audit compares the reading of every recorded finding, in both directions, the next time it judges the run after the finding is recorded, and only after its own grades are fixed.
   - It names each finding read as trivial that it judges to bear on the design. The Orchestrator escalates each of those in the same way and holds its part.
   - It names each finding read as bearing on the design that it judges trivial, so that a trivial finding is kept from the person directing the work by more than the Orchestrator's own reading. The Orchestrator releases the part held for such a finding and withdraws its question, unless that person has already answered, in which case the answer stands. A finding so named whose question has not yet been sent is not sent.
 
@@ -43,7 +43,7 @@ The product philosophy's "What goes wrong, in order" has "If a question would pr
 
 ## Decision Boundary
 
-Not covered: that a departure from a way of doing something written in a brief is a finding, read by this record's test, and how the item that departs is judged (ADR-D-0133); what the audit grades and how, and that what the Orchestrator writes for comparison is not opened before the grades are fixed (ADR-D-0129, ADR-D-0130); what Counsel hears from the audit during a run, which is nothing about findings (ADR-D-0124); what is shown of a run's extensions and judgement calls when the work is reported to that person as ready for their judgement (ADR-D-0128); Counsel's pause (ADR-D-0123); how a question travels to the person directing the work and what counts as the answer (ADR-D-0112); what the Orchestrator does with a discovery inside authorized work that is not a finding about the design (ADR-D-0144), and what a Worker may act on alone (ADR-D-0118); how far the part a finding concerns extends in a given run, a goal loop included; the words by which a reading is written; where findings and readings are kept and in what form, at which points of a run the value audit judges it, and so which of its judgements is the next after a finding is recorded, and the route by which a question is sent and withdrawn, all of which the plugin's text states.
+Not covered: that a departure from a way of doing something written in a brief is a finding, read by this record's test, and how the item that departs is judged (ADR-D-0133); which runs the value audit judges and over what (ADR-D-0129 for a plan-mode run, ADR-D-0082 for a goal run), what it grades and how (ADR-D-0129), and, in a plan-mode run, that what the Orchestrator writes for comparison is not opened before the grades are fixed (ADR-D-0130); what Counsel hears from the audit during a run, which is nothing about findings (ADR-D-0124); what is shown of a run's extensions and judgement calls when the work is reported to that person as ready for their judgement (ADR-D-0128); Counsel's pause (ADR-D-0123); how a question travels to the person directing the work and what counts as the answer (ADR-D-0112); what the Orchestrator does with a discovery inside authorized work that is not a finding about the design (ADR-D-0144), and what a Worker may act on alone (ADR-D-0118); how far the part a finding concerns extends in a given run, a goal loop included; the words by which a reading is written; where findings and readings are kept and in what form, at which points of a run the value audit judges it, and so which of its judgements is the next after a finding is recorded, and the route by which a question is sent and withdrawn, all of which the plugin's text states.
 
 ## Validation
 
@@ -54,7 +54,7 @@ The decision is broken where:
 - a finding was raised, or withheld, on the ground of what acting on it would cost;
 - more of a run was held for a finding than the part it concerns;
 - a finding read as trivial was put to that person as a question about the design with no judgement of the audit behind it;
-- a reading of a finding was compared by nobody, was compared in one direction only, or was before the audit while its grades were still open;
+- in a run a value audit judges, a reading of a finding was compared by nobody, was compared in one direction only, or was before the audit while its grades were still open;
 - a finding the audit judged to bear on the design was not escalated, or a part stayed held for a finding the audit named trivial and that person had not answered;
 - an answer that person had already given was set aside because the audit later named the finding trivial.
 

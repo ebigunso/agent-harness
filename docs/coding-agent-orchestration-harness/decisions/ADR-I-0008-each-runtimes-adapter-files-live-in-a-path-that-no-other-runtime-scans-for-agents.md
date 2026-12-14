@@ -25,7 +25,7 @@ Duplicate or malformed agent registrations surface only when a user opens that r
 
 ## Rejected Alternatives
 
-- One agent directory for every runtime: reopen if Copilot, Claude Code and Codex all adopt one agent format with compatible frontmatter.
+- One agent directory for every runtime: reopen if every runtime that would discover agents in that directory adopts one agent format with compatible frontmatter.
 
 ## Decision Boundary
 

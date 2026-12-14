@@ -35,7 +35,7 @@ A change the person directing the work directs on judging the whole corrects the
 
 ## Decision Boundary
 
-Not covered: what a run is, its units, when its result is reported as ready once its units are done, and in what terms (ADR-D-0138); the conditions for authorizing each kind of unit (ADR-D-0134, ADR-D-0136, ADR-D-0140); how the word of the person directing the work reaches the Orchestrator session (ADR-D-0112); merge authorization; a change directed against a brief whose run is accepted and not yet merged; which brief governs the run a small change starts once the run it was stated against is accepted and merged, which the workflow text states; the form in which a change is kept in the run record; goal mode; work with no brief.
+Not covered: what a run is, its units, when its result is reported as ready once its units are done (ADR-D-0138), and in what terms (ADR-D-0147); the conditions for authorizing each kind of unit (ADR-D-0134, ADR-D-0136, ADR-D-0140); how the word of the person directing the work reaches the Orchestrator session (ADR-D-0112); merge authorization; a change directed against a brief whose run is accepted and not yet merged; which brief governs the run a small change starts once the run it was stated against is accepted and merged, which the workflow text states; the form in which a change is kept in the run record; goal mode; work with no brief.
 
 ## Validation
 
@@ -52,4 +52,4 @@ The decision is broken where:
 
 ## More Information
 
-With ADR-D-0138, replaces ADR-D-0051 in full; the decision carried here is the same. Carried here from it: that a run reported as ready stays open, that a change directed against its brief while it is open is work of the run, that the run closes once on the acceptance of the person directing the work, and that a small change stated against a brief whose run is accepted and merged starts a run of its own. Source of intent: `docs/coding-agent/briefs/completed/small-change-from-his-word-brief.md`, "A small change and the run". Related: ADR-D-0112 (the word of the person directing the work), ADR-D-0096 (two briefs that cannot both hold).
+With ADR-D-0138 and ADR-D-0147, replaces ADR-D-0051 in full; the decision carried here is the same. Carried here from it: that a run reported as ready stays open, that a change directed against its brief while it is open is work of the run, that the run closes once on the acceptance of the person directing the work, and that a small change stated against a brief whose run is accepted and merged starts a run of its own. Source of intent: `docs/coding-agent/briefs/completed/small-change-from-his-word-brief.md`, "A small change and the run". Related: ADR-D-0112 (the word of the person directing the work), ADR-D-0096 (two briefs that cannot both hold).

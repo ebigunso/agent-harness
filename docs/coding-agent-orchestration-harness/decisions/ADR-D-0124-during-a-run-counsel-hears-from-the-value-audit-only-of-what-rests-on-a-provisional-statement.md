@@ -19,7 +19,7 @@ Counsel may pause part of a run where continuing without that person's decision 
 
 ## Decision
 
-- During a run Counsel hears from the value audit of one thing only: an item the audit lets through, graded as covered or as a cheap-to-undo extension, that rests on a statement marked provisional. Nothing else of a verdict reaches Counsel before closeout.
+- During a run, and before its first read of the result, Counsel hears from the value audit of one thing only: an item the audit lets through, graded as covered or as a cheap-to-undo extension, that rests on a statement marked provisional. Nothing else of a verdict reaches Counsel before that read.
 - In a run under a brief each such item reaches Counsel at once, as the audit stated it and with nothing of the Orchestrator's added, and once for as long as it is unchanged. The Orchestrator session neither selects among such items nor judges one too small to send: the finding is the audit's.
 - A report is neither a stop nor a grade. It adds no gate and removes none: the work proceeds as the audit's verdict leaves it, and an item free to go ahead stops only where Counsel pauses it (ADR-D-0123).
 - A report goes to Counsel and not to the person directing the work. It reaches that person during the run only if Counsel raises it. What the audit marks for that person's eyes is shown when the work is reported as ready, as ADR-D-0128 states, and a report is a limited exception to that.
@@ -44,7 +44,7 @@ Not covered: whether a brief carries a list of things to watch for (ADR-D-0125);
 The decision is broken where:
 
 - an item the audit let go ahead on a statement marked provisional did not reach Counsel during the run, reached it late, or reached it with an account of the Orchestrator's added;
-- anything else of a verdict reached Counsel before closeout;
+- anything else of a verdict reached Counsel before its first read of the result;
 - an Orchestrator session chose which such items to send;
 - a report was treated as a stop or as a grade: work free to go ahead waited on a report that Counsel had not answered with a pause, or a held item went ahead because it had been reported;
 - Counsel had anything of what the value audit marks, apart from what reached it during the run, before its first read of the result was formed.

@@ -19,9 +19,9 @@ Counsel's advice on direction goes to the person directing the work (ADR-D-0103)
 
 ## Decision
 
-- What continuing without that person's decision would cost decides what Counsel does with a matter it raises, and whether the matter stops work.
+- What continuing without that person's decision would cost decides what Counsel does with a matter it raises, and whether the matter stops work; where more than one of the cases below fits a matter, the costliest decides.
 - Where what would be done meanwhile is easily undone and nothing builds on it, Counsel raises the matter at that person's next contact, and the work continues.
-- Where continuing would cost some rework if that person decides otherwise, Counsel raises the matter with that person at once and tells the Orchestrator session only that a question on that matter is with that person. The work continues.
+- Where continuing would cost some rework beyond an easy undo if that person decides otherwise, Counsel raises the matter with that person at once and tells the Orchestrator session only that a question on that matter is with that person. The work continues.
 - Continuing is severe where what would be done meanwhile cannot be undone, reaches outside the work, or builds further on a direction Counsel believes conflicts with what that person has said. There Counsel raises the matter with that person at once and pauses the part of the work the matter concerns.
 - A pause is narrow. It stops only the part the matter concerns, it carries the reason continuing would be severe, and it says nothing of what is to be done instead. It is never stretched to further work: stopping more takes a new pause with a reason of its own.
 - The Orchestrator session holds the paused part and does not judge whether the pause is warranted. What else in the run depends on that part is the Orchestrator's to determine, and the rest of the run goes on.
@@ -51,8 +51,8 @@ Not covered: when that person is told of anything else that needs them (ADR-D-01
 The decision is broken where:
 
 - work was paused on Counsel's word where continuing would not have been severe, or a matter short of severe held work up;
-- a matter that would cost some rework if that person decides otherwise was not raised with that person at once, or the Orchestrator session was not told that a question on that matter is with that person, or was told more than that;
-- a matter easily undone, with nothing building on it, stopped work or was not raised at that person's next contact;
+- a matter short of severe that would cost some rework beyond an easy undo if that person decides otherwise was not raised with that person at once, or the Orchestrator session was not told that a question on that matter is with that person, or was told more than that;
+- a matter easily undone, with nothing building on it and no costlier case fitting it, stopped work or was not raised at that person's next contact;
 - a pause stopped more than the part its matter concerns, came without its reason, said what to do instead, or was stretched to further work;
 - an Orchestrator session went on with a paused part before that person answered or Counsel withdrew the pause, or weighed whether to honour it;
 - a pause was in force, or was withdrawn, without that person having been told;

@@ -45,10 +45,10 @@ Read these files by role:
 
 Do not read `_lifecycle.json` during normal work.
 
-Use `_lifecycle.json` only when:
+Use `_lifecycle.json` only for lifecycle work on the rules, never as a step of a task that is not about the rules. Lifecycle work is called for when:
 - required rule files are missing or suite IDs do not match;
 - schema migration or rule-suite repair is needed;
-- the task changes CI, validation, build, agent-instruction, or rule-source files;
+- a task has changed CI, validation, build, agent-instruction, or rule-source files; the refresh this calls for is work of its own;
 - repository facts contradict the rules;
 - targeted rule refresh is needed.
 ```

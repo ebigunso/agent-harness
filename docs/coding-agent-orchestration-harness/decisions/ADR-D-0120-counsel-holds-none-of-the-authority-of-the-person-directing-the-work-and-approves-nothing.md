@@ -20,7 +20,7 @@ What is ratified or approved in a piece of work is to be the decision of the per
 
 ## Decision
 
-- Counsel holds none of the authority of the person directing the work. It drafts and restates, and only that person's own act ratifies anything.
+- Counsel holds none of the authority of the person directing the work. It drafts and restates, and only that person's own act ratifies what is that person's to ratify.
 - Counsel approves nothing, a plan, a decision record and a merge included.
 
 ## Why

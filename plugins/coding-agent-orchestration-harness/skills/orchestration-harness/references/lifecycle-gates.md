@@ -72,7 +72,7 @@ Where something that already exists keeps new work from having the qualities of 
 
 - Putting it right stays inside the work: within the task as given, since good structure in the new parts is part of every task. It is put right in place, and the person directing the work is told in a line.
 - Putting it right would reach beyond the work: a matter for later. The work is built around it, and the person is told what was left and what putting it right would take.
-- What was asked cannot be done without putting it right, and that reaches beyond the work: a change to the design, and a contract-shape one, paused for as step 3 states. The person is asked, and the rest of the work goes on meanwhile.
+- What was asked cannot be done without putting it right, and that reaches beyond the work: a change to the design, and a contract-shape one. Where step 3 pauses for it, the person is asked, and what depends on it waits while work that does not goes on; where step 3 does not, the next report tells the person in a line, as step 3 states. Either way it goes back through step 4.
 
 A Worker that meets something whose remedy reaches beyond the work it was given hands it to the Orchestrator when it meets it: what it found, and what putting it right would take (`subagent-report-contract`, Design alerts). It does not put it right first and refer it afterwards; the Orchestrator reads it as above.
 

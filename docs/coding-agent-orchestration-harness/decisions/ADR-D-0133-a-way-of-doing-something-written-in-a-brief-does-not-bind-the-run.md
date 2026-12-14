@@ -24,7 +24,7 @@ A brief states what the work must give and why, and leaves how to those doing th
 - A means does not bind. The run builds from it and may better it.
 - An item that follows a means is supported by it, as by any statement.
 - An item that departs from a means is judged on what the means serves, the thing the work must give. The departure is by itself no ground for holding the item: it does not put the item against the brief, and it does not leave the item without support.
-- A departure from a means is recorded as a finding and read by the test for every finding (ADR-D-0132). One that changes what the person directing the work would experience is escalated with the part it concerns held, as that record states, and reaches that person as a question about the better way, not as a breach. One that changes nothing that person would experience is not raised: the audit grades the item against what the means was for, and that is the end of it.
+- A departure from a means is recorded as a finding and read by the test for every finding (ADR-D-0132). One that would change what someone experiences from the feature is escalated with the part it concerns held, as that record states, and reaches the person directing the work as a question about the better way, not as a breach. One that would change nothing anyone experiences is not raised: the audit grades the item against what the means was for, and that is the end of it.
 - A statement with no kind binds, so a brief written without kinds is read with every statement binding.
 - The kind is ratified with the statement. Nobody but the person directing the work makes something the work must give, or a constraint, into a means.
 
@@ -52,8 +52,8 @@ The decision is broken where:
 - an item that departed from a means was let through without being judged on what the means serves;
 - something the work must give, or a constraint, was treated by a run or by an audit as open to bettering, or a statement with no kind was read as a means;
 - a means was treated by a plan or by an audit as binding;
-- a departure from a means that changed what the person directing the work would experience did not reach that person, or reached that person as a breach to approve;
-- a departure that changed nothing that person would experience was brought to that person as a decision;
+- a departure from a means that would change what someone experiences from the feature did not reach the person directing the work, or reached that person as a breach to approve;
+- a departure that would change nothing anyone experiences was brought to that person as a decision;
 - a statement ratified as something the work must give, or as a constraint, became a means without that person's word.
 
 ## Revisit When

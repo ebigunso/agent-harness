@@ -34,13 +34,14 @@ The product philosophy's "Who it is for" has a choice between things the person 
 
 ## Decision Boundary
 
-Not covered: the acts the person directing the work reserved, which reach that person whatever the test shows; the level a question from a run must reach to be brought to that person at all; what Counsel does with a question an Orchestrator session sent it whose options read the same, where the call is that session's own and Counsel gives no answer on the matter (ADR-D-0097); the form in which an experience is told (ADR-D-0126); what that person is shown to ratify a brief (ADR-D-0060); the kind of a statement in a brief and who may change it (ADR-D-0133); how many matters are put to that person at a time (ADR-D-0106); how a brief marks whose a statement is; how a question is worded.
+Not covered: the acts the person directing the work reserved (irreversible or outward-facing ones, and acceptances), which reach that person whatever the test shows, where Counsel would put the question and where an Orchestrator session would send it (ADR-D-0097); the level a question from a run must reach to be brought to that person at all; what Counsel does with a question an Orchestrator session sent it whose options read the same, where the call is that session's own and Counsel gives no answer on the matter (ADR-D-0097); the form in which an experience is told (ADR-D-0126); what that person is shown to ratify a brief (ADR-D-0060); the kind of a statement in a brief and who may change it (ADR-D-0133); how many matters are put to that person at a time (ADR-D-0106); how a brief marks whose a statement is; how a question is worded.
 
 ## Validation
 
 The decision is broken where:
 
-- a question reached the person directing the work without having been written as what a person would experience under each option, or its options, so written, read the same;
+- a question reached the person directing the work without having been written as what a person would experience under each option, or its options, so written, read the same and it was not one of the acts that person reserved;
+- an act that person reserved did not reach that person because its options read the same;
 - a choice whose options read differently was settled without that person;
 - a choice Counsel decided while drafting a brief stands in the brief with nothing to tell it from what that person said;
 - a statement Counsel so decided, in a ratified brief, was refused the support that a statement ratified with the brief has.

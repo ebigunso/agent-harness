@@ -30,7 +30,7 @@ What is built is to be what a gate admitted, and the work is to go on when somet
 - That reading is of the implementation design. A finding that bears on the design in ADR-D-0132's sense, because acting on it would change what someone experiences from the feature, is still escalated at once as a value question with the part it concerns held, as ADR-D-0132 states.
 - Material discoveries are written into the plan record and surfaced at the next report or integration point.
 - Within work already authorized, a discovery that calls for an irreversible or outward-facing action always needs the confirmation of the person directing the work, and so does, without a brief, one that is a change to the design.
-- For a discovery that changes the shape of something other work could rely on, the run makes the change and tells that person in a line, where what it can read settles that nothing relies on it. That person is asked only where that is not settled, which includes where something is found to rely on it; the same holds of whether a consumer exists (ADR-D-0072). Only that confirmation falls away: a change that revises or extends the plan still goes back through the gate above.
+- For a discovery that changes the shape of something other work could rely on, the run makes the change and tells that person in a line, where what it can read settles that nothing relies on it. That person is asked only where that is not settled: about the change, where something is found to rely on it, and whether a consumer exists only where what the run can read does not settle it (ADR-D-0072). Only that confirmation falls away: a change that revises or extends the plan still goes back through the gate above.
 - The initial authorization of a plan and every other consent gate stay governed by their own records (ADR-D-0134, ADR-D-0136).
 
 ## Why
@@ -53,7 +53,7 @@ Not covered: what a Worker decides and does inside its own work, and that what r
 
 The decision is broken where:
 
-- something found during authorized work, by whoever found it, was absorbed into the current change as if it had been part of the task, or went ahead without having been read as within the task, a change to the design or a matter for later;
+- something found during authorized work, by whoever found it, that was not within the task as given was absorbed into the current change as if it had been; or something found went ahead without having been read as within the task, a change to the design or a matter for later, other than what is inside a Worker's work and can be undone, which the Worker decides, does and reports (ADR-D-0118);
 - a dispatched agent's report did not say what it found and what it did inside its own work, or what reached beyond that work was not referred when met;
 - any of a revision or extension of a plan was built before the plan review of it had closed with nothing open, or before, under a brief, the value audit of the plan as it then stood had let it through, or, without one, the person directing the work had approved it or waived its approval;
 - a finding that bears on the design in ADR-D-0132's sense was handled as a matter of the implementation design alone;

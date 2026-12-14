@@ -35,7 +35,7 @@ A person recognises what is wrong in an experience, and what it should be instea
 ## Rejected Alternatives
 
 - Value discussion as a phase or mode of the Orchestrator session: rejected outright; the session the person directing the work talks with then works at the level of plans, and that person is back to auditing them.
-- Counsel dispatching the Orchestrator as a subagent, so that a single session is opened: rejected outright; no runtime the harness supports requires nested subagents, and a nested Orchestrator would put the session that holds the authority inside the one that does the work, so the Orchestrator session stays flat.
+- Counsel dispatching the Orchestrator as a subagent, so that a single session is opened: rejected outright; no runtime the harness supports requires nested subagents, and a nested Orchestrator would put the session that does the work inside the one that holds the discussion, drawing the discussion into how the work is done, so the Orchestrator session stays flat.
 - No Counsel where the person directing the work is not the product owner, that person talking to the Orchestrator session directly instead: it lost because delegation should be as wide as possible to free the attention of the person directing the work, and talking to the Orchestrator session directly returns that person to the level of plans; reopen if Counsel, serving a person who is not the product owner, is found deciding product-level questions in the session instead of sending them to the product owner.
 
 ## Decision Boundary
