@@ -701,6 +701,14 @@ Reading compared: 1 agrees (covered / cited). 2 agrees (extends / inferred). 3 a
 
 Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; since built on his answer. Task_2 of the raised plan (four more places where the checker fails on prose): agrees. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees. BUNDLE-W1-F1 (two decisions joined in one record): agrees. The census's counts not surviving his test: agrees. No finding is recorded for these two small changes; the changes file logs two that reviews found and the run fixed (ADR-D-0120's left-out case, ADR-D-0142's dropped clause). Departures from a means: none; the brief marks no statement as a means.
 
+### ADR-D-0134's clause on an irreversible or outward-facing action stands as ADR-D-0143 (small change), closeout
+
+- ADR-D-0143 takes ADR-D-0065's clause on an irreversible or outward-facing action no standing approval covers, its rejected alternative, Validation and Revisit lines, out of ADR-D-0134 | covered | brief: "The clause of ADR-D-0134 that an irreversible or outward-facing action which no standing approval covers waits for whoever holds the authority for it has a record of its own." (told 2026-12-14: "Go with B on the joins.")
+- The other four joins left as they were | covered | brief: "The other four joins stay: in ADR-D-0122, ADR-D-0139, ADR-D-0140 and ADR-I-0009."
+- ADR-D-0134 names ADR-D-0143's condition among its own, so that a changed unit sent back to its conditions still meets it; ADR-D-0143 opens with the ratification | covered | brief: "The decisions themselves do not change."
+- "An item the value audit holds for a decision above the run does not go ahead" kept in ADR-D-0134; "an action so stated does not count as an item held above the run" placed in ADR-D-0143 | extends | the same statements; the placement is the Orchestrator's reading of which decision each clause serves
+- ADR-D-0143's More Information says he chose it on 2026-12-14 and gives no reason of its own; pointers in ADR-D-0129 and ADR-D-0135 moved | covered | brief: "a sentence that a change the decision does not decide would make false is restated as its criterion or left out"
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
