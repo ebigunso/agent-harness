@@ -54,6 +54,7 @@ Not covered: what a Worker decides and does inside its own work, and that what r
 The decision is broken where:
 
 - something found during authorized work, by whoever found it, was absorbed into the current change as if it had been part of the task, or went ahead without having been read as within the task, a change to the design or a matter for later;
+- a dispatched agent's report did not say what it found and what it did inside its own work, or what reached beyond that work was not referred when met;
 - any of a revision or extension of a plan was built before the plan review of it had closed with nothing open, or before, under a brief, the value audit of the plan as it then stood had let it through, or, without one, the person directing the work had approved it or waived its approval;
 - a finding that bears on the design in ADR-D-0132's sense was handled as a matter of the implementation design alone;
 - a material discovery is absent from the plan record, or was not surfaced at the next report or integration point;
