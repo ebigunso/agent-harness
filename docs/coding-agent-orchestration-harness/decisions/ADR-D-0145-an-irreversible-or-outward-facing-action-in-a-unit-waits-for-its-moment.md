@@ -16,11 +16,11 @@ depends_on: ["ADR-D-0134-non-trivial-work-is-authorized-only-by-the-person-direc
 
 Terms used here: the person directing the work is the one who says what the work should do and how the project should look, and judges what is built from its behaviour. A unit here is a plan, or the envelope of a goal-mode run together with its goal condition.
 
-The person directing the work ratifies a brief so as not to read each plan, and under it a unit starts without that person reading it only when the value audit holds none of its items for a decision above the run (ADR-D-0136). An action that cannot be undone or that reaches outside the work, a publish or a merge say, is to be taken on the decision of whoever holds the authority for it; a standing approval in effect is that decision given once beforehand by the one entitled to give it (ADR-D-0131). Neither plain way serves both: kept from starting until that person had read it, every plan with such an action in it would be one that person must read; authorized like any other item, the action would go ahead with the unit and not on that decision. The fork is whether a unit containing such an action can start on the ratification, and what becomes of the action.
+The person directing the work ratifies a brief so as not to read each plan, and under it a unit starts without that person reading it only when the value audit holds none of its items for a decision above the run beyond permission for an action stated as this record asks (ADR-D-0136). An action that cannot be undone or that reaches outside the work, a publish or a merge say, is to be taken on the decision of whoever holds the authority for it; a standing approval in effect is that decision given once beforehand by the one entitled to give it (ADR-D-0131). Neither plain way serves both: kept from starting until that person had read it, every plan with such an action in it would be one that person must read; authorized like any other item, the action would go ahead with the unit and not on that decision. The fork is whether a unit containing such an action can start on the ratification, and what becomes of the action.
 
 ## Decision
 
-- The ratification authorizes a unit containing an irreversible or outward-facing action that no standing approval in effect covers (ADR-D-0131) only when the unit states that the action waits for permission from whoever holds the authority for it and is not taken before.
+- The ratification authorizes a unit containing an irreversible or outward-facing action that no standing approval in effect covers (ADR-D-0131) only when the unit states that the action waits for permission from whoever holds the authority for it: the unit asks for that permission when the action is ready to be taken, not earlier, and does not take the action until it is given.
 - So stated, the action is held for that permission, and that hold alone does not keep the unit from starting: the statement settles when permission is asked for, and nothing else. The work toward the action is judged, and any other reason to hold it, such as a conflict between statements that bear on it, counts against the unit, as for any item (ADR-D-0136); work that relies on the answer to such a hold waits for it, and the Orchestrator arranges the rest.
 - The action waits for that permission in every case, its unit authorized or not.
 
@@ -40,9 +40,9 @@ Not covered: what a standing approval is, who may give one and when its entry co
 
 The decision is broken where:
 
-- a unit containing an irreversible or outward-facing action that no standing approval in effect covered was authorized by the ratification without stating that the action waits for permission from whoever holds the authority for it;
+- a unit containing an irreversible or outward-facing action that no standing approval in effect covered was authorized by the ratification without stating that the action waits for permission from whoever holds the authority for it, asked for when the action is ready to be taken;
 - a unit was authorized by the ratification while an action in it stated as waiting for permission was held for another reason as well, or work that relies on the answer to that other reason went ahead before the answer;
-- such an action was taken before that permission, in a unit the ratification authorized or not.
+- such an action was taken before permission for it was given, or on a permission asked for before the action was ready to be taken, in a unit the ratification authorized or not.
 
 ## Revisit When
 
