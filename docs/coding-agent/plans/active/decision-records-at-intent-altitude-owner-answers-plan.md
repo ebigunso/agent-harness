@@ -6,11 +6,11 @@
 - work_type: docs
 
 ## Goal
-- The proposed records ADR-D-0129, 0131, 0132, 0133, 0136 and 0145 of pull request 122 say what the owner ratified on 2026-12-15 (brief, "Three questions raised on pull request 122, 2026-12-15"), each change named in its record as changed from the old record on his word, and the set comes back to him for acceptance by name.
+- The proposed records ADR-D-0129, 0131, 0132, 0133, 0136 and 0145 of pull request 122 say what the owner ratified on 2026-12-15 (brief, "Three questions raised on pull request 122, 2026-12-15"), each change named in its record as changed from the old record on his word. On Counsel's inference recorded under the third answer (not his direct words), a new record ADR-D-0148 is proposed to replace ADR-D-0097 so that the third answer reaches him through Counsel; ADR-D-0097 stays accepted and unchanged until he accepts the replacement. The set, 33 proposed records with ADR-D-0148, comes back to him for acceptance by name.
 
 ## Definition of Done
 - Each of the three ratified answers is written into the records it names, and nothing beyond it changes any decision's outcome; a further difference of outcome found on the way is reported and not made.
-- Each record whose outcome changes says so in More Information: changed from which old record, in which case, on the owner's word of 2026-12-15.
+- Each record whose outcome changes says so in More Information: changed from which old record, in which case, on the owner's word of 2026-12-15, or for ADR-D-0148 on Counsel's inference from it, proposed for his acceptance by name.
 - A Gemini 4 Neon consultation on how the answers are represented is held and recorded: the initial drafts, what Neon proposed, and what was taken or kept and why.
 - The package validator and the smoke tests pass; `git diff --check` is clean; every record name a changed line cites resolves.
 
@@ -107,30 +107,20 @@
     owner: reviewer
     detail: "As Task_1"
 
-### Task_4: Neon consultation and integration
+### Task_4: Neon consultation and dispositions
 - type: docs
 - owns:
-  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0129-*.md
-  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0131-*.md
-  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0132-*.md
-  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0133-*.md
-  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0136-*.md
-  - docs/coding-agent-orchestration-harness/decisions/ADR-D-0145-*.md
+  - docs/coding-agent/plans/active/decision-records-at-intent-altitude-owner-answers-plan.md
 - depends_on: [Task_1, Task_2, Task_3]
 - description: |
-  A Gemini 4 Neon session at high reasoning effort, started through Orca, reads the three answers in the brief and the drafts, and challenges how they are represented: accumulated complexity, constraints taken as given, what can be removed, bolder alternatives. The drafts Neon reads are pinned by a commit before it starts. The Orchestrator records the drafts' approach, each proposal, and what is taken or kept and why, and has what is taken written by the Worker that drafted the record. A proposal that trades something off against the owner's objectives goes to Counsel even where no outcome changes; one that would change an outcome beyond the answers goes to the owner through Counsel and is not made. Each affected record's `consulted` keeps its prior entries and adds the models that discussed or wrote this change, Gemini 4 Neon on every record it was consulted on, whether or not its proposal was taken; what was taken is in the Decision Log.
+  A Gemini 4 Neon session at high reasoning effort, started through Orca, reads the three answers in the brief and the drafts pinned by a commit, and challenges how they are represented: accumulated complexity, constraints taken as given, what can be removed, bolder alternatives. The Orchestrator records the drafts' approach, each proposal, and what is taken or kept and why. A proposal that trades something off against the owner's objectives goes to Counsel even where no outcome changes; one that would change an outcome beyond the answers goes to the owner through Counsel and is not made. No record is edited in this task.
 - acceptance:
   - The consultation and its dispositions are in the Decision Log, with the pinned commit.
-  - Final check across the six records, their unchanged text and the plugin's handoffs: the cases checked in Tasks 1 to 3 still hold.
 - validation:
-  - kind: command
-    required: true
-    owner: orchestrator
-    detail: "As Task_1"
   - kind: review
     required: true
     owner: reviewer
-    detail: "As Task_1"
+    detail: "The dispositions against the drafts and the brief"
 
 ### Task_5: Neon's proposals as disposed
 - type: docs
@@ -143,9 +133,10 @@
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0145-*.md
 - depends_on: [Task_4]
 - description: |
-  Each Worker that drafted the record writes the parts of Neon's proposals the Decision Log marks taken, and nothing it marks kept. No case is decided differently from the drafts.
+  Each Worker that drafted the record writes the record edits the Decision Log marks taken, and nothing it marks kept or not taken. No plugin file is edited here. Each affected record's `consulted` keeps its prior entries and adds the models that discussed or wrote this change, Gemini 4 Neon on every record it was consulted on, whether or not its proposal was taken.
 - acceptance:
-  - Each taken part is written; each kept part is unchanged; the acceptance checks of Tasks 1 to 3 still hold.
+  - Each taken part is written; each kept part is unchanged against 3969ee40; no case is decided differently from 3969ee40.
+  - Checked against 3969ee40: ADR-D-0133 still has a departure that bears on the design reach the person directing the work as a question about the better way, never as a breach (its lines 27 and 55 as drafted); ADR-D-0145 still settles only when permission is asked for, the action waits in every case, and work that relies on any other hold's answer waits for it while the Orchestrator arranges the rest (its lines 23-26 as drafted); ADR-D-0131 rejects inferring scope or product intent from a grant while a grant alone establishes the authority it was given for.
 - validation:
   - kind: command
     required: true
@@ -164,9 +155,9 @@
   - plugins/coding-agent-orchestration-harness/skills/counsel/SKILL.md
 - depends_on: [Task_5]
 - description: |
-  The brief's inference of 2026-12-15 under the third answer: a design finding about customers alone is not stopped at the handoff to Counsel by ADR-D-0097, nor answered by Counsel on its own; ordinary task questions and Counsel's authority on other matters stay as they were. A new proposed record, ADR-D-0148, replaces ADR-D-0097 in full: every clause carried, its line 26 scoped so that a finding the Orchestrator escalates as bearing on the design (ADR-D-0132) reaches Counsel whatever the person directing the work personally uses, and its readings (lines 23-25) not a way to settle such a finding: Counsel brings it to that person unless a statement of that person's explicitly covers it. More Information names the change from ADR-D-0097 and the case, on the brief's inference, accepted by name with the set. The plugin follows: `counsel/SKILL.md`:79 (the three ways, for such a finding: an explicitly covering statement or bringing it to the owner; Counsel's own reading does not settle it), :80 and :84 (the level limit does not send such a finding back), `value-level-operation.md`:81 (the same); keeping Neon's fallback that Counsel checks the finding's options differ in what someone experiences.
+  The brief's inference of 2026-12-15 under the third answer: a design finding about customers alone is not stopped at the handoff to Counsel by ADR-D-0097, nor answered by Counsel on its own; ordinary task questions and Counsel's authority on other matters stay as they were. A new proposed record, ADR-D-0148, replaces ADR-D-0097 in full: every clause carried, its line 26 scoped so that a finding the Orchestrator escalates as bearing on the design (ADR-D-0132) reaches Counsel whatever the person directing the work personally uses, and its readings (lines 23-25) not a way to settle such a finding: Counsel brings it to that person unless a statement of that person's explicitly covers it, quoted as a relay; its Validation (line 46) scoped the same way, so that ordinary calls keep their test and a valid quoted relay is told apart from Counsel's own reading (ADR-D-0100, ADR-D-0112). Counsel may ask the Orchestrator to clarify an escalated finding and send it on, but never releases its hold, returns it as trivial or vetoes it: the hold ends only on the owner's answer or the audit's reading, as ADR-D-0132 states. More Information names the change from ADR-D-0097 and the case, on the brief's inference, accepted by name with the set. The plugin follows: `counsel/SKILL.md`:79 (the three ways, for such a finding: an explicitly covering statement or bringing it to the owner; Counsel's own reading does not settle it), :80 and :84 (the level limit does not send such a finding back), `value-level-operation.md`:81 (the same); with no path for Counsel to return such a finding.
 - acceptance:
-  - A customer-only design finding reaches the person directing the work through both the Orchestrator and Counsel; a trivial finding mis-escalated still goes back; an ordinary task question keeps the owner-experience test; Counsel's readings on other matters are unchanged.
+  - A customer-only design finding reaches the person directing the work through both the Orchestrator and Counsel; Counsel can ask for clarification but cannot release, return or veto it; an ordinary task question keeps the owner-experience test; Counsel's readings on other matters are unchanged; ADR-D-0097 itself is unchanged.
   - Any consequence beyond that case is reported for Counsel and not made.
 - validation:
   - kind: command
@@ -184,9 +175,10 @@
 - Wave 2: [Task_4]
 - Wave 3: [Task_5]
 - Wave 4: [Task_6]
+- After Wave 4: one integrated review of all six records, ADR-D-0148 and both plugin files against 3969ee40 and the brief, then the closing audit.
 
 ## Rollback / Safety
-- Edits to six proposed records on an unmerged branch; reverting the commits undoes them. Nothing is accepted, retired or merged. The push goes under the standing approval for a reviewed change whose closing audit holds nothing.
+- Edits to six proposed records, a new proposed ADR-D-0148 and two plugin files on an unmerged branch; reverting the commits undoes them; ADR-D-0097 is not touched. Nothing is accepted, retired or merged. The push goes under the standing approval for a reviewed change whose closing audit holds nothing.
 
 ## Progress Log (append-only)
 - 2026-12-15: Plan drafted after the brief's amendment (b7fd6de0).
@@ -241,11 +233,12 @@
 
 - 2026-12-15: Plugin text reported by the Workers, not changed: `value-audit-mandate.md`:45, :58, :68 (a standing approval's reach): step 1's other reasons (scope, conflict, loosening) are tested on their own before `cited`, and :45 concerns the outward-action test on a side with no document, so nothing contradicts ADR-D-0131 as ratified. For Counsel, not edited: ADR-D-0097:26 (accepted) reads the owner-experience test literally; `value-level-operation.md`:81 and `counsel/SKILL.md`:84 limit what reaches the owner to philosophy-level questions; the completed design-led-long-runs brief:55 says "only when it changes what you would experience".
 - 2026-12-15: Neon consultation (Gemini 4 Neon at high reasoning effort, started through Orca, on the drafts pinned at 3969ee40). The drafts' approach: each answer written into every record it names, ADR-D-0136 carrying a standing-approval sentence inside its condition bullet, ADR-D-0133 restating the finding test in five sections, ADR-D-0145 splitting its Decision into four bullets, a design-finding carve-out added beside the owner-experience test at the two plugin handoffs. Neon's five proposals and their disposition:
-  - 1, standing approvals given one home in ADR-D-0131: taken in part. Taken: ADR-D-0129's support clause becomes a pointer ("as evidence of what its giver has already decided (ADR-D-0131)") and its repeated qualifier goes; ADR-D-0136 loses its clause on acceptance and merge (merge authorization is its Not covered); ADR-D-0131's title is tightened and its rejected alternative replaced by the realistic one (an approval taken to make the covered action count as justified without the value documents). Kept: ADR-D-0136's support sentence stays limited to the authority to take an irreversible or outward-facing action, because broadening it to any item a standing approval was given for would decide a case differently from the drafts and from the plugin's audit (an approval supports a grade only by passing step 1's outward-action test); that broadening is named to Counsel as Neon's proposal and not made.
+  - 1, standing approvals given one home in ADR-D-0131: taken in part. Taken: ADR-D-0129's support clause becomes a pointer ("as evidence of what its giver has already decided (ADR-D-0131)") and its repeated qualifier goes; ADR-D-0136 loses its clause on acceptance and merge (merge authorization is its Not covered); ADR-D-0131's title is tightened, and of its rejected alternatives the one on scope (line 37) is restated as the realistic one: taking scope or product intent from a permission, while the grant alone still establishes the authority it was given for (line 36 kept). Kept: ADR-D-0136's support sentence stays limited to the authority to take an irreversible or outward-facing action, because broadening it to any item a standing approval was given for would decide a case differently from the drafts and from the plugin's audit (an approval supports a grade only by passing step 1's outward-action test); that broadening is named to Counsel as Neon's proposal and not made.
   - 2, ADR-D-0133 delegates the finding test to ADR-D-0132 and the run's-mechanics example moves to ADR-D-0132: taken; ADR-D-0133 keeps one motivating phrase and the named change in More Information. No case changes.
-  - 3, ADR-D-0145 collapsed to three direct bullets, its self-contradiction removed, the clause on dependent work and the Orchestrator's arrangement dropped; ADR-D-0136's line naming ADR-D-0145's condition dropped: taken except the last. ADR-D-0136 keeps that line: ADR-D-0137 and ADR-D-0144 send a changed unit back to "the conditions of ADR-D-0136", and a review of 2026-12-14 required the condition to be named there. What is given up, named to Counsel: ADR-D-0145 no longer echoes his words that work relying on an answer waits and the Orchestrator arranges the rest; ADR-D-0136 decides it for every held item (one held item means the unit is not authorized until answered or no longer making that decision).
-  - 4, the two plugin handoffs use one test, "what someone would experience": not taken, because it would change ordinary judgement questions, on which he gave no direction. Its fallback is taken: Counsel still checks that an escalated finding's options differ in what someone experiences from the feature, so a mis-escalated trivial finding can go back.
+  - 3, ADR-D-0145 collapsed to three direct bullets, its self-contradiction removed, the clause on dependent work and the Orchestrator's arrangement dropped; ADR-D-0136's line naming ADR-D-0145's condition dropped: taken in part (amended on the plan review): the collapse and the self-contradiction are taken; the clause on dependent work stays as one short sentence, since ADR-D-0136's Not covered and More Information point to ADR-D-0145 for it and the unit gate does not decide how independent work is arranged. ADR-D-0136 keeps that line: ADR-D-0137 and ADR-D-0144 send a changed unit back to "the conditions of ADR-D-0136", and a review of 2026-12-14 required the condition to be named there.
+  - 4, the two plugin handoffs use one test, "what someone would experience": not taken, because it would change ordinary judgement questions, on which he gave no direction. Its fallback (Counsel returns a mis-escalated finding as trivial) is not taken either, on the plan review: ADR-D-0132 holds the part until the owner answers or the audit reads it trivial, so a return by Counsel would strand the hold or let Counsel decide it; Counsel may ask for clarification and send it on (Task_6).
   - 5, plain permission wording in place of "its moment", ADR-D-0145's title shortened: taken; the file name is kept so that pointers stay valid.
 - 2026-12-15: Counsel's inference recorded in the brief (the third answer reaches the person directing the work: a design finding about customers alone is not stopped at Counsel by ADR-D-0097 or answered by Counsel on its own; a correction to ADR-D-0097 is proposed for his acceptance by name; ordinary task questions and Counsel's authority on other matters stay as they were). Re-planned: Task_5 (Neon's dispositions) and Task_6 (the delivery and ADR-D-0097) added; the revision goes to plan review and a new plan-draft audit.
+- 2026-12-15: Plan review of the revision (GPT-6.3 Astra): six open, all taken in: ADR-D-0145 keeps its sentence on dependent work; no path for Counsel to return an escalated finding; ADR-D-0131's line 37 only; ADR-D-0148's Validation scoped and a quoted relay told apart from a reading; Task_4 consultation only, Task_5 record edits with their own checks against 3969ee40, Task_6 delivery, an integrated review after Wave 4; ADR-D-0148 named as Counsel's inference and the 33rd proposed record, ADR-D-0097 unchanged.
 ## Notes
 - None.
