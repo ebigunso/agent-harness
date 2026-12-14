@@ -405,6 +405,8 @@
   - User approval: not needed
   - Record proposed: none
 
+- 2026-12-15 Decision: the run resumes on a new base, on Counsel's relay of the owner's "OK then. Merge PR 123, and move on to whatever's next." (answering Counsel's recommendation to take machine-wide routing through this brief). Its own changes (aa2146ac to 7acc113b on the old branch, which stays as it was) are rebuilt as one commit on pull request 123's reviewed head 649f0dfe, on `feature/2026-12-15/the-persons-own-scope`, without pull request 115. Main's lessons lookup is kept where 115's stood, and the run's edit to 115's `settling-lessons.md` is left out. Counsel's reading of 2026-12-15: the brief's split under What is kept there holds (lessons about the machine with the machine, lessons about the person with the person); otherwise main's present handling of lessons. Scenario 5 names no model; where GPT-6.2 Sol served the Worker or Reviewer role, GPT-6.3 Astra at high reasoning effort and standard speed serves now. Consequences: the rebuilt text is reviewed again; Task_5's trials run again on it (the earlier fixtures under the temporary folder are gone, so they are rebuilt from this plan's trials file); Task_8 reads the records as pull request 123 leaves them (sessions started on demand through Orca, no standing seats). Integration waits for 123's merge. No home settings are touched; Task_8's import comes to the owner part by part after the evidence, with each destination and its effect.
+
 ## Notes
 - Risks: the stack below is still moving; this branch is rebased onto its tip before closeout. A trial session reaching his real home if the stand-in does not hold.
 - Edge cases: None.
