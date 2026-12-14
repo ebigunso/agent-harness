@@ -862,6 +862,23 @@ The readings above stand for the items unchanged, with these changed:
 - ADR-D-0129's Decision states that a grade may be supported by an accepted standing approval, as its own Validation and ADR-D-0052 already have; ADR-D-0131 and ADR-D-0145 point to ADR-D-0075 and ADR-D-0085 for limits those records decide | covered | the same constraint; ADR-D-0052: "A verdict supports each grade by quoting a value document or an accepted standing approval"
 - Review threads answered in the run record and the pull request description, no reply posted on GitHub | covered | the standing approval in `common.md` covers publishing the branch and opening pull requests, and names no message on a thread
 
+#### Comparison lines of the corrections plan's draft verdict, 2026-12-15, again
+
+- Reading compared (the readings under "The corrections before acceptance, plan draft, again" with the unchanged ones above it; the plan's Context section does not name the readings file, which was found by the run's name at `<working tree>\docs\coding-agent\plans\active\decision-records-at-intent-altitude-readings.md`):
+  - Correcting the discrepancies before acceptance (covered): agrees with `cited`. The reading rests on the relayed words of 2026-12-15, which the brief does not carry; the grade rests on the brief's constraint and pass condition.
+  - Counsel's two proposed changes taken out and raised (needs the owner, as raised and not built): diverges in label only. Auditor: `cited` for the plan's decision to raise and not build.
+  - ADR-D-0129's Decision on standing approvals, and the pointers from ADR-D-0131 and ADR-D-0145 (covered): agrees. The reading quotes ADR-D-0052, which is not a value document; the grade rests on the brief's constraint.
+  - Review threads answered in the run record and the pull request description, no reply posted (covered): agrees. The auditor grades three parts: the fixing on the brief, the description on the standing approval, not posting on the product philosophy.
+  - Other wording corrections of Tasks 1 to 4 (covered): agrees.
+  - Split tests for ADR-D-0128 and ADR-D-0138 (covered): agrees.
+  - Sidecar occasions and `index.md` (covered): agrees.
+  - Replan special case (covered): agrees.
+  - Rule dates: diverges. Orchestrator: covered, on a rulebook rule. Auditor: `inferred`, from the engineering philosophy; a rule is not a value document.
+  - Unbriefed goal envelope raised and unchanged: diverges in label only. Orchestrator: needs the owner, on the question. Auditor: `cited`, for the decision to raise and not change.
+  - Parallel Workers, Astra Reviewer, Fable Auditor: diverges for the parallel design. Orchestrator: covered, on `common.md`. Auditor: `inferred`. The model choices are no item of the auditor's.
+  - Unread: DoD 3; DoD 4; the three planner-added requirements; the non-goals on outside records, acceptance and retirement, the plugin version and the seven records; the assumption; Task_1's acceptance on no new split or join; Task_5; the push; the three Decision Log entries.
+- Findings compared: no finding is recorded for this plan and position, and no item line notes a departure from a means (the brief marks no statement as a means). The five findings of earlier units under `Findings`: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial, since built. Task_2 of the raised plan, the goal-mode wave's finding, BUNDLE-W1-F1 and the census's counts: agrees.
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
