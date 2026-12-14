@@ -10,7 +10,7 @@ How a session is started, messaged, watched and ended in this workspace. Only a 
 - To see what a session runs on: read the header of the runtime's log for it while it lives, or its transcript file, found by its full session id. Do not take it from the listing of sessions, which does not show it, nor from the session's own word.
 - To see whether a session is alive, and working or waiting: read Claude Code's listing of sessions, which gives working, waiting with the kind of thing waited for, finished its turn, or stopped. Read what it waits for from what it last wrote. There is no means here to tell a session working long from one that is stuck.
 - To give a session a further message:
-  - While it works: over agmsg, where the session holds a seat in the team. A started session holds none unless it is given one.
+  - While it works: over Orca's orchestration mail (`orca orchestration send`, `check`, `reply`), addressed to the session's Orca handle. The owner chose Orca on 2026-12-14; agmsg is no longer used for this.
   - Otherwise: by the runtime's continuation, only once the session has been stopped and is gone from the listing, naming it by its full session id and giving no option beyond the message. Continuing a live session, a short id or an added option starts a copy. Read the printed note, count the relay as sent only when the original was woken, and end any copy.
   - A session that a started session starts does not get a plugin that was loaded for one session only.
 - To end a session: use Claude Code's stop for that session. Leave removing an ended session from the runtime's list to the owner.
