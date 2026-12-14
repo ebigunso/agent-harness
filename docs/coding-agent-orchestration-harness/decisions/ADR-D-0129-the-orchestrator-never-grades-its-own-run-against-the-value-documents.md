@@ -21,8 +21,8 @@ The person directing the work is to be free of checking each step of a run. A pl
 
 - In a plan-mode run governed by value documents, the judgement of how each item of a plan or a result stands against them is the value audit's and never the Orchestrator's.
 - The audit is made with fresh context each time, at points of the run that the workflow fixes and the Orchestrator does not choose.
-- Its evidence is the value documents that exist and the plan or result under review, each read by the auditor itself from where it is kept. A grade may also be supported by an accepted standing approval, which is its giver's word and not the Orchestrator's (ADR-D-0131).
-- Nothing the Orchestrator says or wrote counts as evidence. Its plan and its changes are the thing under review, and no summary or account of the work reaches the auditor before its grades are fixed.
+- Its evidence is the value documents that exist and the plan or result under review, each read by the auditor itself from where it is kept. A grade may also be supported by an accepted standing approval: the Orchestrator writes its entry, but once its giver has accepted the entry it is that giver's word and not the Orchestrator's (ADR-D-0131).
+- No statement of the Orchestrator's own counts as evidence. Its plan and its changes are the thing under review, and no summary or account of the work reaches the auditor before its grades are fixed.
 - Unratified discussion notes are not evidence.
 - The audit grades the items on a side of the work that has a value document.
 - An item on a side with no value document is not graded and nothing here holds it; the audit reports that it was not audited. The test for an irreversible or outward-facing action runs on every item all the same, on either side.
@@ -49,7 +49,7 @@ Not covered: goal mode (ADR-D-0082 states the audit for a goal run); the Orchest
 
 The decision is broken where:
 
-- how an item of the Orchestrator's own run stands against the value documents was set by the Orchestrator and not by the value audit, or the Orchestrator overruled, changed or worked around a grade;
+- the Orchestrator set, or had a part in setting, the grade of an item of its own run against the value documents, so that the value audit did not set it alone; or the Orchestrator overruled, changed or worked around a grade;
 - a summary or account of the work by the Orchestrator reached the auditor before its grades were fixed, or a grade was supported by anything other than a value document or an accepted standing approval, a statement of the Orchestrator's and unratified discussion notes included;
 - an item whose grade requires a decision above the run went ahead without that decision;
 - an item went ahead on a verdict that left it without a grade for want of an input, or on a verdict that was missing or malformed.

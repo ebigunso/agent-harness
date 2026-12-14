@@ -19,7 +19,7 @@ The attention of the person directing the work is to go to the choices that chan
 
 ## Decision
 
-- Before a question reaches the person directing the work, at whatever point of the work Counsel would put it, Counsel writes it as what a person would experience under each option, with the options beside each other.
+- Before a question that puts a choice to the person directing the work reaches that person, at whatever point of the work Counsel would put it, Counsel writes it as what a person would experience under each option, with the options beside each other.
 - That writing is itself the test, and no judgement of whose question it is comes before it. Options that read differently go to that person in that form. Options that read the same make the question Counsel's, and it does not reach that person.
 - A question that is Counsel's by the test and arises while a brief is drafted is decided by Counsel and written into the brief, marked as Counsel's own. In the ratified brief it has the support that a statement ratified with the brief has.
 - A conflict between statements Counsel itself drafted is resolved by the same test where the discussion made the intent plain.
@@ -34,14 +34,14 @@ The product philosophy's "Who it is for" has a choice between things the person 
 
 ## Decision Boundary
 
-Not covered: the acts the person directing the work reserved (irreversible or outward-facing ones, and acceptances), which reach that person whatever the test shows, where Counsel would put the question and where an Orchestrator session would send it (ADR-D-0097); the level a question from a run must reach to be brought to that person at all; what Counsel does with a question an Orchestrator session sent it whose options read the same, where the call is that session's own and Counsel gives no answer on the matter (ADR-D-0097); the form in which an experience is told (ADR-D-0126); what that person is shown to ratify a brief (ADR-D-0060); the kind of a statement in a brief and who may change it (ADR-D-0133); how many matters are put to that person at a time (ADR-D-0106); how a brief marks whose a statement is; how a question is worded.
+Not covered: the acts the person directing the work reserved (irreversible or outward-facing ones, and acceptances), a request for whose consent or acceptance is not put to this test and reaches that person whatever the test would show, where Counsel would put the question and where an Orchestrator session would send it (ADR-D-0097); the level a question from a run must reach to be brought to that person at all; what Counsel does with a question an Orchestrator session sent it whose options read the same, where the call is that session's own and Counsel gives no answer on the matter (ADR-D-0097); the form in which an experience is told (ADR-D-0126); what that person is shown to ratify a brief (ADR-D-0060); the kind of a statement in a brief and who may change it (ADR-D-0133); how many matters are put to that person at a time (ADR-D-0106); how a brief marks whose a statement is; how a question is worded.
 
 ## Validation
 
 The decision is broken where:
 
-- a question reached the person directing the work without having been written as what a person would experience under each option, or its options, so written, read the same and it was not one of the acts that person reserved;
-- an act that person reserved did not reach that person because its options read the same;
+- a question that put a choice to the person directing the work reached that person without having been written as what a person would experience under each option, or with its options, so written, reading the same;
+- a request for that person's consent to an act that person reserved, or for an acceptance, was put to this test, or did not reach that person because of it;
 - a choice whose options read differently was settled without that person;
 - a choice Counsel decided while drafting a brief stands in the brief with nothing to tell it from what that person said;
 - a statement Counsel so decided, in a ratified brief, was refused the support that a statement ratified with the brief has.

@@ -27,7 +27,7 @@ Someone who hands over a design in a ratified brief wants to come back to it bui
 - When the work the brief asks for is built, its last unit closed with nothing left to build, the result is reported as ready for that person's judgement, Counsel is told, and the run's reviewed branches are published where a standing approval covers that. The close of a unit is no such report.
 - What a brief gives does not depend on how many units the work takes: a run of a single unit is a run.
 - A run keeps a run record beside its units: each scenario of the brief and each the run added, with the state the latest audit gave it, and each unit, those built for a change directed while the run is open included, with what its closing audit found. The run record holds only what audits stated.
-- Between units the person directing the work is reached only by what already reaches that person during a unit: an item the audit holds, a question the Orchestrator escalates, Counsel's pause, or a report or notice another record requires.
+- Between units the person directing the work is reached only by what already reaches that person during a unit: an item the audit holds, a question the Orchestrator escalates, Counsel's pause, or a report or notice that another record makes due to that person at that time.
 
 ## Why
 
@@ -52,7 +52,7 @@ The decision is broken where:
 - a run's result was reported as ready while work the brief asks for remained to build, though every unit of the run had closed, or without Counsel being told;
 - a unit of a run started on another unit's authorization or on its place in the run, without the authorization its own kind requires;
 - a goal-mode run was taken as a unit of a run;
-- the person directing the work was reached between units by something other than an item the audit holds, a question the Orchestrator escalates, Counsel's pause, or a report or notice another record requires;
+- the person directing the work was reached between units by something other than an item the audit holds, a question the Orchestrator escalates, Counsel's pause, or a report or notice that another record made due to that person at that time;
 - the run record holds something no audit stated, or lacks a scenario's audited state or a unit's closing audit.
 
 ## Revisit When
