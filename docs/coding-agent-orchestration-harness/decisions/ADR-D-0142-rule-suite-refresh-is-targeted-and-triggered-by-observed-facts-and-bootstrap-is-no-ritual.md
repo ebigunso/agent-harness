@@ -9,7 +9,7 @@ supersedes: ["ADR-D-0025-rule-suite-freshness-is-derived-from-repository-facts.m
 superseded_by: null
 ---
 
-# ADR-D-0140: Rule-suite refresh is targeted and triggered by observed facts, and bootstrap is never a per-task ritual
+# ADR-D-0142: Rule-suite refresh is targeted and triggered by observed facts, and bootstrap is never a per-task ritual
 
 ## Context and Problem Statement
 
@@ -30,7 +30,7 @@ A rule suite goes stale when the sources it was written from change, so what sho
 
 ## Decision Boundary
 
-Not covered: the validity conditions and the refresh triggers themselves, and when a bootstrap is run and what it does, which are the `rulebook` skill's text; which sections a refresh touches and the drift heuristics, which live in the `rulebook` skill and the sidecar schema; how the suite's validity is judged (ADR-D-0139).
+Not covered: the validity conditions and the refresh triggers themselves, and when a bootstrap is run and what it does, which are the `rulebook` skill's text; which sections a refresh touches and the drift heuristics, which live in the `rulebook` skill and the sidecar schema; how the suite's validity is judged (ADR-D-0141).
 
 ## Validation
 
@@ -47,4 +47,4 @@ The decision is broken where:
 
 ## More Information
 
-With ADR-D-0139, replaces ADR-D-0025 in full; the decision carried here is the same. Carried here from it: that refresh is targeted, what triggers one and what never does, and that bootstrap is never a per-task ritual. ADR-D-0139 carries the rejected alternative of a durable status flag as well, for its own decision.
+With ADR-D-0141, replaces ADR-D-0025 in full; the decision carried here is the same. Carried here from it: that refresh is targeted, what triggers one and what never does, and that bootstrap is never a per-task ritual. ADR-D-0141 carries the rejected alternative of a durable status flag as well, for its own decision.

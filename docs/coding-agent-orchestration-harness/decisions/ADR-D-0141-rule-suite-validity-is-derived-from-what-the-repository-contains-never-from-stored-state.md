@@ -9,7 +9,7 @@ supersedes: ["ADR-D-0025-rule-suite-freshness-is-derived-from-repository-facts.m
 superseded_by: null
 ---
 
-# ADR-D-0139: Rule-suite validity is derived from what the repository contains each time it is needed, never trusted from stored state
+# ADR-D-0141: Rule-suite validity is derived from what the repository contains each time it is needed, never trusted from stored state
 
 ## Context and Problem Statement
 
@@ -30,7 +30,7 @@ A stored status is one more thing that can be stale, and it fails in the worst d
 
 ## Decision Boundary
 
-Not covered: the validity conditions and the refresh triggers themselves, which are the `rulebook` skill's text; the drift heuristics, which live in the `rulebook` skill and the sidecar schema; how a refresh is triggered and how far it reaches (ADR-D-0140); where the suite's lifecycle data is kept (ADR-D-0141).
+Not covered: the validity conditions and the refresh triggers themselves, which are the `rulebook` skill's text; the drift heuristics, which live in the `rulebook` skill and the sidecar schema; how a refresh is triggered and how far it reaches (ADR-D-0142); where the suite's lifecycle data is kept (ADR-D-0143).
 
 ## Validation
 
@@ -48,4 +48,4 @@ The decision is broken where:
 
 ## More Information
 
-With ADR-D-0140, replaces ADR-D-0025 in full; the decision carried here is the same. Carried here from it: that validity is derived each time it is needed and never trusted from stored state, and that a Git commit SHA is not a freshness baseline. Related: ADR-D-0141 (the sidecar that holds the suite's lifecycle data).
+With ADR-D-0142, replaces ADR-D-0025 in full; the decision carried here is the same. Carried here from it: that validity is derived each time it is needed and never trusted from stored state, and that a Git commit SHA is not a freshness baseline. Related: ADR-D-0143 (the sidecar that holds the suite's lifecycle data).

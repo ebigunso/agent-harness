@@ -9,13 +9,13 @@ supersedes: ["ADR-D-0059-a-question-reaches-the-person-directing-the-work-only-w
 superseded_by: null
 ---
 
-# ADR-D-0125: A question reaches the person directing the work only when its options, written as what a person would experience, read differently; one whose options read the same is Counsel's and does not reach them
+# ADR-D-0127: A question reaches the person directing the work only when its options, written as what a person would experience, read differently; one whose options read the same is Counsel's and does not reach them
 
 ## Context and Problem Statement
 
 Terms used here: the person directing the work is the one who says what the work should do and how the project should look, and judges what is built from its behaviour. Counsel is the session role that person talks with about what the product does or should do. The Orchestrator session is a session that holds the Orchestrator role and plans, dispatches and reports the work.
 
-The attention of the person directing the work is to go to the choices that change something for them, and to no others. Choices come up at every point of the work at which Counsel and that person talk, and asking about each one spends that attention. Holding the discussion as a person's experience (ADR-D-0124) does not serve this by itself: it decides the form of what Counsel brings to that person, not which matters are brought. The fork is what decides whether a choice reaches that person.
+The attention of the person directing the work is to go to the choices that change something for them, and to no others. Choices come up at every point of the work at which Counsel and that person talk, and asking about each one spends that attention. Holding the discussion as a person's experience (ADR-D-0126) does not serve this by itself: it decides the form of what Counsel brings to that person, not which matters are brought. The fork is what decides whether a choice reaches that person.
 
 ## Decision
 
@@ -34,7 +34,7 @@ The product philosophy's "Who it is for" has a choice between things the person 
 
 ## Decision Boundary
 
-Not covered: the acts the person directing the work reserved, which reach that person whatever the test shows; the level a question from a run must reach to be brought to that person at all; what Counsel does with a question an Orchestrator session sent it whose options read the same, where the call is that session's own and Counsel gives no answer on the matter (ADR-D-0097); the form in which an experience is told (ADR-D-0124); what that person is shown to ratify a brief (ADR-D-0060); the kind of a statement in a brief and who may change it (ADR-D-0131); how many matters are put to that person at a time (ADR-D-0106); how a brief marks whose a statement is; how a question is worded.
+Not covered: the acts the person directing the work reserved, which reach that person whatever the test shows; the level a question from a run must reach to be brought to that person at all; what Counsel does with a question an Orchestrator session sent it whose options read the same, where the call is that session's own and Counsel gives no answer on the matter (ADR-D-0097); the form in which an experience is told (ADR-D-0126); what that person is shown to ratify a brief (ADR-D-0060); the kind of a statement in a brief and who may change it (ADR-D-0133); how many matters are put to that person at a time (ADR-D-0106); how a brief marks whose a statement is; how a question is worded.
 
 ## Validation
 
@@ -51,4 +51,4 @@ The decision is broken where:
 
 ## More Information
 
-Replaces ADR-D-0059 whole. What ADR-D-0059 stated under Validation of the support of a statement Counsel decided is stated here under Decision. For a question an Orchestrator session sends whose options read the same, ADR-D-0097 has the call be that session's own and Counsel give no answer on the matter, and this record leaves that question to ADR-D-0097. Source of intent: `docs/coding-agent/briefs/completed/counsel-questions-and-planning-research-brief.md`, "Counsel's questions while drafting (issue 90)". Related: ADR-D-0124 (the experience as the form of the discussion), ADR-D-0118 (Counsel holds none of that person's authority), ADR-D-0131 (kinds of a brief's statements), ADR-D-0060 (ratification of a brief), ADR-D-0097 (what Counsel may answer an Orchestrator session), ADR-D-0109 (only what needs that person reaches them).
+Replaces ADR-D-0059 whole. What ADR-D-0059 stated under Validation of the support of a statement Counsel decided is stated here under Decision. For a question an Orchestrator session sends whose options read the same, ADR-D-0097 has the call be that session's own and Counsel give no answer on the matter, and this record leaves that question to ADR-D-0097. Source of intent: `docs/coding-agent/briefs/completed/counsel-questions-and-planning-research-brief.md`, "Counsel's questions while drafting (issue 90)". Related: ADR-D-0126 (the experience as the form of the discussion), ADR-D-0120 (Counsel holds none of that person's authority), ADR-D-0133 (kinds of a brief's statements), ADR-D-0060 (ratification of a brief), ADR-D-0097 (what Counsel may answer an Orchestrator session), ADR-D-0109 (only what needs that person reaches them).

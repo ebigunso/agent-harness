@@ -9,7 +9,7 @@ supersedes: ["ADR-D-0024-rule-suite-lifecycle-metadata-lives-in-a-sidecar.md"]
 superseded_by: null
 ---
 
-# ADR-D-0141: Rule-suite lifecycle metadata lives in a sidecar that agents open only for lifecycle work on the rules
+# ADR-D-0143: Rule-suite lifecycle metadata lives in a sidecar that agents open only for lifecycle work on the rules
 
 ## Context and Problem Statement
 
@@ -32,7 +32,7 @@ Every byte in the index is paid on every task that reads it, while lifecycle dat
 
 ## Decision Boundary
 
-Not covered: which occasions are lifecycle work on the rules, which the plugin's text states and may add to; the sidecar's name and schema, the set of role files, and the bootstrap write order and success marker, which the `rulebook` skill states; how the suite's validity is judged (ADR-D-0139) and how a refresh is triggered (ADR-D-0140).
+Not covered: which occasions are lifecycle work on the rules, which the plugin's text states and may add to; the sidecar's name and schema, the set of role files, and the bootstrap write order and success marker, which the `rulebook` skill states; how the suite's validity is judged (ADR-D-0141) and how a refresh is triggered (ADR-D-0142).
 
 ## Validation
 
@@ -49,4 +49,4 @@ The decision is broken where:
 
 ## More Information
 
-Replaces ADR-D-0024 in full. Changed from it: ADR-D-0024 listed the occasions on which agents read the sidecar; this record states what an occasion has to be to qualify and leaves which ones those are to the plugin's text. Source of intent: the brief "Decision records at intent altitude", "Directed during the run". Related: ADR-D-0139 and ADR-D-0140 (the suite's validity and its refresh), ADR-I-0007 (validators enforce contracts, not prose).
+Replaces ADR-D-0024 in full. Changed from it: ADR-D-0024 listed the occasions on which agents read the sidecar; this record states what an occasion has to be to qualify and leaves which ones those are to the plugin's text. Source of intent: the brief "Decision records at intent altitude", "Directed during the run". Related: ADR-D-0141 and ADR-D-0142 (the suite's validity and its refresh), ADR-I-0007 (validators enforce contracts, not prose).

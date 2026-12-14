@@ -10,7 +10,7 @@ superseded_by: null
 depends_on: ["ADR-D-0105-harness-text-holds-none-of-the-users-authority.md"]
 ---
 
-# ADR-D-0118: Counsel holds none of the authority of the person directing the work and approves nothing
+# ADR-D-0120: Counsel holds none of the authority of the person directing the work and approves nothing
 
 ## Context and Problem Statement
 
@@ -33,7 +33,7 @@ An agent that ratified or approved for the person directing the work would hold 
 
 ## Decision Boundary
 
-Not covered: where value discussion and ratification are held, and the level Counsel works at (ADR-D-0117); how that person's word reaches an Orchestrator session, and what admits Counsel's relays of it (ADR-D-0112, ADR-D-0111); what Counsel gives an Orchestrator session as that person's and what it gives as its own (ADR-D-0100, ADR-D-0097); Counsel's stop of part of the work, which decides nothing for that person (ADR-D-0121); which questions Counsel settles without bringing them to that person (ADR-D-0125); when a ratified brief is handed over (ADR-D-0115); what authorizes work, and whether a plan is put to anyone for approval (ADR-D-0132, ADR-D-0133, ADR-D-0134); who states a product's values (ADR-D-0119); the form an act of ratification takes and how it is recorded, which the harness text states.
+Not covered: where value discussion and ratification are held, and the level Counsel works at (ADR-D-0119); how that person's word reaches an Orchestrator session, and what admits Counsel's relays of it (ADR-D-0112, ADR-D-0111); what Counsel gives an Orchestrator session as that person's and what it gives as its own (ADR-D-0100, ADR-D-0097); Counsel's stop of part of the work, which decides nothing for that person (ADR-D-0123); which questions Counsel settles without bringing them to that person (ADR-D-0127); when a ratified brief is handed over (ADR-D-0115); what authorizes work, and whether a plan is put to anyone for approval (ADR-D-0134, ADR-D-0135, ADR-D-0136); who states a product's values (ADR-D-0121); the form an act of ratification takes and how it is recorded, which the harness text states.
 
 ## Validation
 
@@ -45,4 +45,4 @@ The decision is broken where something stands as ratified that rests on Counsel'
 
 ## More Information
 
-With ADR-D-0117, replaces ADR-D-0034 in full; the decision carried here is the same. Carried here from it: that Counsel holds none of that person's authority, that only that person's own act ratifies, and that Counsel approves nothing. Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "What Counsel is" and "Roles and sessions". Related: ADR-D-0103 (Counsel's advice goes to that person).
+With ADR-D-0119, replaces ADR-D-0034 in full; the decision carried here is the same. Carried here from it: that Counsel holds none of that person's authority, that only that person's own act ratifies, and that Counsel approves nothing. Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "What Counsel is" and "Roles and sessions". Related: ADR-D-0103 (Counsel's advice goes to that person).

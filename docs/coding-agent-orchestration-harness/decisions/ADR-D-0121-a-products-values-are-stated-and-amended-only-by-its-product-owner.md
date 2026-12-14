@@ -9,7 +9,7 @@ supersedes: ["ADR-D-0036-a-product-philosophy-is-stated-only-by-the-product-owne
 superseded_by: null
 ---
 
-# ADR-D-0119: A product's values are stated and amended only by its product owner
+# ADR-D-0121: A product's values are stated and amended only by its product owner
 
 ## Context and Problem Statement
 
@@ -37,7 +37,7 @@ Only the product owner is entitled to say what the product is for, and a value s
 
 ## Decision Boundary
 
-Not covered: what the product side of work is judged against, and from what a judgement may be extended (ADR-D-0120); who states and amends the engineering philosophy; the forms and locations of the philosophies and what records a ratification, which the value documents' own text states; how a product-level question travels from the person directing the work to the product owner and back; what Counsel is and whom it serves (ADR-D-0117); that a product persona is the product owner's to state (ADR-D-0124).
+Not covered: what the product side of work is judged against, and from what a judgement may be extended (ADR-D-0122); who states and amends the engineering philosophy; the forms and locations of the philosophies and what records a ratification, which the value documents' own text states; how a product-level question travels from the person directing the work to the product owner and back; what Counsel is and whom it serves (ADR-D-0119); that a product persona is the product owner's to state (ADR-D-0126).
 
 ## Validation
 
@@ -53,4 +53,4 @@ The decision is broken where:
 
 ## More Information
 
-Replaces ADR-D-0036 at who states and amends a product's values; ADR-D-0120 replaces the rest of it. Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "Roles and sessions" and "Documents, in the target repository". Related: ADR-D-0117 (Counsel), ADR-D-0124 (a product persona is the product owner's to state).
+Replaces ADR-D-0036 at who states and amends a product's values; ADR-D-0122 replaces the rest of it. Source of intent: `docs/coding-agent/briefs/completed/value-level-operation-brief.md`, "Roles and sessions" and "Documents, in the target repository". Related: ADR-D-0119 (Counsel), ADR-D-0126 (a product persona is the product owner's to state).

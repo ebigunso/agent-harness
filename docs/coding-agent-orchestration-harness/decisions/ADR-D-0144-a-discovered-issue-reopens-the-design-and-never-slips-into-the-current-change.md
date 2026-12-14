@@ -7,10 +7,10 @@ consulted: ["Claude Fable 5.1", "Claude Fable 5.2", "Claude Opus 5.5"]
 informed: []
 supersedes: ["ADR-D-0057-a-discovered-issue-reopens-the-design-and-never-slips-into-the-change.md"]
 superseded_by: null
-depends_on: ["ADR-D-0132-non-trivial-work-is-authorized-only-by-the-person-directing-the-work.md", "ADR-D-0134-a-brief-authorizes-a-plan-or-goal-envelope-only-on-a-closed-review-and-an-audit-holding-nothing.md", "ADR-D-0130-a-finding-that-would-change-what-someone-experiences-reaches-the-person-at-once.md", "ADR-D-0058-a-worker-acts-alone-only-within-the-acceptance-criteria.md", "ADR-D-0072-whether-a-consumer-exists-is-asked-only-where-no-accessible-source-settles-it.md"]
+depends_on: ["ADR-D-0134-non-trivial-work-is-authorized-only-by-the-person-directing-the-work.md", "ADR-D-0136-a-brief-authorizes-a-plan-or-goal-envelope-only-on-a-closed-review-and-an-audit-holding-nothing.md", "ADR-D-0132-a-finding-that-would-change-what-someone-experiences-reaches-the-person-at-once.md", "ADR-D-0118-a-worker-decides-what-is-inside-its-work-and-refers-what-reaches-beyond.md", "ADR-D-0072-whether-a-consumer-exists-is-asked-only-where-no-accessible-source-settles-it.md"]
 ---
 
-# ADR-D-0142: What is found during authorized work never slips into the current change; a change to the design goes back through the gate that admitted the plan
+# ADR-D-0144: What is found during authorized work never slips into the current change; a change to the design goes back through the gate that admitted the plan
 
 ## Context and Problem Statement
 
@@ -26,12 +26,12 @@ What is built is to be what a gate admitted, and the work is to go on when somet
   - A change to the design: it revises or extends the current plan.
   - A matter for later: it is noted for its own task.
 - An issue is never absorbed into the current change as if it had been part of the task, whoever found it.
-- A plan revised or extended mid-run goes back through the gate that admitted it, for what changed, before any of the change is built. The revision is reviewed. Then, under a ratified brief, the plan as it now stands is judged as a whole, and not against the issue that prompted it, on the conditions ADR-D-0134 states; without a brief, the person directing the work explicitly approves the revision or explicitly waives the approval step (ADR-D-0132). The audit's scope test, which escalates expansion beyond the brief, applies to the revision as to a draft, and each piece the revision adds is asked what it is for and what it costs. No extension is built on the Orchestrator's judgement alone.
-- That reading is of the implementation design. A finding that bears on the design in ADR-D-0130's sense, because acting on it would change what someone experiences from the feature, is still escalated at once as a value question with the part it concerns held, as ADR-D-0130 states.
+- A plan revised or extended mid-run goes back through the gate that admitted it, for what changed, before any of the change is built. The revision is reviewed. Then, under a ratified brief, the plan as it now stands is judged as a whole, and not against the issue that prompted it, on the conditions ADR-D-0136 states; without a brief, the person directing the work explicitly approves the revision or explicitly waives the approval step (ADR-D-0134). The audit's scope test, which escalates expansion beyond the brief, applies to the revision as to a draft, and each piece the revision adds is asked what it is for and what it costs. No extension is built on the Orchestrator's judgement alone.
+- That reading is of the implementation design. A finding that bears on the design in ADR-D-0132's sense, because acting on it would change what someone experiences from the feature, is still escalated at once as a value question with the part it concerns held, as ADR-D-0132 states.
 - Material discoveries are written into the plan record and surfaced at the next report or integration point.
 - Within work already authorized, a discovery that calls for an irreversible or outward-facing action always needs the confirmation of the person directing the work, and so does, without a brief, one that is a change to the design.
 - For a discovery that changes the shape of something other work could rely on, the run makes the change and tells that person in a line, where what it can read settles that nothing relies on it. That person is asked only where that is not settled, which includes where something is found to rely on it; the same holds of whether a consumer exists (ADR-D-0072). Only that confirmation falls away: a change that revises or extends the plan still goes back through the gate above.
-- The initial authorization of a plan and every other consent gate stay governed by their own records (ADR-D-0132, ADR-D-0134).
+- The initial authorization of a plan and every other consent gate stay governed by their own records (ADR-D-0134, ADR-D-0136).
 
 ## Why
 
@@ -47,7 +47,7 @@ A discovered issue reopens the design rather than slipping in, and the risk is t
 
 ## Decision Boundary
 
-Not covered: what a Worker may act on alone, and that everything else it finds waits for the Orchestrator's ruling (ADR-D-0058), and the report shape in which a finding is surfaced; what counts as material for the plan record; what counts as the shape of something other work could rely on, and what it takes for what a run can read to settle that nothing relies on it; how that person is asked and told; the wording of the replan procedure, which the skills own; who makes the value audit's judgement and on what evidence (ADR-D-0127), its position and procedure, which the plugin's text states, and its dispatch (ADR-D-0050); the conditions under which a plan is authorized at all (ADR-D-0132, ADR-D-0134); a small change built without a plan (ADR-D-0138); how a finding bears on the design in what someone experiences, and what follows (ADR-D-0130).
+Not covered: what a Worker decides and does inside its own work, and that what reaches beyond that work goes to the Orchestrator when the Worker meets it (ADR-D-0118), and the report shape in which a finding is surfaced; what counts as material for the plan record; what counts as the shape of something other work could rely on, and what it takes for what a run can read to settle that nothing relies on it; how that person is asked and told; the wording of the replan procedure, which the skills own; who makes the value audit's judgement and on what evidence (ADR-D-0129), its position and procedure, which the plugin's text states, and its dispatch (ADR-D-0050); the conditions under which a plan is authorized at all (ADR-D-0134, ADR-D-0136); a small change built without a plan (ADR-D-0140); how a finding bears on the design in what someone experiences, and what follows (ADR-D-0132).
 
 ## Validation
 
@@ -55,7 +55,7 @@ The decision is broken where:
 
 - something found during authorized work, by whoever found it, was absorbed into the current change as if it had been part of the task, or went ahead without having been read as within the task, a change to the design or a matter for later;
 - any of a revision or extension of a plan was built before the plan review of it had closed with nothing open, or before, under a brief, the value audit of the plan as it then stood had let it through, or, without one, the person directing the work had approved it or waived its approval;
-- a finding that bears on the design in ADR-D-0130's sense was handled as a matter of the implementation design alone;
+- a finding that bears on the design in ADR-D-0132's sense was handled as a matter of the implementation design alone;
 - a material discovery is absent from the plan record, or was not surfaced at the next report or integration point;
 - an irreversible or outward-facing action that a discovery called for was taken without that person's confirmation;
 - a changed shape was built without that person being asked where it was not settled that nothing relies on it, or without that person being told where it was; or that person was asked, under a brief, about one that what the run could read had settled, for no other reason than that it changed a shape.
@@ -68,4 +68,4 @@ The decision is broken where:
 
 ## More Information
 
-Replaces ADR-D-0057 in full. Changed from it: ADR-D-0057 had the confirmation of the person directing the work sought for every discovery that changes the shape of something other work could rely on; this record has that person told where what the run can read settles that nothing relies on it, and asked only where that is not settled. Everything else ADR-D-0057 decided is carried. Source of intent: `docs/coding-agent/briefs/completed/process-principles-in-the-plugin-brief.md`, "The process principles" and "Limits"; for what changed, the brief "Decision records at intent altitude", "Directed during the run". Related: ADR-D-0058 (what a Worker may act on alone), ADR-D-0072 (when that person is asked whether a consumer exists), ADR-D-0132 (the authority on which work starts), ADR-D-0134 (when a ratified brief authorizes a plan), ADR-D-0135 (a change after execution starts needs fresh authorization), ADR-D-0130 (findings that change what someone experiences), ADR-D-0127 (the value audit), ADR-D-0138 (a small change).
+Replaces ADR-D-0057 in full. Changed from it: ADR-D-0057 had the confirmation of the person directing the work sought for every discovery that changes the shape of something other work could rely on; this record has that person told where what the run can read settles that nothing relies on it, and asked only where that is not settled. Everything else ADR-D-0057 decided is carried. Source of intent: `docs/coding-agent/briefs/completed/process-principles-in-the-plugin-brief.md`, "The process principles" and "Limits"; for what changed, the brief "Decision records at intent altitude", "Directed during the run". Related: ADR-D-0058 (what a Worker may act on alone), ADR-D-0072 (when that person is asked whether a consumer exists), ADR-D-0134 (the authority on which work starts), ADR-D-0136 (when a ratified brief authorizes a plan), ADR-D-0137 (a change after execution starts needs fresh authorization), ADR-D-0132 (findings that change what someone experiences), ADR-D-0129 (the value audit), ADR-D-0140 (a small change).
