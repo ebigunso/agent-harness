@@ -22,7 +22,7 @@ Destination:
 - `docs/coding-agent/skill-candidates.md`
 - `docs/coding-agent/skill-drafts/*.md`, when useful
 
-Only edit bundled harness content during an explicit harness-maintenance task.
+By default, edit bundled harness content only during an explicit harness-maintenance task.
 
 ## Create or route to a wrapper skill proposal when:
 - the lesson may belong in a durable first-party governance skill rather than repo-local rules

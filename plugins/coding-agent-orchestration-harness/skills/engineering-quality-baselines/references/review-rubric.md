@@ -7,11 +7,16 @@ It does **not** replace required validation, tests, or policy gates.
 
 - Scope is clear and change size is proportional to the problem.
 - Every contract change is intentional; nothing is broken or preserved by accident.
-- Risks, assumptions, and follow-up items are visible.
+- Assumptions and follow-up items are visible.
+- Nothing is present that should not be.
 
 ## Symmetric checks
 
-Each pair below has two failure directions. Checking only the familiar direction and passing the other by default is an incomplete review, not a pass.
+Each pair below has two failure directions. Checking only the familiar direction and passing the other by default is an incomplete review, not a pass. What is present that should not be weighs the same as what is missing, and a finding that asks for something to be added names the case that arises; without one, nothing is added ([core-principles.md](core-principles.md#4-check-first-guard-only-a-case-that-arises)).
+
+Guards:
+- Flag a case that arises and that nothing covers.
+- Flag a guard, in code or in text, for a case that does not arise or that something else already covers.
 
 Compatibility:
 - Flag consumer-visible behavior or contracts broken without stated intent.

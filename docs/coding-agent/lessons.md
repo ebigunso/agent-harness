@@ -39,6 +39,15 @@ Purpose:
 
 ## Entries
 
+## 2026-11-24 — Before relying on a value audit, check which copy of the mandate the Auditor read
+
+When: a value audit verdict comes back and is about to be acted on, in a run whose branch changes the harness's own references
+Waits for: the person's answer, asked 2026-11-30
+What happened: in the run "Lessons keep their purpose" two closeout audits on one day read different copies of `value-audit-mandate.md`: one the main checkout's, one the plugin installed in the account (1.5.0, four minor versions behind the branch). The fixed dispatch template names the mandate by skill and reference and not by copy, and the Auditor starts outside the working tree under audit. The older copy has no step for the machine's record, so that audit did not read it. The Auditor said which copy it read in its verdict, and the Orchestrator recorded it when acting on the review of the closeout commits. Kind of cause: the tool or process made it easy. Evidence: `docs/coding-agent/plans/completed/lessons-keep-their-purpose-plan.md`, Progress Log entries "Closeout value audit returned" (the verdict, before its record) and "Review of the closeout commits" (its Orchestrator rulings).
+A repeat would cost: a verdict graded under rules the run itself has changed, with nothing in the verdict to show it unless the Auditor says which copy it read.
+Seen again: 2026-11-30, the plan-draft audit of the run "What is written earns its place" read the installed copy (1.5.0) again.
+Proposal: one sentence in the plugin's `value-audit-mandate.md`, where the Auditor reads first: the mandate it follows is the copy in the working tree under audit, the tree the plan's path names. What it prevents: a verdict graded under rules the run itself has changed, with nothing in the verdict to show it. What would let it go: the dispatch starting the Auditor in the working tree under audit.
+
 ## 2026-04-26 - Keep Skill Content Version Agnostic  [tags: skill-maintenance, assumptions]
 
 Context:

@@ -88,6 +88,10 @@ The Orchestrator and Counsel choose where research goes by this rule alike. It a
 5. Where no recorded option fits the work type, dispatch the Researcher as a subagent on the dispatcher's own model, say so, and record what it showed with the date. A fitting option that is unavailable when the dispatch is due goes first by Tiers and fallback; this step takes the research as well where that rule leaves it no option to run on, so research never waits. The Orchestrator records it; Counsel, which never edits rule files, passes its observation to the Orchestrator.
 6. Research may still be skipped where the harness allows a skip (for the Orchestrator, the waiver of the `orchestration-harness` Research Dispatch Gate); the waiver then says what was read instead, so a reviewer can judge whether reading was enough.
 
+## A view from another model
+
+- A view asked of a model other than the author's, as a review or as advice, asks what to cut as well as where the draft fails. Asked only where it fails, a reader returns additions, and each is weighed at the spot where it was noticed rather than against the whole it would join.
+
 ## Prose quality
 
 - User-facing prose (records, lessons, skill text, PR bodies) is human-readable writing in the Worker's reason. When it was authored on an option that reason does not fit for writing, it receives a rewording pass on an option that does, before finalizing, without semantic change.

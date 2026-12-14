@@ -33,7 +33,7 @@ Run plugin validators from `plugins/coding-agent-orchestration-harness/` unless 
 
 - Preserve role boundaries in the orchestration harness unless a task explicitly requires changing them.
 - Only the Orchestrator edits `docs/coding-agent/rules/*.md`.
-- Keep shared workflow semantics in skills/references; runtime adapters should route to shared skills rather than inline full checklists, with one deliberate exception: role workflow/output contracts are replicated into each runtime's instruction block per `runtime-adapter-contract` (edit all three copies together and confirm sync).
+- Keep shared workflow semantics in skills/references; runtime adapters should route to shared skills rather than inline full checklists, and each runtime's definition of a role says who the role serves, what it is for, its pointers and its hard lines, per `runtime-adapter-contract` (edit every runtime's copy together and confirm they agree).
 - Do not add a universal repository quality-gate runner that assumes arbitrary target repositories use a specific language or task runner.
 - Do not treat untracked files as baseline or stage them silently.
 - Content under `plugins/` is consumer-facing operating text only: no maintainer notes, removal history, tombstones, or references to `docs/` paths absent from the plugin package. Maintainer invariants and decision rationale belong in `docs/coding-agent-orchestration-harness/decisions/` and `docs/coding-agent/lessons.md`.
