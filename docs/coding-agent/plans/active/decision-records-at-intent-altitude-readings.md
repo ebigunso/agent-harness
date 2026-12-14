@@ -836,6 +836,32 @@ Item | reading | statement relied on
 - Whether an unbriefed goal envelope starts on a waiver or a relay: raised, unchanged | needs the owner | no statement settles it; the note says so
 - Building with parallel Writing Workers, an Astra Reviewer through Orca, the Fable Auditor | covered | `docs/coding-agent/rules/common.md` as of 32dad2f8, and his words of 2026-12-15 on dispatch through Orca
 
+#### Comparison lines of the corrections plan's draft verdict, 2026-12-15
+
+- Reading compared:
+  - Correcting discrepancies before acceptance (covered): agrees with `cited`. The Orchestrator rests it on the relayed words of 2026-12-15, which the brief does not carry; the audit rests it on the brief's constraint and pass condition.
+  - Sole-reason discount: diverges. The Orchestrator read `extends`; the audit graded `ask-now`. The Orchestrator's own reading says "a changed outcome" and "Counsel's message ... (its own direction, not his words)".
+  - Standing approval counts for its act and overrules no separate condition: diverges, `extends` against `ask-now`, on the same ground.
+  - Other wording corrections of Tasks 1 to 4 (covered): agrees.
+  - Split tests (covered): agrees.
+  - Sidecar occasions and `index.md` (covered): agrees.
+  - Replan special case (covered): agrees.
+  - Rule dates: diverges, `covered` on a rulebook rule against `inferred` from the engineering philosophy; a rule is not a value document.
+  - Unbriefed goal envelope raised: diverges in label only. The Orchestrator read `needs the owner` on the question itself; the audit graded the plan's decision to raise and not change as `cited`.
+  - Parallel Workers, Astra Reviewer, Fable Auditor: diverges, `covered` on `common.md` against `inferred`.
+  - Posting replies on the review threads: unread.
+  - Pull request description update, the push, DoD 4, the three planner-added requirements, the non-goals on outside records, acceptance and the seven records, the assumption, Task_5 and the two Decision Log entries: unread.
+- Findings compared: none found. No finding is recorded for this plan and position, and no item line notes a departure from a means.
+
+
+### The corrections before acceptance, plan draft, again
+
+The readings above stand for the items unchanged, with these changed:
+
+- Counsel's two proposed changes (the sole-reason discount; a standing approval as authority for its act only) are taken out of the plan and raised to the owner through Counsel | needs the owner, as raised and not built | the brief's constraint: "where a check finds a decision itself wrong, stale or contradicted, that is a value question for the owner through Counsel, not a rewrite"
+- ADR-D-0129's Decision states that a grade may be supported by an accepted standing approval, as its own Validation and ADR-D-0052 already have; ADR-D-0131 and ADR-D-0145 point to ADR-D-0075 and ADR-D-0085 for limits those records decide | covered | the same constraint; ADR-D-0052: "A verdict supports each grade by quoting a value document or an accepted standing approval"
+- Review threads answered in the run record and the pull request description, no reply posted on GitHub | covered | the standing approval in `common.md` covers publishing the branch and opening pull requests, and names no message on a thread
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
