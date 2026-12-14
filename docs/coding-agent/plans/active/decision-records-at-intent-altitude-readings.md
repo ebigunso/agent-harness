@@ -961,6 +961,14 @@ The readings above stand for the items unchanged, with these added:
 - `Reading compared: Task_1 agrees. Task_2 agrees. Task_3 diverges: read as covered whole; the records part is cited, the plugin's delivery is inferred and marked direction. ADR-D-0097:26 flagged and not rewritten agrees, on the ratified constraint under What the work gives and not on the inferred sentence the reading quotes. Task_4 diverges in part: the consultation is cited; who decides a trade-off is inferred. Task_5 diverges: read as covered, graded inferred. Task_6 diverges: read as covered on the brief's sentence under the third answer, which the reading itself marks as Counsel's inference; graded ask-now for both the record and the plugin part, because that sentence carries no ratification record and the item changes an accepted record's outcome beyond the three answers. Neon's broadening of a standing approval's support, named to Counsel and not made, diverges: read as needs the owner; the disposition as the plan makes it (kept narrow, the broadening not made and named to Counsel) is graded inferred and marked direction, and the broadening itself is not an item of this plan. Changes named in More Information diverges: read as covered, graded inferred. Nothing accepted, retired or merged agrees. Every other item is unread.`
 - `Findings compared: no finding is recorded for this plan in the part of the Findings section read, and no departure from a means is noted on an item line; nothing to compare`
 
+### The owner's three answers, plan draft, third (the delivery through Counsel and ADR-D-0148 held)
+
+The readings above stand, with these changed:
+
+- The delivery through Counsel and ADR-D-0148, held and not built, the question with the owner through Counsel | needs the owner | the brief: "where a check finds a decision itself wrong, stale or contradicted, that is a value question for the owner through Counsel, not a rewrite"
+- Task_3's plugin part: the owner-experience filter does not reject a design finding, nothing else changed | extends | the brief: "A change to what people experience from the feature reaches the person directing the work, even if that person never uses it."
+- The set at 32 | covered | brief, the note on record numbers
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
