@@ -886,6 +886,40 @@ The readings above stand for the items unchanged, with these changed:
 - Task_6: the action stated as waiting for its moment does not count against the unit when that waiting is the only reason it would be held; any other reason holds it; the action always waits | covered | the owner's word of 2026-12-15 as Counsel relays it, "I'd like it checked against the original intent and modified or trimmed accordingly"; the source brief of the record, `value-level-operation-brief.md`: "a brief covers the intent, not the moment"; the brief's constraint that the decision does not change, the plugin's text having carried the qualification since its first implementation
 - The second raised change (a standing approval as authority for its act only) stays out, pending with Counsel | needs the owner | his word of 2026-12-15 as relayed: "Bring me the decisions in experience terms instead."
 
+#### Comparison lines of the corrections plan's draft verdict, 2026-12-15, third
+
+- Reading compared (the readings under "The corrections before acceptance, plan draft, third (Task_6 added)" with the unchanged ones above it; the plan's Context section does not name the readings file, which was found by the run's name at `<working tree>\docs\coding-agent\plans\active\decision-records-at-intent-altitude-readings.md`):
+  - Task_6 (covered): diverges. Orchestrator: covered, on the owner's word of 2026-12-15 as relayed, the source brief of the record and "the brief's constraint that the decision does not change". Auditor: `ask-now`; the relayed word is not in the brief, the completed source brief is not a governing document, and the plan itself names a case the accepted words decide otherwise.
+  - The second raised change stays out (needs the owner): diverges in label only. Auditor: `cited` for the decision to leave it out and raise it.
+  - Correcting the discrepancies before acceptance (covered): agrees with `cited`. The reading rests on relayed words the brief does not carry; the grade rests on the brief's constraint and pass condition.
+  - ADR-D-0129's Decision on standing approvals and the pointers from ADR-D-0131 and ADR-D-0145 (covered): agrees.
+  - Review threads answered in the run record and the pull request description, no reply posted (covered): agrees.
+  - Other wording corrections of Tasks 1 to 4 (covered): agrees.
+  - Split tests for ADR-D-0128 and ADR-D-0138 (covered): agrees.
+  - Sidecar occasions and `index.md` (covered): agrees.
+  - Replan special case (covered): agrees.
+  - Rule dates: diverges. Orchestrator: covered, on a rulebook rule. Auditor: `inferred`, from the engineering philosophy; a rule is not a value document.
+  - Unbriefed goal envelope raised and unchanged: diverges in label only. Orchestrator: needs the owner, on the question. Auditor: `cited`, for the decision to raise and not change.
+  - Parallel Workers, Astra Reviewer, Fable Auditor: diverges for the parallel design. Orchestrator: covered, on `common.md`. Auditor: `inferred`. The model choices are no item of the auditor's.
+  - Unread: DoD 3; DoD 4; the three planner-added requirements; the non-goals on outside records, acceptance and retirement, the plugin version and the seven records; the assumption; Task_1's acceptance on no new split or join; Task_5; the push; the five Decision Log entries.
+- Findings compared: no finding is recorded for this plan and position, and no item line notes a departure from a means. The five findings of earlier units under `Findings`: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial. Task_2 of the raised plan, the goal-mode wave's finding, BUNDLE-W1-F1 and the census's counts: agrees.
+
+### The corrections before acceptance, closeout
+
+Item | reading | statement relied on
+
+- Each correction to ADR-D-0119, 0120, 0123, 0124, 0127, 0128, 0129, 0131, 0132, 0134, 0136, 0138, 0140, 0144, 0145 and ADR-I-0008, as reviewed with nothing open | covered | the brief's constraint: "The decisions themselves do not change. The work moves altitude, not outcome"; each Worker and the rigorous review report no case decided differently from the old record
+- ADR-D-0146 split from ADR-D-0128, ADR-D-0147 from ADR-D-0138, each clause binding under every alternative its record weighs | covered | the brief: "A clause that would still bind with the first gone is a decision of its own"; his answer of 2026-11-25, "Plain, with the fold."
+- ADR-D-0128's file renamed to its narrowed title | extends | the brief: a record "can say what it decides from its title"
+- ADR-D-0133 restored, its customer-only case raised to the owner through Counsel | needs the owner, as raised and not changed | the brief's constraint quoted above
+- The plugin's sidecar occasions and `index.md` | covered | his answer of 2026-11-25 on ADR-D-0024: "never as a step of a task that is not about the rules"
+- `lifecycle-gates.md`:75 | covered | his answer of 2026-11-25 on ADR-D-0057: "He is asked only where that cannot be settled."
+- Task_6 held, not built, its question with Counsel | needs the owner | the third plan-draft verdict
+- The standing-approval change and the unbriefed goal envelope, raised and not built | needs the owner | the brief's constraint
+- Review threads answered in the run record, no reply posted on GitHub; the pull request's description brought to 32 records at the push | covered | the standing approval in `common.md`: "A finished, reviewed run may publish its branch and open pull requests in this repository without asking first."
+- The lesson on reading the source brief where old records conflict | extends | engineering philosophy section 2: "A guess is not written as a finding."
+- The set named for acceptance, 32 records, ADR-D-0119 to ADR-D-0147 and ADR-I-0008 to ADR-I-0010 | covered | brief, Limits: "Acceptance is by name"
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.

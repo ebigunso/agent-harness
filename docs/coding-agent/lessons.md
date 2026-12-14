@@ -1847,6 +1847,26 @@ Prevention:
 Evidence:
 - Pull request 113's review comment on ADR-D-0120; commit 6d96a981.
 
+## 2026-12-15 - Where Old Records Conflict On A Point, The Source Brief They Name Settles The Reading  [tags: review, decision-records]
+
+Context:
+- A correction to ADR-D-0133 widened whose experience decides whether a departure from a means is raised, from the person directing the work to anyone using the feature.
+
+Symptom:
+- The Worker rested the change on ADR-D-0053:24 and ADR-D-0054:53, which say "someone"; ADR-D-0054:28 and the ratified source brief the record names say "you". The rigorous review held it as a changed decision.
+
+Root cause:
+- The old records were weighed against each other, and the source brief the record names was not opened.
+
+Fix:
+- ADR-D-0133 restored to its earlier text; the conflict raised to the owner through Counsel.
+
+Prevention:
+- Where old records disagree on a point a correction touches, the source brief the record names is read before either reading is taken; if they still disagree, the case is reported and the record is not edited.
+
+Evidence:
+- `docs/coding-agent/plans/active/decision-records-at-intent-altitude-corrections-plan.md`, Progress Log of 2026-12-15; commit c405feca.
+
 ## Promotion drain note (2026-10-16)
 
 Removed from this log on 2026-10-16, each prevention line already held by a rule or a plugin skill:

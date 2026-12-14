@@ -101,3 +101,13 @@ State is one of: not yet; demonstrated (with how to observe); ready for the owne
 | Small change, in the same file: ADR-D-0134's clause on an irreversible or outward-facing action stands as a record of its own (now ADR-D-0145); main merged and the set renumbered ADR-D-0119 to ADR-D-0145 | done 2026-12-14 (review APPROVED after two rounds of fixes; the second closing audit, after main moved, holds nothing; pull request 122) | Scenarios as that verdict states them, in the changes file. |
 | Small change, in the same file: two pointers left by the renumbering, and Counsel's notes of 2026-11-24 and 2026-11-25 | done 2026-12-14 (review APPROVED after two rounds; the third closing audit holds nothing, after his answers on the branches and the working tree of pull request 113 stood in the brief; pull request 122) | Scenarios as that verdict states them, in the changes file. |
 | `docs/coding-agent/plans/active/decision-records-at-intent-altitude-corrections-plan.md`: corrections before acceptance, from Counsel's research note and the open review threads | built 2026-12-15; review and closing audit to come | Scenarios as its closing verdict states them. |
+
+## Review threads on pull request 122, 2026-12-15
+
+Answered here and in the pull request's description; no reply is posted on GitHub and no thread resolved there, which waits for the owner.
+
+- ADR-D-0143, the plugin's text still opening the sidecar during tasks not about the rules: fixed. `bootstrap-lifecycle.md`, `rule-suite-fast-path.md` and `rule-suite-templates.md` open it only for lifecycle work on the rules; a refresh an edit calls for is work of its own; the readiness check for CI, build and instruction edits stays, made without opening it; `docs/coding-agent/rules/index.md` mirrors the template. The record is unchanged.
+- `lifecycle-gates.md`:75, the special case asking the person unconditionally: fixed. The person is asked only where step 3 pauses, and what depends on it waits; otherwise a line in the next report; either way the change goes back through step 4.
+- `docs/coding-agent/rules/orchestrator.md` and `worker.md`, `last_updated`: fixed, set to 2026-12-08, the date of their edit (40cabe3a). `common.md` carries main's later date.
+- ADR-D-0145, the pull request's title and description still naming 29 records: fixed before this unit; the description is brought to the 32 records at this unit's push.
+- The five threads of 2026-12-08 were fixed in d7ffef0b and are resolved.
