@@ -2,7 +2,7 @@
 rule_schema_version: 2
 suite_id: "rules-20260513-b80f05e"
 rule_file: "orchestrator"
-last_updated: "2026-11-13"
+last_updated: "2026-12-08"
 ---
 
 # Orchestrator Repository Rules
