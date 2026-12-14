@@ -19,18 +19,19 @@
 - A pointer to another record is checked against that record's Decision and Not covered. Needed because: reviews of this run found pointers to records that do not hold the clause.
 
 ## Scope / Non-goals
-- Scope: ADR-D-0129, 0131, 0132, 0133, 0136, 0145; a plugin reference only where it contradicts the record as ratified, named in the Decision Log before it is changed.
+- Scope: ADR-D-0129, 0131, 0132, 0133, 0136, 0145; `plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/value-level-operation.md` and `plugins/coding-agent-orchestration-harness/skills/counsel/SKILL.md` for the third answer's delivery; any other plugin reference only where it contradicts a record as ratified, named in the Decision Log before it is changed.
 - Non-goals:
   - The corrections plan's held Task_6, which this plan's Task_1 replaces.
   - Whether an unbriefed goal envelope starts on a waiver or a relay (ADR-D-0134, ADR-D-0137): raised, unchanged.
   - Acceptance, retirement of the old records, the plugin version, the merge: they follow his word.
 
 ## Design
-- Chosen: three parallel writing tasks, one per answer; then one Neon session challenges the three drafts as a set for complexity and representation; the Orchestrator decides what is taken, and anything that would change an outcome beyond the answers goes to Counsel. No alternative required beyond that consultation, which is the owner's request.
+- Chosen: three parallel writing tasks, one per answer; then one advisory Neon session challenges the three drafts as a set for complexity and representation. The Orchestrator integrates what is editorial; a proposal that trades something off against the owner's objectives goes to Counsel even where no outcome changes (`docs/coding-agent/rules/common.md`, Researcher: "Whether what a Neon proposal gives up is worth it against the owner's objectives is Counsel's call"); one that would change an outcome beyond the answers goes to the owner through Counsel and is not made. No alternative required beyond that consultation, which is the owner's request.
 
 ## Context (workspace)
 - Governing brief: `docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md`, amended by Counsel with the owner's answers of 2026-12-15 (b7fd6de0): "Go ahead with those three, then bring me back the final set. Try out the Neon consultation idea in this work where applicable, so we can also test if that helps."
 - Branch `feature/2026-12-08/decision-records-final-set` in `<working tree>`, after c30e5e40.
+- Run record: `docs/coding-agent/plans/active/decision-records-at-intent-altitude-run.md`. Readings file: `docs/coding-agent/plans/active/decision-records-at-intent-altitude-readings.md`.
 - Models, `docs/coding-agent/rules/common.md`: writing Workers on Claude Opus 5.5 at high reasoning effort; Gemini 4 Neon at high reasoning effort through Orca for the challenge; the rigorous review to GPT-6.3 Astra at high reasoning effort through Orca; the Auditor on Fable 5.2 at high reasoning effort.
 
 ## Open Questions (max 3)
@@ -48,9 +49,10 @@
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0145-*.md
 - depends_on: []
 - description: |
-  The brief's first answer: a unit can plan for an action that will need permission later; the action waits for that permission; the work undertaken must still be justified by what was agreed; a plan to ask before the action settles when to ask, and leaves any other question on it, such as a conflict between statements, unanswered; work that relies on the answer waits for it; the Orchestrator decides how to arrange the rest. Write it into ADR-D-0145 (Decision, Why, Validation) and ADR-D-0136 (lines 26, 31, 35, 46, 53 as each needs), so that stating the action as waiting answers only its timing. More Information of each names the change from ADR-D-0065:32 and the case (an action stated as waiting that is also held for another reason), on the owner's word of 2026-12-15.
+  The brief's first answer: a unit can plan for an action that will need permission later; the action waits for that permission; the work undertaken must still be justified by what was agreed; a plan to ask before the action settles when to ask, and leaves any other question on it, such as a conflict between statements, unanswered; work that relies on the answer waits for it; the Orchestrator decides how to arrange the rest. Write it into ADR-D-0145 (Decision, Why, Validation) and ADR-D-0136 (lines 26, 31, 35, 46, 53 as each needs), so that stating the action as waiting answers only its timing. The second answer meets this one at ADR-D-0136:26: an action an accepted standing approval in effect covers is supported, for its authority, by that grant as far as the grant settles it (ADR-D-0129, ADR-D-0131, `value-audit-mandate.md`:57-58,68), while the work around it still needs a value document's support, and separate holds, acceptance and merge stay. More Information of each names the change from ADR-D-0065:26 and :32 and the cases (an action stated as waiting that is also held for another reason; an action covered only by an accepted standing approval), on the owner's word of 2026-12-15.
 - acceptance:
   - The records say the answer and nothing beyond it; the change is named.
+  - Checked: an action held only because it waits for its moment does not count against the unit; one also held for another reason does, and work relying on that answer waits; an action covered only by an accepted standing approval for what that approval was given for counts as supported for its authority and for nothing else; the action waits in every case where no standing approval covers it.
 - validation:
   - kind: command
     required: true
@@ -68,9 +70,10 @@
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0131-*.md
 - depends_on: []
 - description: |
-  The brief's second answer: an accepted standing approval is evidence of what its giver has already decided; the general decision states whose authority it carries and what makes it trustworthy; what each approval settles depends on what it was given for, which the entry states; acceptance and merge that keep their own decision still wait. Write it into ADR-D-0131 (Decision, Why, Not covered, Validation) and ADR-D-0129's line on what a standing approval supports. More Information names any case decided differently from ADR-D-0052, on the owner's word of 2026-12-15.
+  The brief's second answer: an accepted standing approval is evidence of what its giver has already decided; the general decision states whose authority it carries and what makes it trustworthy; what each approval settles depends on what it was given for, which the entry states; acceptance and merge that keep their own decision still wait. Write it into ADR-D-0131 (Decision, Why, Not covered, Validation) and ADR-D-0129's line on what a standing approval supports, coordinated with Task_1 at ADR-D-0136:26. More Information names any case decided differently from ADR-D-0052, on the owner's word of 2026-12-15.
 - acceptance:
-  - As Task_1.
+  - The records say the answer and nothing beyond it; the change is named.
+  - Checked: a grant counts for the decision it was given for and for no unrelated one; acceptance of a record, a change to a philosophy, plan approval, a merge and a goal run's result keep their own decision.
 - validation:
   - kind: command
     required: true
@@ -86,11 +89,14 @@
 - owns:
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0132-*.md
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0133-*.md
+  - plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/value-level-operation.md
+  - plugins/coding-agent-orchestration-harness/skills/counsel/SKILL.md
 - depends_on: []
 - description: |
-  The brief's third answer: a departure from a means in the brief uses the same test as other design findings; a change to what people experience from the feature reaches the person directing the work, even if that person never uses it; the cost of the improvement has no bearing; the run settles changes to its own mechanics, such as how it counts progress. Write it into ADR-D-0133 (lines 27, 55-56 and whatever else says "that person would experience") and check ADR-D-0132 says the same. More Information names the change from ADR-D-0054:28 and the case (a change only a customer experiences, in a part the person directing the work never uses), on the owner's word of 2026-12-15.
+  The brief's third answer: a departure from a means in the brief uses the same test as other design findings; a change to what people experience from the feature reaches the person directing the work, even if that person never uses it; the cost of the improvement has no bearing; the run settles changes to its own mechanics, such as how it counts progress. Write it into ADR-D-0133 (lines 27, 55-56, and the reasons and revisit lines at 33, 39-40 and 62 where they say the person's own experience, keeping their unrelated triggers) and check ADR-D-0132:23-27 says the same. The plugin's delivery: `value-level-operation.md`:63-64 already detects such a finding, but :95 and `counsel/SKILL.md`:79 can send it back to the Orchestrator because its options do not differ in what the owner would experience; for this class of finding only, a design finding reaches the owner as :64 states, whatever the owner personally uses; other judgement calls keep their test. ADR-D-0097:26 (accepted) reads the same test; it is reported for Counsel and not rewritten. More Information names the change from ADR-D-0054:28 and the case (a change only a customer experiences, in a part the person directing the work never uses), on the owner's word of 2026-12-15.
 - acceptance:
-  - As Task_1.
+  - The records and the plugin's delivery say the answer and nothing beyond it; the change is named.
+  - Checked: a change only a customer experiences, in a part the person directing the work never uses, reaches that person; a change to the run's own mechanics (how it counts progress) does not; cost is not the measure.
 - validation:
   - kind: command
     required: true
@@ -112,9 +118,10 @@
   - docs/coding-agent-orchestration-harness/decisions/ADR-D-0145-*.md
 - depends_on: [Task_1, Task_2, Task_3]
 - description: |
-  A Gemini 4 Neon session at high reasoning effort, started through Orca, reads the three answers in the brief and the drafts, and challenges how they are represented: accumulated complexity, constraints taken as given, what can be removed, bolder alternatives. The Orchestrator records the drafts' approach, each proposal, and what is taken or kept and why, and has what is taken written by the Worker that drafted the record. A proposal that would change an outcome beyond the answers goes to Counsel and is not made.
+  A Gemini 4 Neon session at high reasoning effort, started through Orca, reads the three answers in the brief and the drafts, and challenges how they are represented: accumulated complexity, constraints taken as given, what can be removed, bolder alternatives. The drafts Neon reads are pinned by a commit before it starts. The Orchestrator records the drafts' approach, each proposal, and what is taken or kept and why, and has what is taken written by the Worker that drafted the record. A proposal that trades something off against the owner's objectives goes to Counsel even where no outcome changes; one that would change an outcome beyond the answers goes to the owner through Counsel and is not made. Each affected record's `consulted` keeps its prior entries and adds the models that discussed or wrote this change, Gemini 4 Neon where its proposal was taken.
 - acceptance:
-  - The consultation and its dispositions are in the Decision Log.
+  - The consultation and its dispositions are in the Decision Log, with the pinned commit.
+  - Final check across the six records, their unchanged text and the plugin's handoffs: the cases checked in Tasks 1 to 3 still hold.
 - validation:
   - kind: command
     required: true
@@ -138,6 +145,7 @@
 
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-12-15: The corrections plan's Task_6 is replaced by Task_1 here, on the owner's answer.
+- 2026-12-15: Plan review (GPT-6.3 Astra through Orca): six open, all taken in: the standing-approval interface at ADR-D-0136:26 given to Task_1 with Task_2; the plugin's delivery of a customer-only design finding (`value-level-operation.md`, `counsel/SKILL.md`) owned by Task_3, ADR-D-0097:26 flagged for Counsel; a Neon trade-off goes to Counsel; ADR-D-0133's reasons and revisit lines; the drafts pinned and `consulted` kept; Context and concrete acceptance checks.
 
 ## Notes
 - None.
