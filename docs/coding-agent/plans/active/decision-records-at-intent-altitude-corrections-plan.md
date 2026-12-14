@@ -230,6 +230,8 @@
   > - Human-only conditions pending: none marked. The brief's two pass conditions carry no agent-checkable or human-only mark. Acceptance of the set by name stays the owner's (brief, Limits).
   > - Scenarios: none
 
+- 2026-12-15: The revision reviewed by the same Codex session: two open, both taken in; closed with nothing open at 4d928b74. The reading for the revision is in the readings file. New plan-draft audit dispatched, same template, `Changes since: none`.
+
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-12-15: Plan review (GPT-6.3 Astra through Orca) found six open; all taken into the tasks: the sole-reason discount reaches ADR-D-0136's coverage and no-hold lines too; ADR-D-0085 kept for outward acts in a goal run; ADR-D-0132 for audited and unaudited goal runs; the ADR-D-0128 and ADR-D-0138 split candidates tested; `rule-suite-templates.md` and `index.md` added for ADR-D-0143; independent work only in `lifecycle-gates.md`.
 - 2026-12-15: Re-planned on the plan-draft verdict. The two `ask-now` items are taken out of the plan: thread replies on GitHub are not posted (Definition of Done); Counsel's two proposed changes are raised to the owner through Counsel and not built (Non-goals, Task_1). The revision goes to plan review and a new plan-draft audit.
