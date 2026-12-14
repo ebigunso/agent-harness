@@ -228,6 +228,8 @@
 
 - 2026-12-15: Wave 1: three Workers on Claude Opus 5.5 at high reasoning effort, all done, validator, smoke tests and `git diff --check` passing. Task_1: ADR-D-0136:10,26,31,35,46,53,64 and ADR-D-0145's Decision (one line split in three), Why, Validation, Not covered, More Information; two cases changed from ADR-D-0065, each named. Task_2: ADR-D-0131 (title, fork, a Decision line, Why, a rejected alternative, Not covered, Validation, More Information) and ADR-D-0129:24,46,53,64; one case changed from ADR-D-0052, named. Task_3: ADR-D-0133:27,33,39-40,55-56,62,68 and ADR-D-0132:23, `value-level-operation.md`:95, `counsel/SKILL.md`:79; one case changed from ADR-D-0054, named. These drafts are pinned for the Neon consultation at the next commit.
 
+- 2026-12-15: The revision's plan review closed with nothing open at e9b63ef4, after six and then three findings. Reading written. Plan-draft audit dispatched, same template, `Changes since: none`.
+
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-12-15: The corrections plan's Task_6 is replaced by Task_1 here, on the owner's answer.
 - 2026-12-15: Plan review (GPT-6.3 Astra through Orca): six open, all taken in: the standing-approval interface at ADR-D-0136:26 given to Task_1 with Task_2; the plugin's delivery of a customer-only design finding (`value-level-operation.md`, `counsel/SKILL.md`) owned by Task_3, ADR-D-0097:26 flagged for Counsel; a Neon trade-off goes to Counsel; ADR-D-0133's reasons and revisit lines; the drafts pinned and `consulted` kept; Context and concrete acceptance checks. Re-review: three narrower points taken in (the support test kept as it is on audited sides; the four exclusions and the merge cases tested; Neon credited wherever consulted).
