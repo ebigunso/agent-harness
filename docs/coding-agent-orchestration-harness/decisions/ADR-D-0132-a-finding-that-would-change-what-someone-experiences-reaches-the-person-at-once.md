@@ -20,7 +20,7 @@ Someone who handed over a design wants to hear of a better one while there is st
 ## Decision
 
 - Anything noticed during a run that suggests a better design exists is recorded as a finding, with the Orchestrator's reading of it: it bears on the design, or it is trivial.
-- A finding bears on the design when acting on it would change what someone experiences from the feature. What acting on it would cost is not the measure, in either direction: a finding is neither raised nor withheld for being cheap or expensive to act on. The test is the same for every finding, whatever it is a finding about.
+- A finding bears on the design when acting on it would change what someone experiences from the feature, whether or not the person directing the work uses what it would change. What acting on it would cost is not the measure, in either direction: a finding is neither raised nor withheld for being cheap or expensive to act on. The test is the same for every finding, whatever it is a finding about.
 - A finding the Orchestrator reads as bearing on the design is a question that needs the decision of the person directing the work. The Orchestrator escalates it at once as a value question, as it escalates any question that needs that person, and the escalation carries the question and not an account of the run.
 - While that person decides, the Orchestrator holds the part of the work the finding concerns, and only that part: work the finding does not concern goes on.
 - A finding read as trivial is not escalated as a question about the design, however cheap acting on it would be; it stays in the run's records.
