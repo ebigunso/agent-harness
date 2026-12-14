@@ -148,6 +148,13 @@ His words of 2026-12-14 on what this run left behind once pull requests 113, 114
 - Nothing else of this run is deleted by those words. *(inferred)*
 - The 24 lines of Counsel's notes that the working tree held were saved first and are kept in the run's notes file. *(Counsel's statement of fact, its own)*
 
+His answer of 2026-12-14 to the closing audit's question on the working tree of pull request 113, put to him by Counsel in the audit's words: "The folder on your machine that held the work of closed pull request 113 has been removed, with anything in it that was never committed apart from Counsel's 24 lines of notes. Your words to Counsel named the closed branches. Did you mean that folder removed as well, and was anything in it to be kept?" With it Counsel told him what it had seen before the removal: git showed one changed file in that folder, the notes file, and nothing untracked. Quoted whole: "I figured there was nothing unsaved left there, so told to delete that as well."
+
+- He meant the working tree of pull request 113 removed as well, and he told the Orchestrator session so himself. **gives** *(told 2026-12-14, the words above)*
+- He named nothing in it to be kept. *(inferred from the words above)*
+
+A note on record numbers, 2026-12-14, Counsel's statement of fact and no statement of his. The entries above dated 2026-12-08 and 2026-12-14 name the proposed records by the numbers they had on the day. Pull request 119 then merged and took ADR-D-0117 and ADR-D-0118, so in pull request 122 as it now stands every ADR-D number of the proposed set is two higher than in those entries (the ADR-D-0134 of those entries is ADR-D-0136, ADR-D-0122 is ADR-D-0124, ADR-D-0139 and ADR-D-0140 are ADR-D-0141 and ADR-D-0142), the clause set apart by his answer of 2026-12-14 is ADR-D-0145, and the ADR-I numbers did not move. The set he is asked to accept is ADR-D-0119 to ADR-D-0145 and ADR-I-0008 to ADR-I-0010, as pull request 122 lists them; an acceptance names the records by those numbers.
+
 ## Limits
 
 - The work runs beside the two runs in progress, as he asked, and lands by its own acceptance. **constraint** *(told 2026-11-02: "as a parallel task")*
