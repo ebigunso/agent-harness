@@ -294,7 +294,7 @@ The readings under the first closeout heading stand for the changes of Tasks 1 t
 - Task_11 result: the Worker's sentence not measurable within the bound, the DoD line on the second measurement unmet for it, said at closeout | needs the owner | brief, second statement ("each on a fixture on which failing is possible"); the plan's bound is the Orchestrator's
 - Task_11 result: the Orchestrator's sentence, 0 of 8 counted failures | covered | brief, second statement
 - Task_12 closed with nothing added | covered | brief: "a sentence shown needed goes in before the merge"
-- Task_10: ADR-D-0019 and ADR-D-0058 retired, ADR-D-0153 and ADR-D-0154 accepted and numbered, pointers repaired, the six pointers under superseded/ included | covered | brief: "The record that replaces it reaches him by name"; his acceptance of 2026-11-30
+- Task_10: ADR-D-0019 and ADR-D-0058 retired, ADR-D-0117 and ADR-D-0118 accepted and numbered, pointers repaired, the six pointers under superseded/ included | covered | brief: "The record that replaces it reaches him by name"; his acceptance of 2026-11-30
 - ADR-D-0057's two lines reworded on his word, its decision untouched | covered | his word of 2026-11-30, the plan's acceptance ask
 - Record numbers 0153 and 0154, past the open pull requests' 0117 to 0152 | extends | engineering philosophy §2
 - Trial sessions past the trust dialog in throwaway folders | covered | brief, third statement
@@ -310,7 +310,7 @@ Reading compared:
 - Merge: agrees (`needs the owner` against `ask-now`).
 - Strengths, Recommendations and Next Steps gone, the Researcher's merged sections: diverges (the Orchestrator read `extends`; graded `cited`).
 - The trials' routes and model choices (Task_7), and the Orchestrator's sentence on Opus 5.5 alone (Task_11): diverges (read `covered` within the trials lines; graded `inferred`).
-- Task_10, ADR-D-0058 retired and ADR-D-0154 accepted: diverges (read `covered`; graded `inferred`). The ADR-D-0019 and ADR-D-0153 half: agrees.
+- Task_10, ADR-D-0058 retired and ADR-D-0118 accepted: diverges (read `covered`; graded `inferred`). The ADR-D-0019 and ADR-D-0117 half: agrees.
 - Task_12 closed with nothing added: agrees for the Orchestrator's sentence; for the Worker's sentence diverges (read `covered`; graded with the `ask-now` item).
 - ADR-D-0057's two lines reworded: agrees on the ruling (`covered` against `cited`); the record itself is `not audited`.
 - What the trials left in his account: diverges under the second closeout heading (read `covered`; graded `inferred`); agrees under the first (`extends`).
@@ -345,7 +345,7 @@ Reading compared:
 - The Worker's held-back sentence left out, unmeasured: agrees (covered, cited).
 - The Orchestrator's sentence, 0 of 8: agrees.
 - Task_12 closed with nothing added: agrees.
-- Task_10, the retirements and the accepted records: agrees for ADR-D-0153 and ADR-D-0019; diverges for ADR-D-0154 and ADR-D-0058 (Orchestrator: covered; auditor: inferred) and for the six pointer repairs under `superseded/` (Orchestrator: covered; auditor: inferred).
+- Task_10, the retirements and the accepted records: agrees for ADR-D-0117 and ADR-D-0019; diverges for ADR-D-0118 and ADR-D-0058 (Orchestrator: covered; auditor: inferred) and for the six pointer repairs under `superseded/` (Orchestrator: covered; auditor: inferred).
 - ADR-D-0057's two lines reworded: diverges (Orchestrator: covered, on his word; auditor: the judgement call inferred, the record's wording not audited).
 - Record numbers 0153 and 0154: agrees (extends, inferred).
 - Trial sessions past the trust dialog: agrees.

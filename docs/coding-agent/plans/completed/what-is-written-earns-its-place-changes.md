@@ -1,6 +1,6 @@
 # Changes: What is written earns its place
 
-The run record is `docs/coding-agent/plans/active/what-is-written-earns-its-place-run.md`.
+The run record is `docs/coding-agent/plans/completed/what-is-written-earns-its-place-run.md`.
 
 ## Brought onto main without pull request 115
 

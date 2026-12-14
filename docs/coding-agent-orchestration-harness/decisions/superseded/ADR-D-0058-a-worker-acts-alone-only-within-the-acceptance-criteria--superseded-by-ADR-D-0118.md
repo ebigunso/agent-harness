@@ -6,13 +6,13 @@ deciders: ["ebigunso"]
 consulted: ["Claude Fable 5.1"]
 informed: []
 supersedes: ["ADR-D-0033-a-worker-acts-alone-only-within-the-acceptance-criteria--superseded-by-ADR-D-0058.md"]
-superseded_by: ../ADR-D-0154-a-worker-decides-what-is-inside-its-work-and-refers-what-reaches-beyond.md
-depends_on: ["ADR-D-0019-remove-harness-content-only-with-class-matched-evidence--superseded-by-ADR-D-0153.md", "../ADR-D-0064-non-trivial-work-is-authorized-only-by-the-person-directing-the-work-or-by-that-persons-ratified-brief.md", "../ADR-D-0057-a-discovered-issue-reopens-the-design-and-never-slips-into-the-change.md"]
+superseded_by: ../ADR-D-0118-a-worker-decides-what-is-inside-its-work-and-refers-what-reaches-beyond.md
+depends_on: ["ADR-D-0019-remove-harness-content-only-with-class-matched-evidence--superseded-by-ADR-D-0117.md", "../ADR-D-0064-non-trivial-work-is-authorized-only-by-the-person-directing-the-work-or-by-that-persons-ratified-brief.md", "../ADR-D-0057-a-discovered-issue-reopens-the-design-and-never-slips-into-the-change.md"]
 ---
 
 # ADR-D-0058: A Worker acts alone only on what the acceptance criteria already decided; every other discovery is surfaced before action
 
-Retired on 2026-11-30. Replaced by ADR-D-0154.
+Retired on 2026-11-30. Replaced by ADR-D-0118.
 
 ## Context and Problem Statement
 
