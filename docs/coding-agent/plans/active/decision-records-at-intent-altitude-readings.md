@@ -930,6 +930,18 @@ Outside the record, for the Orchestrator:
 - The brief's note of 2026-12-14 still names the set for acceptance as ADR-D-0119 to ADR-D-0145; it is Counsel's to bring to 32.
 - ADR-D-0138's More Information says the decision is the same and does not name the added case between units; ADR-D-0132 likewise does not name the unaudited-run limit. He accepts both by name, so the two `direction` lines are how he learns of them.
 
+### The owner's three answers of 2026-12-15 (decision-records-at-intent-altitude-owner-answers-plan.md), plan draft
+
+Item | reading | statement relied on
+
+- Task_1, planning for an action that needs permission later, in ADR-D-0136 and ADR-D-0145, with the grant interface at ADR-D-0136:26 | covered | brief, "Three questions raised on pull request 122, 2026-12-15": "A run can plan for an action that will need permission later. The action waits for that permission. The work undertaken must still be justified by what was agreed."
+- Task_2, standing approvals in ADR-D-0129 and ADR-D-0131 | covered | the same: "An accepted standing approval is evidence of what its giver has already decided. ... What each approval settles depends on what that particular approval was given for."
+- Task_3, a better design in ADR-D-0132 and ADR-D-0133, and the plugin's delivery of such a finding | covered | the same: "A change to what people experience from the feature reaches the person directing the work, even if that person never uses it."
+- ADR-D-0097:26 flagged for Counsel, not rewritten | covered | the brief's constraint: "Any further change of outcome remains a question for the owner."
+- Task_4, the Neon consultation, its trade-offs to Counsel | covered | the brief: "For this work the owner also asked to try consulting Neon where applicable"
+- Changes named in More Information as changed on his word | covered | the brief, the same section
+- Nothing accepted, retired or merged; the set returns to him by name | covered | brief, Limits: "Acceptance is by name"
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
