@@ -258,6 +258,8 @@
   > - `Human-only conditions pending: none; the brief's two pass conditions carry no agent-checkable or human-only mark`
   > - `Scenarios: none`
 
+- 2026-12-15: The reduced plan's review closed with nothing open at 051be8d3. Reading written. Plan-draft audit dispatched, same template, `Changes since: none`.
+
 ## Decision Log (append-only; re-plans and major discoveries)
 - 2026-12-15: The corrections plan's Task_6 is replaced by Task_1 here, on the owner's answer.
 - 2026-12-15: Plan review (GPT-6.3 Astra through Orca): six open, all taken in: the standing-approval interface at ADR-D-0136:26 given to Task_1 with Task_2; the plugin's delivery of a customer-only design finding (`value-level-operation.md`, `counsel/SKILL.md`) owned by Task_3, ADR-D-0097:26 flagged for Counsel; a Neon trade-off goes to Counsel; ADR-D-0133's reasons and revisit lines; the drafts pinned and `consulted` kept; Context and concrete acceptance checks. Re-review: three narrower points taken in (the support test kept as it is on audited sides; the four exclusions and the merge cases tested; Neon credited wherever consulted).
