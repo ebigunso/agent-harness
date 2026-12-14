@@ -147,7 +147,7 @@ The items unchanged since the closeout read as under the closeout heading. The i
 - Planner-added: six counted runs per arm, a fresh arm without the line, "helps" meaning more runs wholly inside with at least half | extends | brief, third statement; the some twelve runs he was shown
 - Task_6: the Orchestrator writes the line, final and checked before the pre-registration; a trial-only candidate commit; fixture and grading frozen from Task_3; Opus 5.5 at high effort; no relay | covered | brief, third statement; "The line that then goes in is for code, names no layers, and says which way parts depend on each other"
 - Task_7: the line word for word as measured, only if it helps; the update note's line | covered | brief, third statement
-- Context, Rollback, Notes: the branch below closed, ADR-D-0153 accepted, the merge waiting on the stack's acceptance | extends | his acceptance of 2026-11-30
+- Context, Rollback, Notes: the branch below closed, ADR-D-0117 accepted, the merge waiting on the stack's acceptance | extends | his acceptance of 2026-11-30
 - Decision Log: the extension; the trust-dialog reach entered late | covered | brief, Directed during the run
 - Merge | needs the owner | standing approvals
 
@@ -158,7 +158,7 @@ The items unchanged since the closeout read as under the closeout heading. The i
 - Planner-added six runs, fresh arm, "helps": agrees (extends / inferred).
 - Task_6: agrees (covered / cited), its count and rule graded on the planner-added line.
 - Task_7: agrees for the line (covered / cited); its update-note line diverges (Orchestrator: covered; audit: inferred, extending product philosophy §3).
-- Context, Rollback, Notes (the branch below closed, ADR-D-0153 accepted, the merge waiting on the stack): diverges (Orchestrator: extends, on his acceptance of 2026-11-30; audit: not a separate item, an acceptance no file here shows is no support; the removal is cited on the brief and the merge is ask-now as stated).
+- Context, Rollback, Notes (the branch below closed, ADR-D-0117 accepted, the merge waiting on the stack): diverges (Orchestrator: extends, on his acceptance of 2026-11-30; audit: not a separate item, an acceptance no file here shows is no support; the removal is cited on the brief and the merge is ask-now as stated).
 - Decision Log, both entries: agrees (covered / cited).
 - Merge: agrees.
 - Task_6's trust-dialog skip: unread (audit: cited on the brief's second Directed statement).
