@@ -722,6 +722,15 @@ Reading compared:
 
 Findings compared: none found for this small change; the readings file records no finding for it, and no departure from a means is noted on an item line (the brief marks no statement as a means).
 
+### ADR-D-0134's clause stands as a record of its own; main merged and the set renumbered (small change), closeout, again
+
+The reading above stands for the split, now under the new numbers (ADR-D-0136 the authorization record, ADR-D-0145 the action's record), with these added:
+
+- main merged into the branch; step 3 of `lifecycle-gates.md` takes both his answer on ADR-D-0057 and main's line that only the act asked about, and what depends on it, waits | covered | brief: "Go with B." (2026-11-25), and pull request 119 as merged on his word ("merge 118, 119 and 120.")
+- the 30 proposed records renumbered ADR-D-0119 to ADR-D-0145, no number skipped | covered | brief: "so that the run's proposed records skip no number"
+- ADR-D-0058's pointers moved to ADR-D-0118, and ADR-D-0144 carries main's check that a dispatched agent's report says what it found and did and refers what reaches beyond when met | covered | brief: "The decisions themselves do not change." (main's ADR-D-0057 is the accepted record ADR-D-0144 replaces)
+- the run record's result table and State line brought to the new numbers and to 30 records; ADR-D-0145 dated 2026-12-14, its `consulted` field and its dated sentence kept | extends | the brief's record of results; the dated sentence left to his reading by name
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
