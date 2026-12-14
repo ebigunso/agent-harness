@@ -3,7 +3,7 @@ status: proposed
 adr_type: design
 date: 2026-11-24
 deciders: ["ebigunso"]
-consulted: ["Claude Fable 5.1", "Claude Fable 5.2"]
+consulted: ["Claude Fable 5.1", "Claude Fable 5.2", "Claude Opus 5.5", "Gemini 4 Neon"]
 informed: []
 supersedes: ["ADR-D-0053-a-design-level-finding-is-escalated-by-the-orchestrator-with-the-part-it-concerns-held.md"]
 superseded_by: null
@@ -20,7 +20,7 @@ Someone who handed over a design wants to hear of a better one while there is st
 ## Decision
 
 - Anything noticed during a run that suggests a better design exists is recorded as a finding, with the Orchestrator's reading of it: it bears on the design, or it is trivial.
-- A finding bears on the design when acting on it would change what someone experiences from the feature, whether or not the person directing the work uses what it would change. What acting on it would cost is not the measure, in either direction: a finding is neither raised nor withheld for being cheap or expensive to act on. The test is the same for every finding, whatever it is a finding about.
+- A finding bears on the design when acting on it would change what someone experiences from the feature, whether or not the person directing the work uses what it would change. What acting on it would cost is not the measure, in either direction: a finding is neither raised nor withheld for being cheap or expensive to act on. The test is the same for every finding, whatever it is a finding about. A change to the run's own mechanics, such as how it counts progress, changes nothing anyone experiences, and the run settles it.
 - A finding the Orchestrator reads as bearing on the design is a question that needs the decision of the person directing the work. The Orchestrator escalates it at once as a value question, as it escalates any question that needs that person, and the escalation carries the question and not an account of the run.
 - While that person decides, the Orchestrator holds the part of the work the finding concerns, and only that part: work the finding does not concern goes on.
 - A finding read as trivial is not escalated as a question about the design, however cheap acting on it would be; it stays in the run's records.
@@ -54,6 +54,7 @@ The decision is broken where:
 - a finding was raised, or withheld, on the ground of what acting on it would cost;
 - more of a run was held for a finding than the part it concerns;
 - a finding read as trivial was put to that person as a question about the design with no judgement of the audit behind it;
+- a change to the run's own mechanics was put to that person as a question about the design;
 - in a run a value audit judges, a reading of a finding was compared by nobody, was compared in one direction only, or was before the audit while its grades were still open;
 - a finding the audit judged to bear on the design was not escalated, or a part stayed held for a finding the audit named trivial and that person had not answered;
 - an answer that person had already given was set aside because the audit later named the finding trivial.

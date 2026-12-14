@@ -3,13 +3,13 @@ status: proposed
 adr_type: design
 date: 2026-11-24
 deciders: ["ebigunso"]
-consulted: ["Claude Fable 5.1", "Claude Fable 5.2"]
+consulted: ["Claude Fable 5.1", "Claude Fable 5.2", "Claude Opus 5.5", "Gemini 4 Neon"]
 informed: []
 supersedes: ["ADR-D-0052-the-orchestrator-never-grades-its-own-run-and-its-reading-is-compared-only-after-the-grades-are-fixed.md"]
 superseded_by: null
 ---
 
-# ADR-D-0131: A standing approval is given only by whoever holds the authority for the action, counts only once its giver has accepted the written entry, settles only what it was given for, and never stands in for an act that keeps its own acceptance
+# ADR-D-0131: A standing approval is the accepted word of whoever holds the authority for an action, and settles only what it was given for, never an act that keeps its own acceptance
 
 ## Context and Problem Statement
 
@@ -34,7 +34,7 @@ An approval reaches no further than the authority of the one who gives it, and a
 ## Rejected Alternatives
 
 - A standing approval given by the person directing the work for any action, authority or not: rejected outright; an approval reaches no further than the authority of the one who gives it.
-- An accepted standing approval taken to settle every question on the action it covers, such as whether the work around it is in scope: rejected outright; its giver decided only what it was given for.
+- Taking scope or product intent from an accepted standing approval, so that a permission to act also says the work around the act is wanted: rejected outright; its giver decided only what it was given for, and for that the approval alone establishes the authority.
 
 ## Decision Boundary
 
