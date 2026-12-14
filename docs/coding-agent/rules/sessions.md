@@ -6,6 +6,7 @@ How a session is started, messaged, watched and ended in this workspace. Only a 
 - To give a session a further message:
   - One started through Orca: `orca orchestration send --to dispatch:<id>`, using its latest dispatch id. While it is open, the message is a follow-up in the same session; once it has been released, Orca reopens it with its context.
   - Any other session that works: over Orca's orchestration mail (`orca orchestration send`, `check`, `reply`), addressed to its Orca handle. The owner chose Orca on 2026-12-14; agmsg is no longer used for this.
+- To watch a session started through Orca: `orca orchestration worker-show --dispatch <id>` for its state, `worker-read --dispatch <id>` for its output, `worker-list` for every one still holding a terminal.
 - To release a session started through Orca once its work is settled: `orca orchestration worker-release --dispatch <id>`, which closes its terminal and keeps its transcript. The session that started it releases it.
 - A Claude Code session started without Orca:
   - To start it in a role with a first message and without a person: use Claude Code's background option, naming the plugin's Orchestrator agent, with the message as its argument. Only in a folder the owner has trusted once in Claude Code; trust does not carry to a sibling folder or a new working tree, so where the work is in such a place, start the session in a trusted working tree and name the other repository to it by path. Only where the plugin is enabled.
