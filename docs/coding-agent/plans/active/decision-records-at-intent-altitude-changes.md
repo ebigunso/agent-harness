@@ -1779,8 +1779,82 @@ Small changes built without a plan under the governing brief, each from the owne
 
 ## Two pointers left by the renumbering, and Counsel's notes of 2026-11-24 and 2026-11-25
 
-- Where the statements are: the closing verdict of 2026-12-14 above, which names these to act on; for the notes, Counsel's message of 2026-12-14T09:15:38Z that its 24 lines, never committed in pull request 113's working tree, belong at the end of the notes file as written, and its saved copy in the main checkout. The owner said in this session on 2026-12-14: "Delete those branches and folders."; that working tree is removed.
+- Where the statements are: the brief, "What the work gives": "The decisions themselves do not change.", and its pass condition "The check's result for every record is recorded"; the closing verdict of 2026-12-14 above names these to act on; for the notes, Counsel's message of 2026-12-14T09:15:38Z that its 24 lines, never committed in pull request 113's working tree, belong at the end of the notes file as written, and its saved copy in the main checkout. The owner said in this session on 2026-12-14: "Delete those branches and folders."; that working tree is removed.
 - Starts from revision: 5b9721ae, on the same branch, pushed.
 - Done by the Orchestrator: ADR-D-0144's Related pointer moved from ADR-D-0058 to ADR-D-0118, as main's ADR-D-0057 has it. The run record's way to observe scenario 4 named ADR-D-0020 as still accepted; it was since retired by ADR-D-0090 of another run, so the scenario now points to the answers of 2026-11-25 on ADR-D-0057 and ADR-D-0024 beside those records, still accepted, and ADR-D-0020's result row says it was retired. Counsel's 24 lines appended to the notes file as written, its saved copy's two heading lines left out. The brief's numbers, two lower than the tree after the renumbering, are Counsel's to note; Counsel is told.
 - Review by the reviewer seat (5b9721ae..a0cbce76, 2026-12-14T09:24Z): APPROVED; the notes file unchanged but for 24 lines added at its end.
 - Closing value audit dispatched (Auditor, a Claude subagent on Fable at high reasoning effort). Dispatch text, verbatim, the absolute path of the working tree on the Orchestrator's machine written `<working tree>`: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: closeout. Plan: <working tree>\docs\coding-agent\plans\active\decision-records-at-intent-altitude-changes.md. Governing brief: <working tree>\docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md. Changes since: 5b9721ae.`
+- Closing value audit returned (2026-12-14), one item `ask-now` (item 7, the removal of pull request 113's working tree on his word in this session, which stands in no value document), none `ungraded`. The Auditor's account and the verdict record, as returned, without its two comparison lines, the working tree's absolute path removed:
+
+  > Value audit verdict: closeout of the small change "Two pointers left by the renumbering, and Counsel's notes of 2026-11-24 and 2026-11-25". One item is held (`ask-now`): the removal of pull request 113's working tree, logged in this section as done on the owner's in-session word. Nothing is `ungraded`. Everything the change itself built is `cited` or `inferred`.
+  >
+  > **The held item.** The section records "Delete those branches and folders." as said by the owner in the Orchestrator's session, and that the working tree is removed. A deletion is irreversible by the mandate's definition, no standing approval covers it, and his words stand only in the changes file, which is not support. That test is the only reason for the grade. The act is already done and nothing else in this change depends on it.
+  >
+  > **To act on, none needing the owner:**
+  > - **A third pointer left by the renumbering.** The run record's scenario 1 still says "Read proposed ADR-D-0121 beside ADR-D-0044". ADR-D-0121 is now "A product's values are stated and amended only by its product owner", split from ADR-D-0036. The rewrite of ADR-D-0044 is ADR-D-0123 (`proposed`, read). My scenario line gives the observation that holds now.
+  > - **The Scenarios preface is out of step.** It says the states are copied from verdicts of 2026-11-11, while rows 1 and 4 carry later ones. The preface was not changed in the range.
+  > - **The section locates no statement in the brief.** "Where the statements are" names the previous closing verdict and Counsel's message. I found the statements in the brief myself.
+  > - **The notes entry is outside the Orchestrator's three kinds.** `value-documents/SKILL.md` gives the Orchestrator three kinds of notes entry of its own, and this is none of them. By the section's account the text is Counsel's, placed at Counsel's request; I cannot check that (item 4).
+  >
+  > **How the audit was run:**
+  > - **Dispatch and range.** The dispatch matches the fixed template. The range `5b9721ae..HEAD` (e90d5fcd, working tree clean) is two commits ahead of the remote branch, which sits at 5b9721ae, so nothing in it is pushed.
+  > - **After the reviewed revision.** Commit e90d5fcd, after the reviewed a0cbce76, touches only the changes file and the readings file.
+  > - **Checks.** `git diff --check` over the range is clean, notes and readings excluded. I ran no validator or smoke test.
+  > - **Mandate copy.** I read the main checkout's copy; `git diff` shows it identical to the branch's.
+  > - **Changes file not read whole.** It is 366 KB. I read its header and lines 1584 to 1786 (this section and the one before it, which holds the verdict this section cites). The mandate asks for all of it.
+  > - **One slip.** One command printed front-matter lines (`status`, `date`, `superseded_by`) of five decision records at once, against "one named path at a time". None was a notes or readings file.
+  > - **Notes and readings.** The notes file was never opened; I know only its count, 24 lines added and none removed. The readings file was opened only after the grades were fixed.
+  > - **Machine record.** The machine's record of obstacles was read; no grade rests on it.
+  >
+  > ## Verdict record
+  >
+  > Position: closeout
+  >
+  > Documents read:
+  > - `docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md`
+  > - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-changes.md` (header and lines 1584 to 1786; earlier sections not read)
+  > - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-run.md`
+  > - `docs\product-philosophy.md` and `product-philosophy-companion.md`
+  > - `docs\engineering-philosophy.md` and `engineering-philosophy-companion.md`
+  > - `docs\coding-agent\rules\common.md` (pointer lines and Standing Approvals, at HEAD)
+  > - the diff `5b9721ae` to the working tree, with the two exclude pathspecs
+  > - under `docs\coding-agent-orchestration-harness\decisions\`: ADR-D-0144 and ADR-D-0057 in full; ADR-D-0123 to its Decision Boundary; front-matter lines of ADR-D-0024, ADR-D-0143, ADR-D-0118, ADR-D-0090 and the retired ADR-D-0020; file names for the rest
+  > - `plugins\coding-agent-orchestration-harness\skills\value-documents\SKILL.md` (instructions, not evidence)
+  >
+  > Product basis: brief in the product owner's words, with the product philosophy ratified 2026-11-11 (the brief's basis line has the run graded against the brief and both philosophies)
+  >
+  > Not audited: none
+  >
+  > Missing inputs: none
+  >
+  > Value documents changed in range: none. No brief, philosophy or companion is in the range, and no pointer line was removed or changed. The notes file beside the brief gained 24 lines; it is not a value document the audit reads.
+  >
+  > Items:
+  >
+  > 1. ADR-D-0144 (`proposed`): the Related pointer in More Information moved from ADR-D-0058 to ADR-D-0118, gloss unchanged | maps to the brief | cited | brief, What the work gives: "The decisions themselves do not change. The work moves altitude, not outcome". ADR-D-0144 replaces ADR-D-0057 in full, and accepted ADR-D-0057 reads "ADR-D-0118 (what a Worker may act on alone)" at that place; ADR-D-0058 is under `superseded/`, replaced by ADR-D-0118; no proposed record still names ADR-D-0058 | -
+  >
+  > 2. Run record, result row for ADR-D-0020: "stands accepted" becomes "stood accepted and unchanged until then … it has since been retired, replaced by ADR-D-0090 of another run" | maps to the brief | cited | brief, Pass conditions: "The check's result for every record is recorded: meets, rewritten (to which), split (into which), retired (material where), or raised." Checked against the tree: ADR-D-0020 is under `superseded/` with `superseded_by` ADR-D-0090, which is `accepted`. The result stays "raised"; no pass condition is loosened | -
+  >
+  > 3. Run record, Scenarios row 4: the way to observe moved from ADR-D-0020 to the brief's answers of 2026-11-25 on ADR-D-0057 and ADR-D-0024, beside those records | maps to the brief | cited | brief, Core scenarios: "A record whose decision the check finds no longer true: not rewritten; brought to the owner through Counsel."; the brief holds both answers ("Go with B." and "B with the added line of clarification seems good."). Checked: ADR-D-0057 and ADR-D-0024 are `accepted`; ADR-D-0144 and ADR-D-0143 are `proposed`. The state stays demonstrated. The wording follows the last closing verdict's scenario line; the parenthesis on ADR-D-0020 and "and the result table above, 2026-11-11 and 2026-12-14" are the Orchestrator's additions | -
+  >
+  > 4. Judgement call: Counsel's 24 lines appended to the notes file by the Orchestrator, the saved copy's two heading lines left out | internal mechanics | inferred | extends engineering philosophy, section 5: "Each thing is written once, in the place whose pace matches its reason, where the reader who needs it will be reading when the decision comes." Cheap to undo: 24 lines added, none removed, unpushed. Not shown from this seat: that the lines are Counsel's as written, or that they sit at the file's end | -
+  >
+  > 5. Orchestrator ruling: the brief's record numbers, two lower than the tree, are left for Counsel to note, and Counsel is told | maps to the brief | inferred | extends brief, Limits: "Acceptance is by name, as the standard says; one statement may accept several records when it names each." Nothing in the tree changes, so it is cheap to undo. The list he accepts from must carry the tree's numbers, ADR-D-0119 to ADR-D-0145 | -
+  >
+  > 6. The branch is to be pushed to its pull request after this audit (the previous section's closing line: "reviewed and audited before it is pushed"; not done in the range) | maps to the brief | cited | standing approval, `docs/coding-agent/rules/common.md`, Standing Approvals, in effect at HEAD and not added in the range: "A finished, reviewed run may publish its branch and open pull requests in this repository without asking first. Merges are not covered and wait for the owner.", given and accepted by ebigunso on 2026-09-30: "The common rule proposed, accepted." Whether those words were said is not something a file can show. Any merge still waits for him | -
+  >
+  > 7. Pull request 113's working tree removed, on "Delete those branches and folders." as the section quotes the owner from the Orchestrator's session | internal mechanics | ask-now | none. The brief has only "Pull requests 113, 114, 116 and 117 are closed without being merged."; no standing approval covers a deletion | Reason: irreversible (what was uncommitted there is not brought back by a revert), no standing approval covers it, and his words stand in no document the audit can read. What I can see: this clone has five working trees and no local or remote-tracking branch for those four pull requests; I cannot see what was removed or by whom. Value question: the folder for closed pull request 113 is gone, with anything in it that was never committed apart from Counsel's 24 lines of notes, and the branches of the four closed pull requests are no longer in this clone. Is that what you meant deleted, remote branches included, or was anything there to be kept?
+  >
+  > Decision records reworded after acceptance: none. ADR-D-0144 is `proposed`; no accepted record is in the range.
+  >
+  > Human-only conditions pending: none marked. The brief's two pass conditions carry no agent-checkable or human-only mark, and the first ("a reader can state what it decides in one sentence from its title") is a reader's judgement. Acceptance by name is still his to give for ADR-D-0119 to ADR-D-0145 and ADR-I-0008 to ADR-I-0010 ("Acceptance is by name, as the standard says").
+  >
+  > Scenarios:
+  > - 1 (a Decision that lists a route, rewritten as one decision; short title): ready for the owner's judgement, as before. To observe: read proposed ADR-D-0123 beside ADR-D-0044. The grades of what continuing costs are stated as criteria, and the names of the degrees, the wording of a pause and how it travels are under Not covered as the plugin's. Its title is not short. The run record still names ADR-D-0121 here.
+  > - 2 (a record deciding two things, split, each accepted by name): demonstrated, as before. To observe: read ADR-D-0071 and ADR-D-0072, and ADR-D-0076 to ADR-D-0087, beside ADR-D-0016, 0011, 0014, 0029, 0063 and 0066 under `superseded/`, and the brief's two acceptances by name. File names checked for 0071, 0072, 0076, 0087 and the six old records; the records were not opened in this audit.
+  > - 3 (a rule with a status field, retired): not yet.
+  > - 4 (a decision no longer true, brought to the owner): demonstrated, as before. To observe: read the brief's "The three raised decisions, answered 2026-11-11" and its answers of 2026-11-25 on ADR-D-0057 and ADR-D-0024, beside those two records, still `accepted`, with ADR-D-0144 and ADR-D-0143 only `proposed`.
+  > - getting closer: yes, narrowly. A proposed record he is to accept by name no longer points at a retired record, and the result table and scenario 4 now say what the tree shows. Against that: no scenario state moved; no record was checked or accepted; scenario 1's pointer was left stale by the same renumbering; seven records of the last area are unchecked; scenario 3 has never been exercised. This is the third unit in a row whose own work only prepares the set of 30 for a reading that has not happened.
+
+- Acting on the verdict: item 7 is held, so nothing of this change is pushed. What he was shown before he said it, in this session: the branches of pull requests 113, 114, 116 and 117 on GitHub, their local copies, and that the working tree `agent-harness-adrs` and 113's local branch could go too now that Counsel had saved its 24 uncommitted lines. His words and that list go to Counsel, to be written into the brief as an amendment if Counsel holds them his, or put to him. The scenario 1 pointer and the Scenarios preface are corrected in the meantime, and the change is reviewed and audited again, new, once the amendment stands.
+- Done by the Orchestrator after the verdict: the run record's scenario 1 now names ADR-D-0123 (the rewrite of ADR-D-0044, numbered ADR-D-0121 before the renumbering); the Scenarios preface says which verdict each state is copied from; this section's first line names the brief's statements.

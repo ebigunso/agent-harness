@@ -754,6 +754,21 @@ Findings compared: none found for this small change. The readings file records n
 - The run record's ADR-D-0020 row and scenario 4's way to observe brought to the tree | covered | brief: "The check's result for every record is recorded"
 - Counsel's 24 lines appended to the notes file as written | internal mechanics | the notes are Counsel's document; committing them is the Orchestrator's
 
+#### Comparison lines of that closing verdict, 2026-12-14, the follow-up
+
+Reading compared:
+- Item 1: agrees (covered against cited).
+- Items 2 and 3, read as one line: agrees (covered against cited). The reading rests both on the pass condition; my item 3 rests on core scenario 4.
+- Item 4: diverges. The Orchestrator wrote "internal mechanics; the notes are Counsel's document; committing them is the Orchestrator's", which gives a side and no reading. The Auditor grades it inferred, on engineering philosophy section 5.
+- Items 5, 6 and 7: unread.
+
+Findings compared: no finding is recorded for this small change, and no item line notes a departure from a means. The five recorded findings are of units of 2026-11-11:
+- Task_1 of the raised plan: bears on the design though read as trivial.
+- Task_2 of the raised plan: agrees.
+- The goal-mode wave's finding: agrees.
+- BUNDLE-W1-F1: agrees.
+- The census's counts: agrees.
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
