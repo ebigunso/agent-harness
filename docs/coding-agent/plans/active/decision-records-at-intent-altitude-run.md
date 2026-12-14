@@ -65,7 +65,7 @@ Units planned, by area, each its own plan, pull request and closeout:
 
 ## Scenarios
 
-State is one of: not yet; demonstrated (with how to observe); ready for the owner's judgement. In this record ADR-D-0072 names the record split from ADR-D-0071 (numbered ADR-D-0073 until 2026-11-11, and so called in the changes and readings files before that date). States and ways to observe are the Auditor's, as the latest closing verdict restates all four (that of the small change on two pointers left by the renumbering, 2026-12-14, in the changes file); the dates in each row are those of the verdicts that first established its state or its evidence.
+State is one of: not yet; demonstrated (with how to observe); ready for the owner's judgement. In this record ADR-D-0072 names the record split from ADR-D-0071 (numbered ADR-D-0073 until 2026-11-11, and so called in the changes and readings files before that date). States and ways to observe are the Auditor's, as the closing verdicts in the changes file give them; the dates in each row are those of the verdicts that first established its state or its evidence.
 
 | Scenario | State |
 | --- | --- |
