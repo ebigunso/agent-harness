@@ -7,7 +7,7 @@ consulted: ["Claude Opus 5.5"]
 informed: []
 supersedes: ["ADR-D-0065-a-ratified-brief-authorizes-a-plan-or-a-goal-envelope-only-on-a-closed-review-and-a-value-audit-that-holds-nothing.md"]
 superseded_by: null
-depends_on: ["ADR-D-0120-the-product-side-of-work-is-reasoned-only-from-what-the-product-owner-ratified.md", "ADR-D-0112-the-persons-word-reaches-an-orchestrator-session-in-it-or-by-counsels-quoted-relay.md", "ADR-D-0127-the-orchestrator-never-grades-its-own-run-against-the-value-documents.md", "ADR-D-0132-non-trivial-work-is-authorized-only-by-the-person-directing-the-work.md", "ADR-D-0133-under-a-ratified-brief-no-unit-of-work-is-put-to-the-person-directing-the-work-for-approval.md"]
+depends_on: ["ADR-D-0120-the-product-side-of-work-is-reasoned-only-from-what-the-product-owner-ratified.md", "ADR-D-0112-the-persons-word-reaches-an-orchestrator-session-in-it-or-by-counsels-quoted-relay.md", "ADR-D-0127-the-orchestrator-never-grades-its-own-run-against-the-value-documents.md", "ADR-D-0132-non-trivial-work-is-authorized-only-by-the-person-directing-the-work.md", "ADR-D-0133-under-a-ratified-brief-no-unit-of-work-is-put-to-the-person-directing-the-work-for-approval.md", "ADR-D-0143-an-irreversible-or-outward-facing-action-in-a-unit-waits-for-its-moment.md"]
 ---
 
 # ADR-D-0134: A ratified brief authorizes a plan or a goal envelope only on a closed review of the whole unit and an independent value audit that holds nothing
@@ -24,6 +24,7 @@ The person directing the work ratifies a brief as the grounds for a piece of wor
   - A brief governs the work and the person directing the work ratified it; an amendment to the brief counts on the same terms as the brief.
   - A Reviewer's review of the whole unit, for a goal envelope its goal condition and every clause of the envelope, has closed with no finding left open.
   - The value audit, judging independently, has given a verdict on that same unit that grades every item on each side that has a value document and grades at least one item on the brief's side, judges each item either covered by a statement in a value document or a cheap-to-undo extension of statements the verdict names, and holds none for a decision above the run.
+  - Where the unit contains an irreversible or outward-facing action that no standing approval in effect covers, the unit meets the condition ADR-D-0143 states for it.
 - A unit some of whose items are such extensions, stated in no document, starts without the person directing the work seeing it.
 - The product side is graded against the brief and the product philosophy, as ADR-D-0120 states, and the engineering side against the engineering philosophy. A side that has no value document is not graded and does not stand in the way of the authorization; the test for an irreversible or outward-facing action runs on every item all the same, on either side. For a plan-mode run, ADR-D-0127 states of the value audit that it grades the items on a side that has a value document, that an item on a side with none is not graded, and that the test for an irreversible or outward-facing action runs on every item.
 - An item the value audit holds for a decision above the run does not go ahead, as ADR-D-0127 also states for a plan-mode run.

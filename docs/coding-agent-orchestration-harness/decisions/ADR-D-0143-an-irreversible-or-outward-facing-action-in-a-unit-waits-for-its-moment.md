@@ -7,7 +7,7 @@ consulted: ["Claude Opus 5.5"]
 informed: []
 supersedes: ["ADR-D-0065-a-ratified-brief-authorizes-a-plan-or-a-goal-envelope-only-on-a-closed-review-and-a-value-audit-that-holds-nothing.md"]
 superseded_by: null
-depends_on: ["ADR-D-0132-non-trivial-work-is-authorized-only-by-the-person-directing-the-work.md", "ADR-D-0129-a-standing-approval-is-given-only-by-whoever-holds-the-authority-for-the-action.md", "ADR-D-0134-a-brief-authorizes-a-plan-or-goal-envelope-only-on-a-closed-review-and-an-audit-holding-nothing.md"]
+depends_on: ["ADR-D-0132-non-trivial-work-is-authorized-only-by-the-person-directing-the-work.md", "ADR-D-0129-a-standing-approval-is-given-only-by-whoever-holds-the-authority-for-the-action.md"]
 ---
 
 # ADR-D-0143: A ratified brief authorizes a unit containing an irreversible or outward-facing action that no standing approval in effect covers only when the unit states the action as waiting for its moment, and the action waits in every case
@@ -20,7 +20,7 @@ The person directing the work ratifies a brief so as not to read each plan, and 
 
 ## Decision
 
-- A unit containing an irreversible or outward-facing action that no standing approval in effect covers (ADR-D-0129) is authorized only when the unit states the action as taken on the decision of whoever holds the authority for it, at its moment and not before; an action so stated does not count as an item held above the run; otherwise the ratification does not authorize the unit.
+- The ratification authorizes a unit containing an irreversible or outward-facing action that no standing approval in effect covers (ADR-D-0129) only when the unit states the action as taken on the decision of whoever holds the authority for it, at its moment and not before; an action so stated does not count as an item held above the run.
 - Such an action itself waits for that decision in every case, its unit authorized or not: authorizing a unit lets no item go ahead that the value audit holds for a decision above the run.
 
 ## Why
