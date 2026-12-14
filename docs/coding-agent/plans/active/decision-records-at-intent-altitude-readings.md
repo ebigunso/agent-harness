@@ -769,6 +769,13 @@ Findings compared: no finding is recorded for this small change, and no item lin
 - BUNDLE-W1-F1: agrees.
 - The census's counts: agrees.
 
+### Two pointers left by the renumbering, and Counsel's notes (small change), closeout, again
+
+The reading above stands, with these added:
+
+- The working tree of pull request 113 and the branches of 113, 114, 116 and 117 deleted | maps to the brief | brief, 2026-12-14: "The branches of the closed pull requests 113, 114, 116 and 117 are deleted, on GitHub and locally, and the working tree of pull request 113 is removed." (told 2026-12-14)
+- The run record's scenario 1 names ADR-D-0123, and its Scenarios preface cites the verdict that restates all four | covered | brief: "The check's result for every record is recorded"
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
