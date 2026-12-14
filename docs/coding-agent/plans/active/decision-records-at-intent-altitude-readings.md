@@ -773,7 +773,7 @@ Findings compared: no finding is recorded for this small change, and no item lin
 
 The reading above stands, with these added:
 
-- The working tree of pull request 113 and the branches of 113, 114, 116 and 117 deleted | maps to the brief | brief, 2026-12-14: "The branches of the closed pull requests 113, 114, 116 and 117 are deleted, on GitHub and locally, and the working tree of pull request 113 is removed." (told 2026-12-14)
+- The working tree of pull request 113 and the branches of 113, 114, 116 and 117 deleted | covered | brief, 2026-12-14: "The branches of the closed pull requests 113, 114, 116 and 117 are deleted, on GitHub and locally, and the working tree of pull request 113 is removed." (told 2026-12-14)
 - The run record's scenario 1 names ADR-D-0123, and its Scenarios preface cites the verdict that restates all four | covered | brief: "The check's result for every record is recorded"
 
 ## Findings
