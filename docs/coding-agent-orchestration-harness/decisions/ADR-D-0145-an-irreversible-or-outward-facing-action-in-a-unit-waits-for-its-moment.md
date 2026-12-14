@@ -42,7 +42,7 @@ The decision is broken where:
 
 - a unit containing an irreversible or outward-facing action that no standing approval in effect covered was authorized by the ratification without stating that the action waits for permission from whoever holds the authority for it, asked for when the action is ready to be taken;
 - a unit was authorized by the ratification while an action in it stated as waiting for permission was held for another reason as well, or work that relies on the answer to that other reason went ahead before the answer;
-- such an action was taken before permission for it was given, or on a permission asked for before the action was ready to be taken, in a unit the ratification authorized or not.
+- such an action was taken before permission for it was given, in a unit the ratification authorized or not.
 
 ## Revisit When
 
