@@ -731,6 +731,23 @@ The reading above stands for the split, now under the new numbers (ADR-D-0136 th
 - ADR-D-0058's pointers moved to ADR-D-0118, and ADR-D-0144 carries main's check that a dispatched agent's report says what it found and did and refers what reaches beyond when met | covered | brief: "The decisions themselves do not change." (main's ADR-D-0057 is the accepted record ADR-D-0144 replaces)
 - the run record's result table and State line brought to the new numbers and to 30 records; ADR-D-0145 dated 2026-12-14, its `consulted` field and its dated sentence kept | extends | the brief's record of results; the dated sentence left to his reading by name
 
+#### Comparison lines of that closing verdict, 2026-12-14, again
+
+Reading compared:
+- ADR-D-0145 takes the clause out of ADR-D-0136: agrees (covered / cited), items 1 and 2.
+- The other four joins left: agrees (covered / cited), item 7.
+- ADR-D-0136 names ADR-D-0145's condition; ADR-D-0145 opens with the ratification: agrees (covered / cited), items 4 and 5.
+- Which record keeps "does not go ahead" and which "does not count as an item held above the run": diverges. Orchestrator: extends. Auditor: cited under items 2 and 3, since both clauses are ADR-D-0065's own.
+- More Information says he chose it and gives no reason: diverges. Orchestrator: covered. Auditor: inferred, item 8; the statement it names covers leaving a sentence out, not adding the dated one.
+- Pointers in ADR-D-0131 and ADR-D-0137 moved: agrees (covered / cited), item 6.
+- Main merged, step 3 takes both: agrees for the resolution (covered / cited), item 15. Diverges for the merge itself: Orchestrator covered, on "merge 118, 119 and 120."; Auditor inferred against the engineering philosophy, item 14, since those words stand in no value document.
+- The 30 records renumbered: diverges. Orchestrator: covered, on "so that the run's proposed records skip no number". Auditor: inferred, item 16; that statement is about one record on 2026-11-11 and is extended here.
+- ADR-D-0058's pointers moved and ADR-D-0144 carries main's check: agrees (covered / cited), items 17 and 18.
+- Run record brought to the new numbers; ADR-D-0145's date, `consulted` and dated sentence: diverges for the run record (Orchestrator extends; Auditor cited, item 19); agrees for the front matter and the dated sentence (extends / inferred), items 12 and 8.
+- Items 9, 10, 11, 13, 20, 21 and 22: unread.
+
+Findings compared: none found for this small change. The readings file records no finding for it, and no departure from a means is noted on an item line.
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.

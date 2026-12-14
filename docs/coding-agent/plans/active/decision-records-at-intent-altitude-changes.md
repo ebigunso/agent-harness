@@ -1672,3 +1672,107 @@ Small changes built without a plan under the governing brief, each from the owne
 - Review by the reviewer seat (9a3990de..43d03bf2, 2026-12-14T09:09Z): NEEDS_REVISION, two findings, both taken by the Orchestrator. Main's ADR-D-0057 checks that a dispatched agent's report says what it found and what it did inside its own work and refers what reaches beyond when met; ADR-D-0144 caught only absorption, so a Validation line now carries that check for every dispatched agent. The run record's State line put the numbering boundary at the date where the renumbering is the boundary; it now names the renumbering. The merge, the +2 renumbering and the pointer moves were found to change nothing else.
 - Re-review by the reviewer seat (43d03bf2..04196966, 2026-12-14T09:10Z): APPROVED.
 - Closing value audit, new, dispatched (Auditor, a Claude subagent on Fable at high reasoning effort) on the change as it now stands. The range from 66da15ec includes main's own content of pull requests 118, 119 and 120, which came in with merge 8792a69c and was accepted and merged in another run; this change's own work in it is the merge's one resolved conflict and the commits listed in this section. Dispatch text, verbatim, the absolute path of the working tree on the Orchestrator's machine written `<working tree>`: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: closeout. Plan: <working tree>\docs\coding-agent\plans\active\decision-records-at-intent-altitude-changes.md. Governing brief: <working tree>\docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md. Changes since: 66da15ec.`
+- Closing value audit, new, returned (2026-12-14), nothing held: no item `ask-now`, none `ungraded`. The Auditor's account and the verdict record, as returned, without its two comparison lines, the working tree's absolute path removed:
+
+  > Value audit verdict: closeout, again, of the small change "ADR-D-0134's clause on an irreversible or outward-facing action stands as ADR-D-0143" (now ADR-D-0136 and ADR-D-0145). Nothing is held: no item is `ask-now`, none is `ungraded`.
+  >
+  > **How the range was read.** The dispatch matches the fixed template. `66da15ec..HEAD` (a47f2ffc, working tree clean, 13 commits ahead of the remote branch, nothing in the range pushed) holds two kinds of content:
+  > - **Main's content.** 72 of the changed files are byte-identical to main at 9796ae19, which is `origin/main`. They came in with merge 8792a69c, whose combined diff shows one conflict hunk and nothing else. I did not grade pull requests 118, 119 and 120 line by line: they are not decisions this unit makes, and landing this branch changes none of them on main. The merge itself is item 14, and the two accepted records main reworded are items 21 and 22.
+  > - **This unit's own work.** Commits 0e9bf955 to bdd39062, the conflict resolution, and 57dc98b8 to a47f2ffc. All of it is graded below.
+  >
+  > The prior verdict logged in the changes file was disregarded as support; every grade was checked against the documents.
+  >
+  > **Mandate copy.** I read the installed plugin's copy (1.8.0). It is identical to the working tree's copy (plugin 1.9.0 in the tree).
+  >
+  > **Checks run.** The package validator passes and `git diff --check` over the range is clean. I did not run the smoke tests. Applying the +2 map mechanically to each of the 27 renamed records at 8792a69c reproduces HEAD except in three files (ADR-D-0132, ADR-D-0144, ADR-D-0145). No number is doubled or skipped, 30 records are `proposed`, and every ADR reference in the set resolves.
+  >
+  > **Four things to act on, none needing the owner:**
+  > - **Stale pointer in ADR-D-0144.** Its More Information still reads "Related: ADR-D-0058 (what a Worker may act on alone)". ADR-D-0058 is retired, and main's ADR-D-0057 names ADR-D-0118 at that place. The `depends_on` and Not covered pointers were moved; this one was left.
+  > - **The brief's numbers are now two lower than the tree.** Its entries of 2026-12-08 and 2026-12-14 say ADR-D-0134, 0122, 0139 and 0140 where the tree has 0136, 0124, 0141 and 0142. Acceptance is by name, so the list he is given must carry the new numbers. Whether the brief notes the renumbering is Counsel's.
+  > - **ADR-D-0145's `consulted` names one model**, the one that wrote it (item 12). Whether it should also name the model he talked with on 2026-12-14 cannot be shown from the files; he sees the field when he reads the record by name.
+  > - **Scenario 4's way to observe is out of date in the run record.** It says ADR-D-0020 is "still accepted and unchanged"; ADR-D-0020 was retired on 2026-11-19, superseded by ADR-D-0090. My scenario line gives an observation that holds now.
+  >
+  > ## Verdict record
+  >
+  > Position: closeout
+  >
+  > Documents read:
+  > - `docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md`
+  > - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-changes.md` (header and this change's section, lines 1584 to 1674; the earlier sections, outside the range, were not read)
+  > - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-run.md`
+  > - `docs\product-philosophy.md` and `product-philosophy-companion.md`
+  > - `docs\engineering-philosophy.md` and `engineering-philosophy-companion.md`
+  > - `docs\coding-agent\rules\common.md` (pointer lines and Standing Approvals, at HEAD)
+  > - the diffs `66da15ec..bdd39062`, the combined diff of merge 8792a69c, and `8792a69c..HEAD`, each with the two exclude pathspecs
+  > - under `docs\coding-agent-orchestration-harness\decisions\`: ADR-D-0065, ADR-D-0136, ADR-D-0145, ADR-D-0144 and ADR-D-0118 in full; ADR-D-0131, ADR-D-0132, ADR-D-0137, ADR-D-0053, ADR-D-0057 and the retired records as changed
+  > - the machine's record of obstacles (read; no grade rests on it)
+  >
+  > Product basis: philosophy (ratified 2026-11-11 by the product owner), with the brief in the product owner's words
+  >
+  > Not audited: none
+  >
+  > Missing inputs: none
+  >
+  > Value documents changed in range:
+  > - `docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md` (commit 0e9bf955). It adds the paragraph on his answer of 2026-12-14 and three statements. The amendment carries its ratification record, his words quoted whole with the date: "Go with B on the joins." The two statements tagged told are support; the third is Counsel's statement of fact and is not relied on.
+  > - `docs/coding-agent/briefs/completed/good-design-by-default-brief.md` and `docs/coding-agent/briefs/completed/what-is-written-earns-its-place-brief.md`, added with main's merge. They are completed briefs of other runs and are not relied on.
+  > - No pointer line was removed or changed. The range's change to `common.md` came with main and touches neither the pointer lines nor Standing Approvals.
+  >
+  > Items:
+  >
+  > 1. ADR-D-0145 exists as a proposed record of its own, holding the clause on an irreversible or outward-facing action that no standing approval covers | maps to the brief | cited | brief, "Directed during the run", 2026-12-14: "The clause of ADR-D-0134 that an irreversible or outward-facing action which no standing approval covers waits for whoever holds the authority for it has a record of its own." (told: "Go with B on the joins."; ADR-D-0134 is that day's number for today's ADR-D-0136) | -
+  >
+  > 2. ADR-D-0145's two Decision lines, Why, rejected alternative with its reopen condition, two Validation lines and Revisit line carry ADR-D-0065's clause unchanged (traced to ADR-D-0065's two Decision lines on such an action, its rejected alternative and its second Revisit line; the Why quotes "The line" exactly) | maps to the brief | cited | brief: "The decisions themselves do not change. The work moves altitude, not outcome"; product philosophy, "The line": "What cannot be undone, and what reaches outside the work, waits for the person's yes." | -
+  >
+  > 3. ADR-D-0136 narrowed: the action's condition, its context sentence, the Why's sentence on "The line", the rejected alternative, two Validation lines and one Revisit line leave it; "An item the value audit holds for a decision above the run does not go ahead" stays as a line of its own; every other Decision clause of ADR-D-0065 it held is still there | maps to the brief | cited | brief: "The decisions themselves do not change."; brief, 2026-12-14: "The clause of ADR-D-0134 … has a record of its own." | -
+  >
+  > 4. Orchestrator ruling after review: ADR-D-0136's list of conditions gains "the unit meets the condition ADR-D-0145 states for it", so that ADR-D-0137 and ADR-D-0144, which send a changed unit back to "the conditions of ADR-D-0136", still reach the action's condition | maps to the brief | cited | brief: "The decisions themselves do not change." (ADR-D-0065 has fresh authorization under a brief need "these conditions on the unit as it then stands", the action's condition among them) | -
+  >
+  > 5. Orchestrator ruling after review: ADR-D-0145's first Decision line opens "The ratification authorizes a unit … only when" | maps to the brief | cited | brief: "The decisions themselves do not change." (ADR-D-0065's enclosing Decision line is "the ratification authorizes … only when") | -
+  >
+  > 6. Pointers moved to ADR-D-0145: three in ADR-D-0131, the "With … replaces ADR-D-0065 in full" lines of ADR-D-0136 and ADR-D-0137, and ADR-D-0136's boundary and Validation. No other proposed record cites the moved clause through ADR-D-0136 (searched) | maps to the brief | cited | brief: "The decisions themselves do not change." | -
+  >
+  > 7. The other four joins left as they were (beyond renumbering, the records holding them are unchanged in the range; ADR-I-0009 is not in it) | maps to the brief | cited | brief, 2026-12-14: "The other four joins stay: in ADR-D-0122, ADR-D-0139, ADR-D-0140 and ADR-I-0009." | -
+  >
+  > 8. Orchestrator rulings: the draft's sentence giving a reason for standing apart is left out and More Information says he chose so on 2026-12-14; after the first verdict, that dated sentence stays for him to keep or drop | maps to the brief | inferred | extends brief, 2026-12-14: "The clause of ADR-D-0134 … has a record of its own."; brief, 2026-11-18: "a detail stays when the decision would not bind without it, or a first-time reader would not understand the decision without it". Cheap to undo while the record is proposed | -
+  >
+  > 9. Orchestrator ruling: the new record numbered next after the set, not beside ADR-D-0136 and ADR-D-0137 | maps to the brief | inferred | extends brief, 2026-11-11: "so that the run's proposed records skip no number" (told: "ADR numbering should be changed as offered."). Cheap to undo | -
+  >
+  > 10. Worker's judgement call and the ruling that replaced it: the Worker had ADR-D-0145 depend on ADR-D-0136 and the Orchestrator first kept it; after review ADR-D-0136 depends on ADR-D-0145, which lists ADR-D-0134 and ADR-D-0131. The tree is graded | maps to the brief | inferred | extends brief: "The clause of ADR-D-0134 … has a record of its own." and "The decisions themselves do not change." Cheap to undo | -
+  >
+  > 11. Orchestrator ruling: ADR-D-0138 gets no pointer (checked: it cites ADR-D-0136 for authorization in general, never this clause) | maps to the brief | cited | brief: "The decisions themselves do not change." | -
+  >
+  > 12. ADR-D-0145's front matter: `supersedes` ADR-D-0065, `consulted: ["Claude Opus 5.5"]`, `date` moved to 2026-12-14; Orchestrator ruling that `consulted` stays because the model is the one that wrote it | maps to the brief | inferred | extends brief, 2026-11-11: "Each of the two records names, in its `consulted` field, the model he talked with about the decision and the model that wrote the record." (told: "Name the model who I talked to, and have written the document, in the consulted section"). The brief's line extending this to later records is tagged inferred with no record of its own and is not relied on. Cheap to undo | -
+  >
+  > 13. Orchestrator ruling: the earlier working draft is the starting point, its numbers mapped to the final ones | internal mechanics | inferred | extends engineering philosophy, section 4: "The route. Steps, methods and the order of work are the reader's." The result was checked against ADR-D-0065 itself, not the draft. Cheap to undo | -
+  >
+  > 14. Main as of 9796ae19 merged into the branch (8792a69c) | internal mechanics | inferred | extends engineering philosophy, section 4: "The route. Steps, methods and the order of work are the reader's." Nothing observable differs once the branch lands, since main already holds that content. Unpushed, so cheap to undo. The owner's "merge 118, 119 and 120." is quoted only in the changes file, stands in no value document, and is not relied on | -
+  >
+  > 15. The merge's one conflict, step 3 of `plugins/coding-agent-orchestration-harness/skills/orchestration-harness/references/lifecycle-gates.md`, takes both: the branch's condition (a contract-shape change pauses only where what the run can read does not settle that nothing relies on the shape, otherwise goes on and is told in a line) and main's sentence, word for word, that only the act asked about and what depends on it waits. The branch's own "stop dispatching further Workers" gives way to main's sentence, so the pause on main is no wider or narrower than main already has it | maps to the brief | cited | brief, 2026-11-25: "A run that finds it must change the shape of something other work could rely on makes the change and tells him in a line, where what the run can read settles that nothing relies on it. He is asked only where that cannot be settled." (accepted: "Go with B.") | -
+  >
+  > 16. Orchestrator ruling: the 30 proposed records renumbered by two, ADR-D-0117 to 0143 becoming ADR-D-0119 to 0145, in file names, front matter and text, because main's accepted ADR-D-0117 and ADR-D-0118 now hold those numbers; entries in the changes file keep the numbers of their day | maps to the brief | inferred | extends brief, 2026-11-11: "so that the run's proposed records skip no number" (told: "ADR numbering should be changed as offered."), and brief, 2026-12-08: "reaches him as one pull request, and he accepts its records by name". Proposed and unpushed, so cheap to undo | -
+  >
+  > 17. Orchestrator ruling: ADR-D-0058's pointers in the set moved to ADR-D-0118, which replaces it on main: ADR-D-0144's `depends_on` and Not covered line, and ADR-D-0132's Not covered line, worded as main's ADR-D-0057 and ADR-D-0053 now have them | maps to the brief | cited | brief: "The decisions themselves do not change." (each proposed record carries the accepted record it replaces as that record now stands). The Related pointer in ADR-D-0144's More Information was left on ADR-D-0058 | -
+  >
+  > 18. Orchestrator ruling after review: ADR-D-0144 gains the Validation line "a dispatched agent's report did not say what it found and what it did inside its own work, or what reached beyond that work was not referred when met" | maps to the brief | cited | brief: "The decisions themselves do not change." (main's accepted ADR-D-0057, which ADR-D-0144 replaces in full, now has "A dispatched agent's report says what it found and what it did inside its own work, and refers what reaches beyond that work when met rather than absorbing it into the change."). The line checks a matter ADR-D-0144's own Not covered gives to ADR-D-0118, as it does in ADR-D-0057 on main | -
+  >
+  > 19. Run record: result table brought to the new numbers, ADR-D-0065's row to three records, ADR-D-0058's row to its replacement, the count to 30; Orchestrator ruling after review that the State line names the renumbering (commit 57dc98b8) as the boundary between old and new numbers | maps to the brief | cited | brief, Pass conditions: "The check's result for every record is recorded: meets, rewritten (to which), split (into which), retired (material where), or raised." Rows checked against the tree | -
+  >
+  > 20. The branch is to be pushed to its pull request after this audit (stated in the section as "before the push"; not done in the range) | maps to the brief | cited | standing approval, `docs/coding-agent/rules/common.md`, Standing Approvals, in effect at HEAD and not added in the range: "A finished, reviewed run may publish its branch and open pull requests in this repository without asking first. Merges are not covered and wait for the owner.", given and accepted by ebigunso on 2026-09-30: "The common rule proposed, accepted." Whether those words were said is not something a file can show. Any merge still waits for him | -
+  >
+  > 21. ADR-D-0053 (accepted), reworded in the range by main's merge and identical to main: in Not covered, "ADR-D-0058" becomes "ADR-D-0118" | internal mechanics | not audited | a pointer only; decision, boundary, reasons and reopen conditions unchanged | -
+  >
+  > 22. ADR-D-0057 (accepted), reworded in the range by main's merge and identical to main. Changed words: the `depends_on` and Related pointers from ADR-D-0058 to ADR-D-0118; in Not covered, "what a Worker may act on alone, and that everything else it finds waits for the Orchestrator's ruling (ADR-D-0058)" becomes "what a Worker decides and does inside its own work, and that what reaches beyond that work goes to the Orchestrator when the Worker meets it (ADR-D-0118)"; the Validation line "surfaces a discovery rather than absorbing it into its work" becomes "says what it found and what it did inside its own work, and refers what reaches beyond that work when met rather than absorbing it into the change" | internal mechanics | not audited | its Decision, Why, Rejected Alternatives and Revisit When are unchanged; the matter left out is the same one, now described as ADR-D-0118 holds it | -
+  >
+  > Retirements arriving with main, not rewordings: ADR-D-0019 and ADR-D-0058 moved under `superseded/` with their replacements ADR-D-0117 and ADR-D-0118, and the pointer lines of five already retired records follow the renamed files. No accepted record is reworded by this unit's own commits: every record they touch is `proposed`, and ADR-D-0065 is not in the range.
+  >
+  > Human-only conditions pending: none marked in the brief; its two pass conditions carry no human-only mark, and the first ("a reader can state what it decides in one sentence from its title") is a reader's judgement. Acceptance by name is still his to give for ADR-D-0119 to ADR-D-0145 and ADR-I-0008 to ADR-I-0010 ("Acceptance is by name, as the standard says").
+  >
+  > Scenarios:
+  > - 1 (a Decision that lists a route, rewritten as one decision; short title): ready for the owner's judgement, as before. No new instance; ADR-D-0145's title is one long sentence of two clauses.
+  > - 2 (a record deciding two things, split, each accepted by name): demonstrated, as before. To observe: read ADR-D-0071 and ADR-D-0072, and ADR-D-0076 to ADR-D-0087, all `accepted`, beside ADR-D-0016, 0011, 0014, 0029, 0063 and 0066 under `superseded/`. A further instance is proposed: ADR-D-0136, ADR-D-0137 and ADR-D-0145 beside ADR-D-0065, still accepted.
+  > - 3 (a rule with a status field, retired): not yet.
+  > - 4 (a decision no longer true, brought to the owner): demonstrated, as before. To observe: read the brief's "The three raised decisions, answered 2026-11-11" and its answers of 2026-11-25 on ADR-D-0057 and ADR-D-0024, beside those two records still `accepted` in the tree with their replacements only proposed. ADR-D-0020 is no longer the way to see it.
+  > - getting closer: yes, narrowly. His answer on the joins is applied as he chose: the clause stands in its own record with ADR-D-0065's wording carried. The set of 30 has unbroken numbers that no longer collide with main's two new records, it follows main's replacement of ADR-D-0058, and the result table matches the tree, so what remains for these 30 is his acceptance by name. Against that: no scenario state moved, none of the 30 is accepted, seven records of the last area are unchecked, scenario 3 has never been exercised, and this unit needed a second closing audit because main moved under it.
+
+- Acting on the verdict: nothing is held, so this change closes and the branch is pushed as audited. Inferred calls noted as the verdict states them; no item is marked direction. Of the four things it names to act on: the Related pointer in ADR-D-0144 still on ADR-D-0058, and scenario 4's way to observe in the run record, are changes to the work and go in a next small change, reviewed and audited before it is pushed, with Counsel's 24 lines of the notes file of 2026-11-24 and 2026-11-25; the brief's numbers two lower than the tree are Counsel's, and Counsel is told; ADR-D-0145's `consulted` field he sees when he reads it by name.
