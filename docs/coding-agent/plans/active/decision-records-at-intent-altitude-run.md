@@ -112,3 +112,12 @@ Answered here and in the pull request's description; no reply is posted on GitHu
 - `docs/coding-agent/rules/orchestrator.md` and `worker.md`, `last_updated`: fixed, set to 2026-12-08, the date of their edit (40cabe3a). `common.md` carries main's later date.
 - ADR-D-0145, the pull request's title and description still naming 29 records: fixed before this unit; the description is brought to the 32 records at this unit's push.
 - The five threads of 2026-12-08 were fixed in d7ffef0b and are resolved.
+
+## Decision log, 2026-12-18
+
+The owner answered “I think that is good. Proceed with that.” to the proposal to keep ADR-D-0136, extend the treatment of customer-only questions through Counsel and honour explicit delegation under ADR-D-0132. This authorizes the revisions. Acceptance by name and merge remain separate.
+
+- Propose ADR-D-0148, “Counsel can advise on intent, but only the owner's words settle an escalated design choice”, to replace ADR-D-0097 in full. A customer-only question must survive the handoff. Otherwise Counsel can silently take a decision that belongs to the owner. Keep ordinary task questions and advice within their existing limits.
+- Revise ADR-D-0132 to let an explicit delegation determine who decides. Report delegated tradeoffs with the result and raise the rest promptly. A request for research alone leaves adoption open. The distinction prevents both unwanted interruptions and silent commitments. Apply the same distinction to departures under ADR-D-0133 and discoveries under ADR-D-0144.
+- Both decisions constrain future delegation and delivery independently. A missed question or an unauthorized commitment can escape review until users experience it. Implementation alone cannot explain why owners retain customer choices while delegating selected decisions. Keep the records proposed and their predecessors in force pending acceptance.
+- ADR-D-0136 stays as drafted. Authority for a specific action cannot supply grounds for its surrounding work.

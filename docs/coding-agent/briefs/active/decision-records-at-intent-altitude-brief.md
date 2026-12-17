@@ -168,6 +168,10 @@ For this work the owner also asked to try consulting Neon where applicable to se
 
 A note on record numbers, 2026-12-14, Counsel's statement of fact and no statement of his. The entries above dated 2026-12-08 and 2026-12-14 name the proposed records by the numbers they had on the day. Pull request 119 then merged and took ADR-D-0117 and ADR-D-0118, so in pull request 122 as it now stands every ADR-D number of the proposed set is two higher than in those entries (the ADR-D-0134 of those entries is ADR-D-0136, ADR-D-0122 is ADR-D-0124, ADR-D-0139 and ADR-D-0140 are ADR-D-0141 and ADR-D-0142), the clause set apart by his answer of 2026-12-14 is ADR-D-0145, and the ADR-I numbers did not move. On 2026-12-14 the proposed set ran through ADR-D-0145. On 2026-12-15, ADR-D-0146 was split from ADR-D-0128 and ADR-D-0147 from ADR-D-0138. The 32 records now proposed for acceptance by name in pull request 122 are ADR-D-0119 to ADR-D-0147 and ADR-I-0008 to ADR-I-0010.
 
+## Design choices and delegation, 2026-12-18
+
+The owner answered “I think that is good. Proceed with that.” to the recommendation to keep ADR-D-0136 as drafted, carry customer-only design questions through Counsel and honour explicitly delegated design choices. Within the delegation, the run decides and presents the result and tradeoff at closeout. Other design questions go to the owner promptly. Exploration alone grants no implementation authority. Existing consent, audit and team approval requirements stand. This direction authorizes proposing the successor to ADR-D-0097. The records still require acceptance by name.
+
 ## Limits
 
 - The work runs beside the two runs in progress, as he asked, and lands by its own acceptance. **constraint** *(told 2026-11-02: "as a parallel task")*
