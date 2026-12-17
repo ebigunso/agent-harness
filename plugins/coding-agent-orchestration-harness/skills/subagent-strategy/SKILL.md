@@ -18,7 +18,7 @@ This skill standardizes how the Orchestrator uses subagents to:
 1) Delegate to preserve Orchestrator context
 - Use Workers for implementation tasks.
 - Use Researcher for read-only exploration and plan-fill inputs; which option a Researcher runs on (by which relay, on which model, at which setting) is chosen as references/model-routing.md "Choosing where research goes" states.
-- For open work continue with the same Researcher through design. Obtain independent evidence or critique as needed per `orchestration-harness/references/design-cycle.md`. The dispatcher relays follow-ups. Keep the Reviewer independent.
+- For open work continue with the same Researcher through design where possible. Obtain independent evidence or critique as needed per `orchestration-harness/references/design-cycle.md`. The dispatcher relays follow-ups. Keep the Reviewer independent.
 - Use Reviewer for read-only review + E2E/visual evidence when required.
 - Use Auditor for the value audit and the in-loop goal assessment, dispatched with its fixed template only.
 

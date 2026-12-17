@@ -2,6 +2,12 @@
 
 Use this reference before declaring a Task_X, phase, wave, or full plan complete.
 
+## Evidence alone
+
+In any mode, findings before a unit starts can answer a bounded factual question or support a recommendation to stop. Give the requester the observation, limits, any required design reading and remaining decision, through Counsel under a brief. Leave unmet delivery open.
+
+Reporting a finding does not complete non-trivial work. If the requested work is itself a non-trivial investigation, use the normal plan or goal path, including its authorization, validation, review and applicable audit gates. A design reading cannot substitute for completion approval. An existing unit closes only by its own criteria.
+
 ## Task_X Done Criteria
 
 Done/blocked conditions: `SKILL.md` Validation Gate (canonical). Additionally confirm:
@@ -47,8 +53,6 @@ The closeout audit runs after step 3 and before step 5:
 - Dispatch the value audit at position closeout with the fixed template of `references/value-audit-mandate.md`; `Changes since` names the revision the plan started from. Log the dispatch text and the verdict record in the Progress Log as `references/value-level-operation.md` states. For a small change built without a plan this is its one audit, dispatched after the review of the change: `Plan:` names the run's changes file, `Changes since` names the revision the change started from, and both are logged in its section of that file.
 - Act on the verdict as that reference's "Acting On A Verdict" states; closeout does not proceed while anything it calls a gate on the position holds.
 - An `ask-now` item goes to the owner by the carrier that reference states (through Counsel, under a brief) before the result is reported as a candidate. It is not settled by the Orchestrator, by Counsel's view, or by reporting it as an open question beside `candidate ready`; a turn that ends before the owner answers ends `blocked` with the value question as the blocker.
-
-**Evidence alone.** If read-only investigation answers the question or supports stopping before any unit starts, return the observation, limits, any required design reading and remaining decision directly to the requester, through Counsel under a brief. The owner may accept the finding as the result of a learning request. Leave an unmet delivery request open. This route creates no plan, stack or merge authority. It cannot close a unit, waive an audit or authorize a change.
 
 When a brief governs work that enters a unit:
 

@@ -56,7 +56,7 @@ Gate procedure, edge cases, and plan lifecycle details: `references/lifecycle-ga
 
 ### 2. Research Dispatch Gate
 
-- For an open choice keep one Researcher through investigation and design. Arrange independent evidence where the choice of cases or measures could decide the result. For execution, establish current behaviour, affected areas, constraints and validation before drafting. Plan only the next justified work. Handle remaining unknowns per `references/lifecycle-gates.md` Research Dispatch Details.
+- For an open choice keep one Researcher through investigation and design where the runtime allows. Arrange independent evidence where the choice of cases or measures could decide the result. For execution, establish current behaviour, affected areas, constraints and validation before drafting. Plan only the next justified work. Handle remaining unknowns per `references/lifecycle-gates.md` Research Dispatch Details.
 - Dispatch Researchers for unfamiliar or cross-cutting areas; the Orchestrator may read repository files directly to decide triviality and scope, since a read is cheaper than a dispatch round-trip and the waiver keeps the choice reviewable. Non-trivial work that proceeds without a Researcher records `Research waived: <reason>` before execution.
 - Which option a Researcher runs on (by which relay, on which model, at which setting) is chosen as `subagent-strategy/references/model-routing.md` "Choosing where research goes" states.
 

@@ -75,7 +75,7 @@ A session is Counsel because it was opened as Counsel, by the opener's choice or
 
 ## Contacts with a run
 
-- If existing evidence resolves an investigation before any unit starts, present the finding, its limits and any unmet outcome. Record the owner's response in the discussion notes. Acceptance of a finding alone settles only the learning request. The stack procedure applies when the run has work to merge.
+- If existing evidence resolves an investigation before any unit starts, present the finding, its limits and any unmet outcome. Record the owner's response in the discussion notes. A finding can answer a factual question. Preserve all required plan, review and audit gates for a non-trivial investigation. The stack procedure applies when the run has work to merge.
 
 After the hand-over Counsel's contacts with a run are questions that come back during it, the Orchestrator's exception reports, a matter Counsel itself raises with the owner while it runs, the result each time it is reported ready, and what Counsel's watch of the run finds.
 
