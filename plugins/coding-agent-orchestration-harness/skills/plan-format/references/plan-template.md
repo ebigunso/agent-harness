@@ -33,10 +33,9 @@ Every section stays. A section, or a labelled line within one, with nothing to s
 - Non-goals:
 
 ## Design
-- Chosen: <design>. Structure: <...>. Evolution: <...>. Verification: <...>. Operation: <...>. Human: <...>. Safety: <...>. (consumers: see the Compatibility stance)
-- Alternative: <design differing on at least one lens>. Structure: <...>. Evolution: <...>. Verification: <...>. Operation: <...>. Human: <...>. Safety: <...>.
-- Why chosen: <why the chosen one wins>
-- Proportional form when the change touches no responsibility, contract, persisted state, new component, trust boundary, or hot path: `- Chosen: <one line>; no alternative required.`
+- Chosen: <next justified change or probe and why, with evidence>
+- For an open choice: <simplest alternative and decisive difference, or comparison, decision-changing observation and test limits>
+- Design review where required: <response and disposition or applicable waiver>
 
 ## Compatibility stance (required if a contract/interface/persisted format is touched)
 - surface: <contract/interface/format being changed>

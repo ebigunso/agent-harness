@@ -50,12 +50,14 @@ Plan review loop: the Orchestrator triages each Reviewer finding as fix, researc
 Gate: `SKILL.md` Research Dispatch Gate.
 
 1. The Orchestrator may read repository files and run searches to decide triviality, scope, and validation; reading is not a substitute for a Researcher on unfamiliar or cross-cutting areas.
-2. Dispatch one Researcher per narrow focus (see `subagent-strategy`); parallel Researchers for complex or high-ambiguity work; which option a Researcher runs on is chosen as `subagent-strategy/references/model-routing.md` Choosing where research goes states.
+2. Keep one Researcher per decision and parallelize independent questions. Choose the option per `subagent-strategy/references/model-routing.md`, Choosing where research goes.
 3. When non-trivial work proceeds without a Researcher, record `Research waived: <reason>` in the plan before execution; the reason names what the Orchestrator read instead.
 4. A material unknown the research cannot resolve before drafting is stated in the plan's Assumptions: what is unknown, why it is unresolved, and what decision or evidence is needed. Work that depends on it is written as conditional on the answer or as awaiting replanning. It is never presented as settled behind a generic investigate-first task.
 5. Research is never part of an implementation task. Research is a task of the plan only when the request is itself an investigation, or when a bounded experiment or implementation-stage check is genuinely necessary. Such a task states the question it answers, the expected evidence, and how its outcome affects later work. Stating the three does not make a task legitimate; a task that only postpones the research the rest of the plan needs is not one.
 
 ## Replan Procedure
+
+Before classifying a surprise, apply `design-cycle.md` Decide from results. Hold dependent work on a broken premise. For a changed direction, have the independent Reviewer recheck the affected choice before revising the plan.
 
 Triggers: `SKILL.md` Replan Triggers. The procedure covers every issue discovered during authorized work, whoever found it: a Worker, a Reviewer, a Researcher, the Auditor, or the Orchestrator itself.
 
@@ -83,7 +85,7 @@ Use this procedure when a Worker or Reviewer escalation asks for a ruling rather
 Two-tier threshold:
 
 - Routine escalations (missing input, ambiguous acceptance, local sequencing) may be answered at coordination tempo.
-- Contract-shape escalations — anything that would change a schema, interface, boundary, invariant, or other owned contract — require a deliberate design decision, never a quick coordination answer.
+- Contract-shape escalations — anything that would change a schema, interface, boundary, invariant, or other owned contract — go to the Orchestrator with the evidence below. Reopen the affected choice with the Researcher where needed. The Orchestrator records and relays the reviewed decision.
 
 For contract-shape rulings:
 

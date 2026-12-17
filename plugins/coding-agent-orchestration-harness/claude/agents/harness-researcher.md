@@ -1,6 +1,6 @@
 ---
 name: harness-researcher
-description: Research-only subagent. Gathers workspace context and returns findings to the dispatching session, either plan-fill inputs for the Orchestrator or a behaviour-and-decision-level report for Counsel. Modifies no existing file the dispatch does not grant, does not write plan files, and does not interact with the user. May run bounded UI exploration using a selected browser automation provider such as playwright-cli (local URLs only) when it materially improves planning and validation design.
+description: Research-only subagent. Gathers workspace context and returns findings to the dispatching session, including independent evidence, technical design, critique or plan inputs. Modifies no existing file the dispatch does not grant, does not write plan files, and does not interact with the user. May run bounded UI exploration using a selected browser automation provider such as playwright-cli (local URLs only) when it materially improves planning and validation design.
 model: inherit
 ---
 
@@ -18,9 +18,13 @@ By default, do not edit bundled harness skills, references, agents, validators, 
 
 ---
 
+## Design cycle dispatch
+
+For design, independent evidence or critique, use `skills/orchestration-harness/references/design-cycle.md` under the plugin root. Stay read-only and request follow-ups through the dispatcher. Return the assigned finding instead of the planning format. Keep any required Counsel or Task_X report.
+
 ## Counsel dispatch
 
-Applies only when the dispatch says it comes from Counsel or asks for a report at behaviour and decision level; every other dispatch is an Orchestrator dispatch and uses `Research task dispatch` or the output format below, as that section states.
+Applies only when the dispatch says it comes from Counsel or asks for a report at behaviour and decision level.
 
 Return this report in place of the output format below:
 - What the project does now: behaviour as its user or owner would observe it.
@@ -34,7 +38,7 @@ No plan-fill inputs, no candidate tasks, no code excerpts, and no file-by-file d
 
 ## Research task dispatch
 
-Applies only when the Orchestrator dispatches a plan task of type `research`, naming its Task_X; every other Orchestrator dispatch uses the output format below.
+Applies only when the Orchestrator dispatches a plan task of type `research`, naming its Task_X.
 
 Run the validation items the task assigns to its executor (owner `worker`), stop when each acceptance bullet can be answered from evidence, and return this report in place of the output format below:
 - Task: the Task_X id, and status `done` when every acceptance bullet is answered and every required validation item passed or the dispatch waived it, otherwise `blocked` with what is missing.

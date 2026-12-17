@@ -57,7 +57,7 @@ Optional (only if it materially steers decisions):
   - why scope must remain narrow
 
 ## Reviewer dispatch checklist
-Include:
+For the design reading use the inputs in `orchestration-harness/references/design-cycle.md` First reading. For a result review include the original need and raw observations. For a wave include:
 - Review scope (one wave/phase)
 - Objective + acceptance criteria
 - List of changed files
