@@ -8,7 +8,7 @@ What every prompt carries, and what it points at rather than restates, is in `su
 
 ## Researcher Dispatch
 
-Researcher is research-only.
+Researcher is read-only for design work. For design, independent evidence or critique use `design-cycle.md` Read-only assignments instead of the planning output below.
 
 Research, a plan task of type `research` included, goes to a Researcher, on the option chosen as `subagent-strategy/references/model-routing.md` "Choosing where research goes" states.
 
@@ -56,7 +56,7 @@ Worker must not:
 
 ## Reviewer Dispatch
 
-Reviewer is review-only and acceptance-facing.
+Reviewer is review-only. For an open choice use `design-cycle.md` First reading before sending a plan or wave packet.
 
 Provide a Reviewer packet when available:
 

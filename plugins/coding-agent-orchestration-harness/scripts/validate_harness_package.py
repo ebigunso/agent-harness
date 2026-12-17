@@ -136,6 +136,7 @@ def check_role_map(errors: list[str]) -> None:
         return
     text = role_map.read_text(encoding="utf-8")
     expected_paths = [
+        role_map.with_name("design-cycle.md"),
         ROOT / "agents" / "Orchestrator.md",
         ROOT / "agents" / "Researcher.md",
         ROOT / "agents" / "Worker.md",
@@ -156,6 +157,10 @@ def check_role_map(errors: list[str]) -> None:
     for path in expected_paths:
         if not path.exists():
             fail(errors, f"role map expected file does not exist: {path}")
+        elif path.stem.lower().endswith(("researcher", "reviewer")) and (
+            "skills/orchestration-harness/references/design-cycle.md" not in path.read_text(encoding="utf-8")
+        ):
+            fail(errors, f"{path}: missing design cycle routing")
     role_map_tokens = (
         "Orchestrator",
         "Researcher",

@@ -2,6 +2,14 @@
 
 This plugin provides a shared orchestration harness for GitHub Copilot, Claude Code, and Codex.
 
+## Updating To 1.10.0
+
+For an open design question, one Researcher can follow the evidence through to a recommendation. An independent Reviewer checks the direction against your request before dependent work begins. A failed prediction during ordinary work can reopen the choice. Clear changes keep their existing review path.
+
+The run reports what it learned separately from what it delivered. Ending an investigation leaves an unmet goal open. Existing approvals, spending limits and audits still apply.
+
+If you installed Codex agent profiles with the bootstrap, review any local edits and run it again with `--overwrite-agents` to update the profiles.
+
 ## Updating To 1.9.0
 
 Ten things differ from versions before 1.9.0:
@@ -52,6 +60,10 @@ Logical roles are stable; physical names vary by runtime.
 | Counsel | Counsel | harness-counsel | main Codex thread following `$counsel` |
 
 Canonical reference: `skills/orchestration-harness/references/runtime-role-map.md`.
+
+## Working through unknowns
+
+Give the run a result or question, what it can decide and any limits. The [design cycle](skills/orchestration-harness/references/design-cycle.md) explains when the Researcher seeks independent evidence, how the Reviewer challenges a recommendation and when the run changes direction.
 
 ## Counsel Session
 
