@@ -2048,3 +2048,7 @@ Small changes built without a plan under the governing brief, each from the owne
 - Repeated all five checks on a fresh export of tree 37bc0e3de97f3d5a2040e20615c45384c8ad0580. All passed. Checked the exact 33 proposed IDs and their predecessor and dependency paths, the renamed file's inbound links, whitespace and local path privacy. No live agent behaviour was measured.
 - Independent Reviewer approved the integration and policy changes at 8625cf5e with no open findings. The Reviewer checked the diff and relied on the exported validation results. At retirement repair the reference from ADR-D-0148 to ADR-D-0034 if its successors are accepted.
 - All 33 records remain proposed. The 19 predecessors remain in place. Acceptance by name and permission to merge are separate.
+
+## Filing the two completed plans, 2026-12-18
+
+The corrections and owner-answers plans were both marked done. Moved them to completed and repaired the live references in 168c8b6b. Review found the path replacement also changed historical audit quotations. Restored those in beb56f13 and verified each progress log against 99ee4ccf in full. Both plans passed the plan validator again, the diff passed whitespace checks and the independent Reviewer approved the corrected change at beb56f13. The overall run remains active.
