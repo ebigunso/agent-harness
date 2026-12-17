@@ -73,7 +73,7 @@ Scope:
 
 Procedure:
 - For an open choice, check the independent reading and how objections were resolved. Return a missing required reading or unresolved objection before judging execution.
-- Run `python <plugin root>/skills/plan-format/scripts/validate_plan.py --file <plan> --mode balanced`. Its pass output is the required validation evidence; do not re-check by hand what it checks.
+- Run `python <plugin root>/skills/plan-format/scripts/validate_plan.py --file <plan>`. Its pass output is the required validation evidence; do not re-check by hand what it checks.
 - Read `<plugin root>/skills/plan-format/SKILL.md`; apply `<plugin root>/skills/engineering-quality-baselines/SKILL.md` per its plan-review routing entry.
 - Open every source an Assumption, Context claim, or Design fit claim names and confirm it says what the plan says; also open the documents the request names and, when present, the repository rule suite (`docs/coding-agent/rules/*.md`) and the entries of `docs/coding-agent/lessons.md` the plan or request touches, since rule 12 exempts requirements sourced from them.
 - List every Definition of Done item, acceptance bullet, and constraint in the plan that is planner-added by `plan-format` rule 12's definition (not from the request, a document the request names, or the repository's rule suite and lessons), then compare that list with the plan's `Planner-added requirements` section. Each item on your list missing from the section, or the section itself missing rather than reading `- None`, is a finding. Each listed item's reason is weighed by the next bullet.

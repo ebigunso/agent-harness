@@ -152,9 +152,11 @@ Schema migration should be targeted. For schema v2, add or refresh `reviewer.md`
 
 Run targeted refresh when:
 
-- the current task edits lifecycle refresh-source paths;
+- a task has edited lifecycle refresh-source paths;
 - source drift is detected through the sidecar;
 - Worker, Reviewer, Researcher, CI, or user feedback contradicts existing rules.
+
+A targeted refresh is lifecycle work of its own. A task that is not about the rules neither runs it nor opens `_lifecycle.json` as a step of that task, even where its edits call for one.
 
 ## Repair Triggers
 
@@ -175,4 +177,4 @@ For trivial tasks, skip rule-readiness checks unless the task directly edits rul
 
 For non-trivial tasks, read `index.md` only when repo rules are needed for planning, validation, review, or repository-specific constraints.
 
-Read `_lifecycle.json` only for bootstrap, repair, schema migration, targeted refresh, source-drift diagnosis, or contradiction handling.
+Read `_lifecycle.json` only for bootstrap, repair, schema migration, targeted refresh, source-drift diagnosis, or contradiction handling, each as lifecycle work on the rules and never as a step of a task that is not about the rules.

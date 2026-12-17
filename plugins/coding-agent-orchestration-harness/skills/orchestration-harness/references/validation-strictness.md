@@ -2,8 +2,6 @@
 
 The harness validates contracts and completion state strictly while keeping execution strategy and prose flexible.
 
-Default runtime-facing mode is `balanced`.
-
 ## Hard rules
 
 Block progression.
@@ -39,9 +37,3 @@ Examples:
 - prompt wording;
 - non-critical optional validations;
 - adapter wording differences that preserve shared semantics.
-
-## Mode Guidance
-
-- `strict`: hard-fail hard rules and elevate selected soft rules when release or governance risk is high.
-- `balanced`: hard-fail malformed contracts and missing required evidence; warn on subjective quality or uncertain heuristics.
-- `relaxed`: report issues without blocking except for unsafe or clearly malformed critical contracts.

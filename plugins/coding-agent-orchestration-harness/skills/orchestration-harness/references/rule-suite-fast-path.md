@@ -4,7 +4,7 @@ Use this reference when tempted toward rule lifecycle work (bootstrap, repair, s
 
 ## Repository Rule Entry
 
-The three-file load, its trigger, and the absent-rules behavior are stated once, in `SKILL.md` Repository Rule Entry: `index.md` is read for every repository coding task before planning, editing, dispatching subagents, or selecting validation/review policy, and the role rule files follow when the suite is present. That load is rule instruction loading, not rule-suite readiness work: do not read `_lifecycle.json`, bootstrap rules, or refresh rules, and do not run `rulebook`, unless the fast path below or the task itself requires lifecycle work.
+The three-file load, its trigger, and the absent-rules behavior are stated once, in `SKILL.md` Repository Rule Entry: `index.md` is read for every repository coding task before planning, editing, dispatching subagents, or selecting validation/review policy, and the role rule files follow when the suite is present. That load is rule instruction loading, not rule-suite readiness work: do not read `_lifecycle.json`, bootstrap rules, or refresh rules, and do not run `rulebook`, unless the task is itself lifecycle work on the rules; lifecycle work the fast path below finds called for is done as work of its own.
 
 ## Fast Path Rules
 
@@ -22,12 +22,14 @@ For trivial work, skip rule-readiness checks unless the task directly touches:
 
 Do not read `_lifecycle.json` solely to decide whether trivial work can stay on the fast path. If refresh-source matching is unknown and no other trigger applies, keep the trivial fast path.
 
+A rule-readiness check made for a task that is not about the rules does not open `_lifecycle.json`. Where that task's edits call for a targeted refresh, the refresh is lifecycle work of its own and not a step of that task.
+
 For non-trivial work, use repo rules when they are needed for planning, validation, review policy, or repository-specific constraints.
 
 Fast path:
 
 1. With `index.md` already read under the Repository Rule Entry: if its schema matches, required files exist, and no current task signal invalidates the rules, use the relevant role rule files as they are.
-2. Do not read `_lifecycle.json` unless lifecycle work is needed.
+2. Do not read `_lifecycle.json` unless doing lifecycle work on the rules.
 
 ## When To Use `rulebook`
 

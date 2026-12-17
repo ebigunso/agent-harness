@@ -447,6 +447,551 @@ Item | reading | statement relied on
 - Reading compared: Item 1 (the prompt changed): read `covered`, graded `cited`: agrees. Item 2 (the ruling before dispatch): the same reading line: agrees. Item 3 ("In one paragraph" kept): read `extends`, graded `inferred`: agrees. "The fork" dropped is unread. Item 4 (the standard's words used verbatim): diverges. Read `extends` ("the standard is the one home of the rule; the Worker's calls"); graded `cited` on Template line, since using the standard's words is what "asks for what the standard now says" asks. Item 5 (the sentences on accounts and on naming a document left to the pointer): read `extends`, graded `inferred`: agrees. Item 6 ("no history of the investigation" kept): read `extends`, graded `inferred`: agrees. Item 7 (the version stays 1.7.1): read `extends`, graded `inferred`: agrees. Item 8 (a repository's own copy changes at setup's refresh): diverges. Read `extends` ("the existing refresh rule; rulings"); graded `cited` on Refresh and Refresh limits, which the brief states. Items 9, 10 and 11 (no plan; the branch and the pull request's text; the Worker and the review seat): unread.
 - Findings compared: none found for this change. The range adds no line under `Findings`, and no item line notes a departure from a means; the statement built is a gives. I did not read the findings of earlier units.
 
+### decision-records-at-intent-altitude-audit-area-plan, plan draft
+
+- DoD: each of the four has a result | covered | brief, Pass conditions: "The check's result for every record is recorded"
+- DoD: present form, one decision by the owner's test | covered | brief: the owner's test; the template change of 2026-11-11
+- DoD: consulted names the old entries and the writing model | extends | brief: "Name the model who I talked to, and have written the document, in the consulted section"
+- DoD: every clause carried, held by a named record with its line quoted, or for mechanics left to plugin text | covered | brief: "must be held by a named accepted record"; the mechanics list
+- DoD: splits by name, rewrites on the audit's confirmation | covered | brief, "Directed before the run was planned"
+- DoD: validator and smoke tests pass | extends | common.md, validation commands
+- Planner-added: consulted carries old entries | extends | the told statement on consulted
+- Planner-added: clause list in each report, a holder's line quoted | extends | brief: the clause statement
+- Planner-added: what moved into a Decision is named | extends | brief: rewrites that keep the decision go in unread, so a move is told
+- Planner-added: file name at most 109 characters | extends | engineering philosophy: a real need is kept with the need written beside it
+- Scope: run record brought up to date | covered | engineering philosophy: a dated record holds what is true today
+- Non-goal: no decision changes | covered | brief: "The decisions themselves do not change."
+- Non-goal: plugin text, the standard, the template | covered | brief, Left out on purpose
+- Non-goal: acceptance, retirement, reference repair after acceptance | covered | brief: the standard's lifecycle, acceptance by name
+- Non-goal: the seven other records and the last area | covered | brief: batches by area of about ten
+- Non-goal: nothing of pull request 113 | extends | brief: each batch its own pull request and acceptance
+- Design: the area in two units | covered | brief: "in batches by area, each batch its own pull request and its own acceptance, of about ten records"
+- A1 counts | covered | brief: the test is applied to every record
+- A2 nothing stale; a raised decision first | covered | brief: a stale decision goes to the owner before the rest is rewritten
+- A3 pointers beside records pull request 113 retires | extends | brief: a clause not carried is held by a named accepted record
+- Task_1 (ADR-D-0052, three expected; the reading of the test for the reading compared) | covered | brief: the owner's test; a bundle is split
+- Task_2 (ADR-D-0053 and 0054, accepted together) | covered | brief: the owner's test; ADR-D-0076 accepted together with the record that holds its line
+- Task_3 (ADR-D-0042; the enumeration as its criterion; the moment named by what it is) | covered | brief: a record does not fix what merely happens to be so; wording names the thing it means
+- Task Waves: one wave | extends | product philosophy: a decision that can be undone and stays inside the work is made and reported
+- Rollback / Safety: push and pull request under the standing approval | covered | common.md, Standing Approvals
+- Decision Log: two units | covered | as Design
+- Decision Log: ADR-D-0054 rewritten | covered | brief: a record that fails the check is rewritten
+- Decision Log: revision on the plan review | covered | brief: the clause statement; the owner's test
+
+#### Comparison lines of the plan-draft verdict, 2026-11-24
+
+- Reading compared: DoD result recorded: agrees (covered / cited). DoD present form and one decision: agrees. DoD `consulted`, and planner-added `consulted`: agrees (extends / inferred). DoD clause fates: agrees. DoD splits by name, rewrites on the audit's confirmation: agrees. DoD validator and smoke tests: agrees on the grade (extends / inferred); the Orchestrator names common.md's validation commands, which is a rule file and not a value document; the grade extends the engineering philosophy. Planner-added clause list, moves named, file-name length: agrees (extends / inferred). Scope, run record brought up to date: diverges; Orchestrator covered, on the engineering philosophy's dated record; Auditor inferred, extending the same statement. Non-goals on decisions, on the plugin text, standard and template, and on acceptance after: agrees. Non-goal, the seven other records and the last area: diverges; Orchestrator covered, on batches by area of about ten; Auditor inferred, because the brief does not say an area is divided. Non-goal, pull request 113: agrees (extends / inferred). Design and Decision Log, two units: diverges; Orchestrator covered; Auditor inferred, for the same reason. A1, A2: agrees. A3: diverges; Orchestrator extends; Auditor cited, on "held by a named accepted record"; the accepted record is the one named. Task_1: agrees for the task (covered / cited). The reading of the test, which the Orchestrator reads inside Task_1 as covered: diverges; Auditor inferred with the `direction` mark, because the test does not say which way of retiring is meant. Task_1 pre-rulings on scope and on what is left to the plugin's text: unread as their own item (auditor: inferred). Task_2: agrees for the task. Accepted together: diverges; Orchestrator covered, on ADR-D-0076's acceptance together; Auditor inferred, because that statement is about another pair. The goal-loop wording: unread. Task_3: agrees. Rollback / Safety: agrees, on the standing approval. Decision Log, ADR-D-0054 rewritten; the revision: agrees. Read by the Orchestrator with no item of the auditor's: "Task Waves: one wave" (extends); the mandate's item list has none for it.
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan), read trivial: bears on the design though read as trivial; acting on it changes what he is told in a run with no plan, and the brief has since made it a gives-statement. Task_2 of the raised plan (four more places where the checker fails on prose): agrees, bears on the design. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees, bears on the design. BUNDLE-W1-F1 (two decisions joined in one record): agrees, bears on the design. The census's counts not surviving the test: agrees, bears on the design, through the size of the batch that reaches him. No finding is recorded for this plan. Departures from a means: none noted on an item line; the brief marks no statement as a means.
+- Orchestrator, on the one finding the audit reads otherwise than it was recorded: the owner has already answered it. The brief, "Directed during the run", has his word of 2026-11-11 that a change inside the repository made with its consumers unverified is reported in every kind of run, and the small change that built it closed that day. The answer stands; nothing is held and nothing is sent.
+
+### decision-records-at-intent-altitude-audit-area-plan, closeout
+
+- DoD, planner-added requirements, scope, non-goals, assumptions, tasks, design, rollback | as read at plan draft, with the three readings the plan-draft comparison corrected: two units, accepted together, and the reading of the owner's test are extensions of the brief and the Orchestrator's own
+- ADR-D-0132 and ADR-D-0133 (proposed; split of ADR-D-0042) | covered | brief: a bundle is split, each accepted by name; they reach him by name
+- ADR-D-0134, 0135, 0136 (proposed; split of ADR-D-0052) | covered | brief: a bundle is split, each accepted by name; they reach him by name
+- ADR-D-0137 (proposed; rewrite of ADR-D-0053) | covered | brief: a rewrite that keeps its decision goes in on the closeout audit's confirmation
+- ADR-D-0138 (proposed; rewrite of ADR-D-0054) | covered | brief: as ADR-D-0137
+- The seven numbered ADR-D-0132 to 0138 before the work lands | extends | brief: acceptance is by name; a later landing renumbers
+- Ruling: ADR-D-0042 two records, the count the test gave | covered | brief: the owner's test, applied to every record
+- Ruling: the standing-approval record one record, against Task_1's letter and the reading that split ADR-D-0042 | needs the owner | brief: the owner's test; the admission test's why; put to him with the record
+- Ruling: the record on who grades one record | extends | brief: the owner's test; the previous unit's ADR-D-0121
+- Ruling: ADR-D-0053 one record by the Orchestrator's reading of the test, so its rewrite goes in unread | extends | brief: the owner's test; marked direction at plan draft
+- Ruling: ADR-D-0136 without the old record's goal-mode exclusion | extends | brief: the decisions themselves do not change; ADR-D-0064 and ADR-D-0065 already apply standing approvals in any mode; named to him with the record
+- Ruling: no reason invented for what a standing approval never discharges; the gap named to him | covered | brief: where the reason is not written down nothing is invented (the record standard, Acceptance)
+- Ruling: ADR-D-0136's Context from the brief the old record names, its philosophy link new | extends | the record standard: the why names the statement served
+- Ruling: the timing of the comparison carried in ADR-D-0137's Decision, the pre-ruling withdrawn | covered | brief: a clause not carried must be held by a named accepted record
+- Ruling: the moment in ADR-D-0133 stated for any run, the pre-ruling withdrawn | covered | brief: the decisions themselves do not change
+- Ruling: ADR-D-0137 not scoped to work under a brief | covered | brief: the decisions themselves do not change
+- Ruling: what may support a grade carried in ADR-D-0134's Validation | covered | brief: the decisions themselves do not change
+- Ruling: Decision sentences from outside the old Decision stay, named to him | extends | brief: a rewrite that keeps its decision goes in unread; the telling
+- Ruling: ADR-D-0132's revisit condition worded from the old Why, its fork and quotation named to him | covered | brief: a rewrite may state a revisit condition worded from the old record's reason; it reaches him by name as a split
+- Ruling: ADR-D-0136's two revisit premises restated from the old record's reasons | covered | as above
+- Ruling: depends_on left as each Worker wrote it | extends | cheap to undo
+- Worker calls: the enumeration of whose choices count as its criterion; the three readings as their criterion; the kinds named without a count; the grade reasons' names left to the plugin | covered | brief: a record does not fix what merely happens to be so; exact strings not covered
+- Worker calls: held by ADR-D-0050, ADR-D-0036 and ADR-D-0045, the proposed records named beside the last two | covered | brief: held by a named accepted record
+- Lesson entry of 2026-11-24 | extends | engineering philosophy: a guess is not written as a finding
+- Publishing the branch and opening the pull request at this unit's close | covered | brief: each batch its own pull request and its own acceptance; the standing approval of 2026-09-30
+
+#### Comparison lines of the closeout verdict, 2026-11-24
+
+- Reading compared: Agrees, covered against cited: DoD 1 to 4; non-goals 11 to 13; A1, A2; Task_1, Task_2, Task_3; Decision Log 2 and 3; Rollback and publishing (the branch is not yet on the remote); ADR-D-0132 and 0133; ADR-D-0134 to 0136; ADR-D-0137; ADR-D-0138; ADR-D-0042 two records; the timing carried in ADR-D-0137; the moment in ADR-D-0133; what may support a grade in ADR-D-0134's Validation; ADR-D-0136's two revisit premises; the Worker calls on criteria and names; the holders ADR-D-0050, 0036 and 0045. Agrees, extends against inferred: DoD 5; the four planner-added requirements; the seven other records as the next unit, pull request 113, two units and accepted together (as corrected after plan draft); the reading of the test (I add `direction`); the numbering; the record on who grades as one (I add `direction`); ADR-D-0136 without the goal-mode exclusion (I add `direction`); ADR-D-0136's Context and philosophy link; Decision sentences from outside the old Decision; `depends_on`; the lesson entry. Diverges, scope (run record brought up to date): Orchestrator covered; Auditor inferred. Diverges, A3: Orchestrator extends; Auditor cited, on "held by a named accepted record". Diverges, the standing-approval record as one: Orchestrator needs the owner; Auditor inferred with `direction`. The record is proposed, cheap to undo and reaches him by name; the reason gap is his to fill. Diverges, no reason invented and the gap named: Orchestrator covered, on the record standard, which is not a value document; Auditor inferred, graded within item 42. Diverges, ADR-D-0053 one record: Orchestrator extends; Auditor cited, since under either reading of the test the check cannot stand without the escalation rule. Diverges in part, ADR-D-0137 not scoped to work under a brief: Orchestrator covered; Auditor inferred, graded together with the definition of a plan-mode run by contrast (item 46), which the Orchestrator did not read. Diverges in part, ADR-D-0132's revisit condition, fork and quotation: Orchestrator covered; Auditor cited for the revisit condition and inferred for the fork, the quotation and the absent rejected alternative. Unread by the Orchestrator: 21 (Task_1 pre-rulings), 23's goal-loop wording and 50, 38, 40, 46's definition, 51, 55, 56 in part, 58, 59, 60.
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial. The brief has since made it a gives-statement and the owner's answer stands. Task_2 of the raised plan (four more places where the checker fails on prose): agrees, bears on the design. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees, bears on the design. BUNDLE-W1-F1 (two decisions joined in one record): agrees, bears on the design. The census's counts not surviving the test: agrees, bears on the design, through the size of the batch that reaches him. No finding is recorded for this plan. Departures from a means: none noted on an item line; the brief marks no statement as a means.
+
+### decision-records-at-intent-altitude-authorization-area-plan, plan draft
+
+- DoD: each of the seven has a result, ADR-D-0057 raised | covered | brief, Pass conditions; brief: a stale or contradicted decision is a value question for the owner through Counsel, not a rewrite
+- DoD: present form, one decision by the owner's test | covered | brief: the owner's test; the template change of 2026-11-11
+- DoD: consulted names the old entries and the writing model | extends | brief, told of two records: "Name the model who I talked to, and have written the document"
+- DoD: every clause carried, held by a record whose line is quoted and whose scope reaches the old clause, or for mechanics left to plugin text | covered | brief: "must be held by a named accepted record"; the mechanics list
+- DoD: splits by name, rewrites on the audit's confirmation | covered | brief, "Directed before the run was planned"
+- DoD: validator and smoke tests pass | extends | engineering philosophy: the repository left in better order
+- Planner-added: consulted carries old entries | extends | the told statement on consulted
+- Planner-added: clause list, holder's line, Validation lines not carried, terms defined, moves into a Decision | extends | brief: the clause statement; rewrites go in unread, so what moved is told
+- Planner-added: file name at most 109 characters | extends | engineering philosophy: a real need is kept with the need written beside it
+- Non-goal: no decision changes | covered | brief: "The decisions themselves do not change."
+- Non-goal: ADR-D-0057's rewrite waits for his answer | covered | brief: "The records whose decision the check finds stale or contradicted reach him first"
+- Non-goal: plugin text, standard, template | covered | brief, Left out on purpose
+- Non-goal: acceptance, retirement, reference repair after acceptance | covered | brief: the standard's lifecycle
+- Non-goal: ADR-D-0058 and 0062 not rewritten for form alone | extends | brief: "Records already accepted stay as they are."
+- Non-goal: pull requests 113 and 114, and the last area | covered | brief: batches by area of about ten
+- Open question: the contract-shape confirmation with the owner | covered | brief: a contradicted decision goes to him through Counsel
+- A1 counts | covered | brief: the test is applied to every record
+- A2 his answer changes none of the six | extends | brief: raised decisions reach him before the rest is rewritten, since his answers may change the others; none states the point
+- A3 a proposed record of the stack below may hold a clause within its scope | extends | brief: held by a named accepted record; the stack lands first
+- Task_1 (ADR-D-0064 in two; checks of 0062 and 0058) | covered | brief: a bundle is split; every accepted record is checked
+- Task_2 (ADR-D-0065 in three; clauses carried for a plan and a goal envelope; the standing-approval clause in its old order; ADR-D-0136's pointers answered) | covered | brief: a bundle is split; the decisions do not change; a clause not carried is held by a named accepted record
+- Task_3 (ADR-D-0051 in three, ADR-D-0055 one; which kinds, the run record, publishing and the reported-ready moment carried; "the second source" named by what it is; the dated revisit fact kept) | covered | brief: wording names the thing it means; a record does not fix what merely happens to be so; dated facts stay
+- Task Waves: one wave | extends | product philosophy: a decision that can be undone and stays inside the work is made and reported
+- Rollback / Safety: push and pull request under the standing approval | covered | common.md, Standing Approvals
+- Decision Log: 0058 and 0062 meet in the older form | extends | brief: "Records already accepted stay as they are."
+- Decision Log: ADR-D-0057 raised now and held whole | covered | brief: raised decisions reach him first; no partial supersession (ADR-D-0076's direction)
+- Decision Log: the revised-plan clauses stay with ADR-D-0057 | covered | as above
+- Decision Log: revision on the plan review | covered | brief: the clause statement; the mechanics list
+
+#### Comparison lines of the authorization plan's plan-draft verdict, 2026-11-24
+
+- Reading compared: DoD 1: agrees (covered / cited). DoD 2a: agrees. DoD 2b: agrees (extends / inferred). DoD 3: diverges. Orchestrator: covered, on "must be held by a named accepted record" and the mechanics list. Auditor: inferred, because a proposed record of the stack below is not an accepted record; the Orchestrator's own reading of A3 is extends on the same point. DoD 4: agrees. DoD 5: agrees (extends / inferred). Planner-added, all three: agrees (extends / inferred). Non-goals on decisions, ADR-D-0057, the plugin text and standard, acceptance and retirement, the other pull requests and area: agrees (covered / cited). Non-goal on ADR-D-0058 and 0062: diverges. Orchestrator: extends. Auditor: cited, on "Records already accepted stay as they are." A1: agrees. A2: agrees (extends / inferred). A3: agrees (extends / inferred). Task_1, Task_2, Task_3: agrees (covered / cited). Rollback / Safety: agrees, on the standing approval. Decision Log 1: diverges. Orchestrator: extends. Auditor: cited, on the same sentence. Decision Log 4: agrees (covered / cited). Decision Log 5: diverges. Orchestrator: covered, on the direction for ADR-D-0076. Auditor: inferred, because that direction names another record. Decision Log 6: diverges. Orchestrator: covered, on the clause statement and the mechanics list. Auditor: inferred, because the when/who/which/whether rule is the plan's. Unread by the Orchestrator: item 17 (the reading of the owner's test, marked `direction`); item 23 (the Why naming a philosophy statement); Decision Log 2 and 3 as withdrawn. Read by the Orchestrator with no item of the auditor's: the Open question (graded under items 11 and 26) and Task Waves (not in the mandate's item list).
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; acting on it changes what he is told in a run with no plan. Task_2 of the raised plan (four more places where the checker fails on prose): agrees, bears on the design. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees, bears on the design. BUNDLE-W1-F1 (two decisions joined in one record): agrees, bears on the design. The census's counts not surviving his test: agrees, bears on the design, through the size of the batch that reaches him. Departures from a means: none; the brief marks no statement as a means.
+- Orchestrator, on the finding read otherwise than recorded: the owner's answer of 2026-11-11 stands, as at the earlier positions; nothing is held and nothing is sent.
+
+### decision-records-at-intent-altitude-authorization-area-plan, closeout
+
+- DoD, planner-added requirements, non-goals, assumptions, tasks, rollback | as read at plan draft, with the readings the plan-draft comparison corrected
+- ADR-D-0139 and ADR-D-0140 (proposed; split of ADR-D-0064) | covered | brief: a bundle is split, each accepted by name
+- ADR-D-0141, 0142, 0143 (proposed; split of ADR-D-0065) | covered | as above
+- ADR-D-0144, 0145, 0146 (proposed; split of ADR-D-0051) | covered | as above
+- ADR-D-0147 (proposed; rewrite of ADR-D-0055) | covered | brief: a rewrite that keeps its decision goes in on the closeout audit's confirmation
+- ADR-D-0057 raised to the owner and held whole; ADR-D-0062 held with it | covered | brief: a stale or contradicted decision is a value question for the owner through Counsel; raised decisions reach him first
+- ADR-D-0058 meets in its older form | covered | brief: "Records already accepted stay as they are."
+- The nine numbered ADR-D-0139 to 0147 before the work lands | extends | brief: acceptance is by name; a later landing renumbers
+- Rulings withdrawn on the review: the closed list restated as its criterion; the note to Counsel as a route; the subject of fresh authorization generalized; all restored | covered | brief: the decisions themselves do not change; a clause not carried is held by a named accepted record
+- Ruling: ADR-D-0055 one record as a judgement the test does not settle, named to him | needs the owner | brief: the owner's test; Limits, acceptance by name
+- Ruling: ADR-D-0051 three records, its borderline partitions named to him | extends | brief: the owner's test
+- Ruling: reasons the old records do not give stay ungiven, each gap named | covered | brief: the decisions themselves do not change
+- Ruling: added revisit conditions in ADR-D-0142 (held to the old rationale) and ADR-D-0146, each a restatement | covered | brief: a rewrite may state a revisit condition worded from the old record's reason
+- Ruling: ADR-D-0144's dated revisit line keeps its dated fact, "this text" named as ADR-D-0051's text, its trigger restored | covered | brief: the dated facts stay; wording names the thing it means
+- Ruling: pointers scoped to what each successor states | covered | brief: wording names the thing it means
+- Ruling: Terms added (Counsel in ADR-D-0144; a run's stack in ADR-D-0145) | extends | the record standard: a detail a first-time reader needs stays
+- Rollback / Safety: publishing the branch and opening the pull request at this unit's close | covered | common.md, Standing Approvals
+- Lessons of 2026-11-24 (a seat's missing placement record; a closed list under "only") | extends | engineering philosophy: a guess is not written as a finding
+
+#### Comparison lines of the authorization plan's closeout verdict, 2026-11-24
+
+- Reading compared: The plan's own items (read at plan draft, as corrected): agrees throughout. ADR-D-0139 and 0140; ADR-D-0141 to 0143; ADR-D-0144 to 0146; ADR-D-0147: agrees (covered / cited). ADR-D-0057 raised and held whole: agrees. ADR-D-0062 held with it: diverges. Orchestrator: covered, on the statement that a stale or contradicted decision goes to him. Auditor: inferred, ADR-D-0062 not having been found stale. ADR-D-0058 meets: agrees. Numbering: agrees (extends / inferred). The withdrawn rulings restored: agrees. ADR-D-0055 one record: diverges. Orchestrator: needs the owner. Auditor: inferred, marked direction; the record is not split, keeps its decision and is cheap to undo while proposed, and the count is shown to him as a marked item. ADR-D-0051 three records: agrees (extends / inferred); the auditor adds the direction mark. Reasons left ungiven: diverges. Orchestrator: covered. Auditor: inferred, the brief saying nothing of a reason written nowhere. Added revisit conditions: agrees. ADR-D-0144's dated line: agrees. Pointers scoped: diverges. Orchestrator: covered, on wording that names the thing it means. Auditor: inferred, that statement being about a record's own wording. Terms added: agrees (extends / inferred). Publishing at close: agrees, on the standing approval. Lessons: agrees (extends / inferred). Unread by the Orchestrator: items 11, 12, 30, 41, 42 to 56 one by one, 61, 62, 64 to 67, 69, 73, 74. Read by the Orchestrator with no item of the auditor's: the Open question (graded under items 24 and 38) and Task Waves.
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; since made a gives-statement and built. Task_2 of the raised plan (four more places where the checker fails on prose): agrees. The goal-mode wave's finding (a Decision clause left to the plugin's text, held by no record): agrees. BUNDLE-W1-F1 (two decisions joined in one record): agrees. The census's counts not surviving his test: agrees. No finding is recorded for this plan. Departures from a means: none; the brief marks no statement as a means.
+
+### decision-records-at-intent-altitude-rules-and-runtimes-plan, plan draft
+
+- DoD: each of the four has a result, ADR-I-0007 raised | covered | brief, Pass conditions; a contradicted decision is a value question for the owner
+- DoD: present form, one decision by the owner's test | covered | brief: the owner's test; the template change
+- DoD: consulted names old entries and writing model | extends | brief, told of two records
+- DoD: clause fates, closed lists as written | covered | brief: held by a named accepted record; mechanics list
+- DoD: splits by name, rewrites on the audit's confirmation | covered | brief, Directed before the run was planned
+- DoD: validator and smoke tests | extends | engineering philosophy
+- Planner-added: consulted; report lists; act, limit, condition and qualifier kept; file-name length | extends | brief: the clause statement; the decisions do not change
+- Non-goals: no decision changes; ADR-I-0007 waits; plugin text and standard; acceptance after; the rest of the area and other runs' records | covered | brief: as stated
+- Open questions: ADR-I-0007 and the reading of the test with the owner | covered | brief: a contradicted decision goes to him; the audits' direction mark
+- A1 counts | covered | brief: the test applied to every record
+- A2 his answer on ADR-I-0007 changes none of the three | extends | brief: raised decisions reach him first since his answers may change the others; none states what a validator blocks
+- A3 the answer on the test may arrive | extends | cheap to undo while proposed
+- Task_1 (ADR-D-0024 up to four, ADR-D-0025 up to six; closed list as written; the SHA clause with its own reason; read triggers as ADR-D-0006 meant) | covered | brief: a bundle is split; the decisions do not change
+- Task_2 (ADR-I-0006 four; explicit bootstrap kept; no reason invented for the shared tree) | covered | as above
+- Waves, one | extends | product philosophy: made and reported
+- Rollback / Safety | covered | common.md, Standing Approvals
+- Decision Log: units of about ten, this first | extends | brief: batches of about ten
+- Decision Log: no record raised (narrowed to this unit) | covered | brief: each record checked in its unit, a contradicted one raised first
+- Decision Log: ADR-I-0007 raised and held | covered | brief: a contradicted decision goes to him first
+- Decision Log: revision on the plan review, unit of about fourteen | extends | brief: batches of about ten
+
+#### Comparison lines of the rules-and-runtimes plan's plan-draft verdict, 2026-11-24
+
+- Reading compared: DoD 1: agrees. DoD 2, form and test: agrees. DoD 2, consulted: agrees. DoD 3, clause fates: agrees. Its allowance of a proposed record of the stack as holder: diverges (Orchestrator `covered`; audit `inferred`). DoD 4: agrees. DoD 5: agrees. Planner-added: consulted, report lists and file-name length agree. Act, limit, condition and qualifier kept: diverges (Orchestrator `extends`; audit `cited`). Non-goals: agrees. Open questions: ADR-I-0007 with the owner agrees. Writing the unit to the run's reading of the test: diverges (Orchestrator `covered`; audit `inferred`, direction). A1, A2, A3: agree. Task_1: agrees for the task. Its ruling on ADR-D-0024's closed list and "read triggers": diverges (Orchestrator `covered`; audit `ask-now`). Task_2: agrees. Waves: no grade to compare; not an item under the mandate. Rollback / Safety: agrees. Decision Log, units of about ten: diverges (Orchestrator `extends`; audit `cited`). Decision Log, no record raised, narrowed: diverges (Orchestrator `covered`; audit `inferred`). Decision Log, ADR-I-0007 raised and held: agrees. Decision Log, revision and unit of about fourteen: agrees on the size (`extends` against `inferred`); the corrections are `cited`.
+- Findings compared: none found for this plan and position. The five entries under Findings are dated 2026-11-11 and belong to earlier units. No departure from a means is noted on any item line.
+- Orchestrator: the item where the reading diverges into `ask-now` is acted on by raising the question and redoing the plan so that it no longer makes that decision; the other divergences are readings of where the support lies and change no task.
+
+### decision-records-at-intent-altitude-rules-and-runtimes-plan, plan draft, as revised
+
+- As read for the first plan-draft audit, with: Task_1 now ADR-D-0025 alone | covered | brief: a bundle is split; the decisions do not change
+- ADR-D-0024 raised and held | needs the owner | brief: a decision found contradicted is a value question for him; the audit's ask-now
+- A2 his answers on ADR-I-0007 and ADR-D-0024 change neither record of the unit | extends | brief: raised decisions reach him first since his answers may change the others; neither states what a validator blocks or when lifecycle data is read
+- The unit at about ten records | covered | brief: batches of about ten
+
+#### Comparison lines of the rules-and-runtimes plan's second plan-draft verdict, 2026-11-24
+
+- Reading compared: DoD 1: agrees. DoD 2, form and test: agrees. DoD 2, `consulted`: agrees (extends / inferred). DoD 3, clause fates and closed lists: agrees. DoD 3, a proposed record of the stack as holder: diverges (Orchestrator: covered, inside the clause-fates line; Auditor: inferred). DoD 4: agrees. DoD 5: agrees (extends / inferred). Planner-added, report lists and file-name length: agree. Planner-added, act, limit, condition and qualifier kept: diverges (Orchestrator: extends; Auditor: cited). Non-goals, no decision changes; plugin text and standard; acceptance after; the rest of the area and other runs' records; ADR-I-0007 waits: agree. ADR-D-0024 raised and held (non-goal and Decision Log 7): diverges. Orchestrator: needs the owner. Auditor: cited, because the plan's item is the raising and holding, which the brief's constraint covers; the question is with him and the plan no longer decides it. Open questions, ADR-I-0007 with the owner: agrees. Writing the unit to the run's reading of the test: diverges (Orchestrator: covered; Auditor: inferred, direction). A1: agrees. A2 as revised: agrees (extends / inferred). A3: agrees (extends / inferred); the auditor adds the `direction` mark. Task_1 as revised: agrees. Task_1's ruling on the rulebook sentence carried as who owns them: unread. Task_2: agrees. Waves, read extends: no grade to compare; not an item under the mandate. Rollback / Safety: agrees. Decision Log, units of about ten: diverges (Orchestrator: extends; Auditor: cited). Decision Log, no record raised, narrowed: diverges (Orchestrator: covered; Auditor: inferred). Decision Log, ADR-I-0007 raised and held: agrees. Decision Log, corrections from the plan review: diverges (Orchestrator: extends; Auditor: cited). The unit at about ten: agrees (covered / cited).
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; acting on it changes what he is told in a run with no plan, and the brief has since made it a gives-statement. Task_2 of the raised plan (four more places where the checker fails on prose): agrees. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees. BUNDLE-W1-F1 (two decisions joined in one record): agrees. The census's counts not surviving the test: agrees. No finding is recorded for this plan and position. Departures from a means noted on an item line: none; the brief marks no statement as a means.
+
+### decision-records-at-intent-altitude-rules-and-runtimes-plan, closeout
+
+- Plan items | as read at the second plan draft
+- ADR-D-0148 to 0152 (proposed; split of ADR-D-0025) | covered | brief: a bundle is split, each accepted by name; they reach him by name
+- ADR-D-0025's sentence on the rulebook's text held with ADR-D-0024; ADR-D-0153 withdrawn | covered | brief: a contradicted or self-contradicting decision goes to him first
+- ADR-I-0008 to 0011 (proposed; split of ADR-I-0006) | covered | as above
+- ADR-I-0011 held for its reason, put to him | needs the owner | the record standard's admission test; brief: invent nothing
+- ADR-D-0024 and ADR-I-0007 raised and held | covered | brief: a contradicted decision is a value question for the owner
+- Rulings on the reviews (reopen referents named; registration scoped; targeted refresh narrowed; live agent; manual-copy reason from ADR-I-0002; sidecar pointer) | covered | brief: the decisions themselves do not change
+- Ruling: a no-reason record states the gap in one sentence and leaves Revisit When empty, then ADR-I-0011 held | extends | the record standard; brief 2026-11-12 on cut sentences
+- Ruling: counts six and four named to him as layouts the test does not settle | extends | brief: the owner's test
+- Numbers ADR-D-0148 to 0152 and ADR-I-0008 to 0011 | extends | brief: acceptance by name; a later landing renumbers
+- Lesson entry of 2026-11-24 | extends | engineering philosophy
+- Publishing at this unit's close | covered | common.md, Standing Approvals
+
+#### Comparison lines of the rules-and-runtimes plan's closeout verdict, 2026-11-24
+
+- Reading compared: Plan items, as read at the second plan draft: agrees for P1, P2, P3, P4, P6, P7, P8, P10, P11 to P15, P16, P17, P18 (extends / inferred; the auditor adds `direction`), P19, P20, P21, P24, and the unit at about ten. Diverges, P5: Orchestrator covered, inside the clause-fates line; Auditor inferred. Diverges, P9: Orchestrator extends; Auditor cited. Diverges, P22: Orchestrator extends; Auditor cited. Diverges, P23: Orchestrator covered; Auditor inferred. Diverges, P25 corrections: Orchestrator extends; Auditor cited. Diverges, P26: Orchestrator needs the owner; Auditor cited, the plan's item being the raising and holding. Closeout items: "ADR-D-0148 to 0152": agrees (covered / cited). "ADR-D-0025's sentence held, ADR-D-0153 withdrawn": agrees (J12). "ADR-I-0008 to 0011": agrees (covered / cited). "ADR-I-0011 held for its reason, put to him": diverges. Orchestrator needs the owner; Auditor cited, the unit's item being the holding and the asking, with the record not accepted until he answers. "ADR-D-0024 and ADR-I-0007 raised and held": agrees. "Rulings on the reviews": agrees for the reopen referents, registration, the live agent and the sidecar pointer. Diverges for the manual-copy reason (Orchestrator covered; Auditor inferred, J8) and for the targeted refresh (Orchestrator covered; Auditor inferred on its Why, J6). "A no-reason record states the gap": agrees on the form (extends / inferred). "Counts named to him": agrees (extends / inferred); the auditor adds `direction`. "Numbers": agrees. "Lesson entry": agrees. "Publishing": agrees on the standing approval; nothing of the range is on a remote yet. Unread: J1 to J5, J7, J9, J10, J13, J14, J18, the Wave 1 ruling that Context-drawn Whys stand (J6), and ADR-D-0152's added Not covered entry.
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; since built. Task_2 of the raised plan: agrees. The goal-mode wave's finding: agrees. BUNDLE-W1-F1: agrees. The census's counts: agrees. No finding is recorded for this plan, though its log holds one discovery (the two validator checks, J14). Departures from a means: none; the brief marks no statement as a means.
+
+### The plan checker has one way of running; The final set of records (small changes), closeout
+
+- The checker's strict and relaxed settings removed, with the option that chose one, and the modes out of the plugin's text and the rule files | covered | brief: "Remove strict as well as relaxed. I think this is a feature that was never needed."
+- ADR-I-0007 left as written | covered | brief: "ADR-I-0007 stands as written"
+- The plain reading applied to every split, seven folds | covered | brief: "Plain, with the fold."; which splits is the run's to establish
+- A clause no alternative weighed dropping goes with the decision it serves | extends | brief: "A way of retiring it that no record weighed does not count."
+- Five folds kept against the reviewer | extends | the same statement
+- ADR-D-0141 (occasions by a criterion) | covered | brief: "B with the added line of clarification seems good."
+- ADR-D-0142 (asked about a changed shape only where not settled), its added rejected alternative and revisit condition | covered for the change, extends for the two | brief: "Go with B."
+- lifecycle-gates.md step 3 follows it | covered | brief: the run makes the change and tells him in a line
+- ADR-I-0010's reason | covered | brief: "Yes, that is the reason."
+- ADR-D-0025's sentence under Not covered | covered | brief: it follows the answer on ADR-D-0024
+- ADR-D-0062 meets, nothing written; ADR-D-0058 left to pull request 119's run | extends | brief: the check; records a run in progress supersedes are left to it
+- Final names with no number skipped | covered | brief: "renumber the ADRs so the numbering skip within one PR is not there anymore"
+- One pull request to main in place of 113, 114, 116 and 117 | extends | his word of 2026-12-08 to "show you the final set once"; before that, batches each their own pull request
+- The seven unchecked records outside this set | extends | the same word
+
+#### Comparison lines of that closing verdict, 2026-12-08
+
+Reading compared: item 1 agrees. Item 2 diverges (Orchestrator: covered; auditor: inferred). Item 3 diverges (covered; inferred). Item 4 agrees. Item 5 agrees. Item 6 agrees. Item 7 agrees. Item 8 unread. Item 9 agrees. Item 10 unread. Item 11 agrees on the grade; the Orchestrator relies on a line tagged inferred. Item 12 agrees. Item 13 unread. Item 14 agrees. Items 15 to 19 diverge (covered; inferred). Item 20 unread. Item 21 agrees. Item 22 agrees. Item 23 diverges (extends; cited). Item 24 agrees. Item 25 unread. Item 26 diverges (extends, on his word of 2026-12-08; ask-now, that word being in no value document). Item 27 diverges (extends, on the same word; cited on the brief's batches by area).
+
+Findings compared: none found
+
+### The plan checker has one way of running; The final set of records (small changes), closeout, again
+
+The reading above stands, with these corrected or added:
+
+- The checker's option removed with its settings, and the modes out of the plugin's text | extends | brief: "I think this is a feature that was never needed."; he named the settings and not the option
+- The seven folds | extends | brief: "Plain, with the fold."; which splits fold is the run's to establish
+- ADR-D-0058 left to pull request 119's run | covered | brief: "Records a run in progress proposes or supersedes are left to that run"
+- One pull request to main in place of 113, 114, 116 and 117 | covered | brief, 2026-12-08: "Go with A."
+- The seven unchecked records after this set | covered | brief: "The rest reaches him in batches by area"
+- ADR-D-0120's line on what a brief traces to, reworded so that a brief in the product owner's own words is not left out | covered | brief: "The decisions themselves do not change."
+- The rule file's line that a change after the closing audit is audited before the push, and two lessons | extends | no statement of the brief; the harness's own upkeep, cheap to undo
+
+#### Comparison lines of that second closing verdict, 2026-12-08
+
+Reading compared: 1 agrees (covered / cited). 2 agrees (extends / inferred). 3 agrees (extends / inferred). 4 agrees. 5 agrees. 6 agrees. 7 unread. 8 agrees (extends / inferred). 9 unread. 10 agrees. 11 unread. 12 agrees on the grade; the Orchestrator relies on the line tagged inferred, the auditor on "exact mechanics ... not covered". 13 agrees. 14 unread. 15 unread. 16 agrees (extends / inferred); the auditor adds the `direction` mark. 17 to 21 agree (extends / inferred). 22 unread. 23 agrees (extends / inferred); the auditor adds the `direction` mark. 24 agrees (extends / inferred). 25 agrees (covered / cited). 26 agrees. 27 unread. 28 agrees (covered / cited); the reading names no standing approval for the two acts. 29 agrees (covered / cited). 30 diverges. Orchestrator: covered, on "The decisions themselves do not change." Auditor: inferred, because the new line states a case ADR-D-0036's line does not word. 31 agrees (extends / inferred). 32 agrees (extends / inferred). 33 unread.
+
+Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; since built. Task_2 of the raised plan (four more places where the checker fails on prose): agrees. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees. BUNDLE-W1-F1 (two decisions joined in one record): agrees. The census's counts not surviving his test: agrees. No finding is recorded for these two small changes. Departures from a means: none; the brief marks no statement as a means.
+
+### The plan checker has one way of running; The final set of records (small changes), closeout, third
+
+The readings above stand, with these corrected or added:
+
+- ADR-D-0120's line on what a brief rests on | extends | brief: "The decisions themselves do not change."; it words a case ADR-D-0036's line does not
+- ADR-D-0142's clause on the scope test and on what each added piece is for and costs, restored | covered | brief: "A clause of an old record's Decision that a rewrite does not carry must be held by a named accepted record"
+- The folds kept on corrected grounds, ADR-D-0134 the closest call | extends | brief: "Plain, with the fold."; the wording does not say whether one weighed way is enough
+- ADR-D-0117's "One Counsel", ADR-D-0126's closeout audit and ADR-D-0142's escalation, restored | covered | brief: "The decisions themselves do not change."
+- ADR-D-0127's Validation brought to its own Decision | covered | brief: "The decisions themselves do not change."
+- ADR-D-0142's confirmation and approval lines without a brief | extends | brief: "Go with B."
+- ADR-D-0141 without a rejected alternative for a fixed list; ADR-I-0010's second reason and the models named; dates and the wording of closeout in pointers; the pairs kept apart | extends | the statements each answers to
+- Pointers renumbered and drafting commentary removed; the result table brought to the final names | covered | the brief's record of results and its line on sentences that would go false
+
+#### Comparison lines of that third closing verdict, 2026-12-09
+
+Reading compared: 1 agrees (covered / cited). 2 agrees (extends / inferred). 3 agrees (extends / inferred). 4 agrees. 5 agrees. 6 agrees. 7 agrees (extends / inferred). 8 diverges: Orchestrator extends, on "Go with B."; auditor cited, on "The decisions themselves do not change.", the clause being ADR-D-0057's own. 9 agrees. 10 agrees. 11 agrees on the grade; the Orchestrator relies on the line tagged inferred, the auditor on "exact mechanics ... not covered". 12 agrees. 13 agrees. 14 agrees. 15 agrees (extends / inferred); the auditor adds the `direction` mark. 16 to 19 agree (extends / inferred). 20 agrees (extends / inferred); the auditor adds the `direction` mark. 21 agrees. 22 agrees. 23 agrees. 24 agrees. 25 agrees. 26 agrees (covered / cited). 27 agrees (extends / inferred). 28 agrees (covered / cited); the reading names no standing approval for the two acts. 29 agrees. 30 agrees. 31 agrees. 32 agrees.
+
+Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial; since built on his answer. Task_2 of the raised plan (four more places where the checker fails on prose): agrees. The goal-mode wave's finding (a Decision clause left to the plugin's text and held by no record): agrees. BUNDLE-W1-F1 (two decisions joined in one record): agrees. The census's counts not surviving his test: agrees. No finding is recorded for these two small changes; the changes file logs two that reviews found and the run fixed (ADR-D-0120's left-out case, ADR-D-0142's dropped clause). Departures from a means: none; the brief marks no statement as a means.
+
+### ADR-D-0134's clause on an irreversible or outward-facing action stands as ADR-D-0143 (small change), closeout
+
+- ADR-D-0143 takes ADR-D-0065's clause on an irreversible or outward-facing action no standing approval covers, its rejected alternative, Validation and Revisit lines, out of ADR-D-0134 | covered | brief: "The clause of ADR-D-0134 that an irreversible or outward-facing action which no standing approval covers waits for whoever holds the authority for it has a record of its own." (told 2026-12-14: "Go with B on the joins.")
+- The other four joins left as they were | covered | brief: "The other four joins stay: in ADR-D-0122, ADR-D-0139, ADR-D-0140 and ADR-I-0009."
+- ADR-D-0134 names ADR-D-0143's condition among its own, so that a changed unit sent back to its conditions still meets it; ADR-D-0143 opens with the ratification | covered | brief: "The decisions themselves do not change."
+- "An item the value audit holds for a decision above the run does not go ahead" kept in ADR-D-0134; "an action so stated does not count as an item held above the run" placed in ADR-D-0143 | extends | the same statements; the placement is the Orchestrator's reading of which decision each clause serves
+- ADR-D-0143's More Information says he chose it on 2026-12-14 and gives no reason of its own; pointers in ADR-D-0129 and ADR-D-0135 moved | covered | brief: "a sentence that a change the decision does not decide would make false is restated as its criterion or left out"
+
+#### Comparison lines of that closing verdict, 2026-12-14
+
+Reading compared:
+- Reading 1 (ADR-D-0143 takes the clause out of ADR-D-0134): agrees (covered / cited), my items 1 and 2.
+- Reading 2 (the other four joins left): agrees (covered / cited), item 7.
+- Reading 3 (ADR-D-0134 names ADR-D-0143's condition; ADR-D-0143 opens with the ratification): agrees (covered / cited), items 4 and 5.
+- Reading 4 (which record keeps "does not go ahead" and which keeps "does not count as an item held above the run"): diverges. Orchestrator: extends, as its own reading of which decision each clause serves. Auditor: cited under items 2 and 3, since both clauses are ADR-D-0065's own, the first is still in both records and the second sits inside the action's clause in ADR-D-0065.
+- Reading 5, first half (More Information says he chose it and gives no reason): diverges. Orchestrator: covered, on "a sentence that a change the decision does not decide would make false is restated as its criterion or left out". Auditor: inferred, item 8; that statement covers leaving a sentence out and does not cover adding the dated one.
+- Reading 5, second half (pointers moved): agrees (covered / cited), item 6.
+- Items 9, 10, 11, 12 and 13: unread.
+
+Findings compared: none found for this small change; the readings file records no finding for it, and no departure from a means is noted on an item line (the brief marks no statement as a means).
+
+### ADR-D-0134's clause stands as a record of its own; main merged and the set renumbered (small change), closeout, again
+
+The reading above stands for the split, now under the new numbers (ADR-D-0136 the authorization record, ADR-D-0145 the action's record), with these added:
+
+- main merged into the branch; step 3 of `lifecycle-gates.md` takes both his answer on ADR-D-0057 and main's line that only the act asked about, and what depends on it, waits | covered | brief: "Go with B." (2026-11-25), and pull request 119 as merged on his word ("merge 118, 119 and 120.")
+- the 30 proposed records renumbered ADR-D-0119 to ADR-D-0145, no number skipped | covered | brief: "so that the run's proposed records skip no number"
+- ADR-D-0058's pointers moved to ADR-D-0118, and ADR-D-0144 carries main's check that a dispatched agent's report says what it found and did and refers what reaches beyond when met | covered | brief: "The decisions themselves do not change." (main's ADR-D-0057 is the accepted record ADR-D-0144 replaces)
+- the run record's result table and State line brought to the new numbers and to 30 records; ADR-D-0145 dated 2026-12-14, its `consulted` field and its dated sentence kept | extends | the brief's record of results; the dated sentence left to his reading by name
+
+#### Comparison lines of that closing verdict, 2026-12-14, again
+
+Reading compared:
+- ADR-D-0145 takes the clause out of ADR-D-0136: agrees (covered / cited), items 1 and 2.
+- The other four joins left: agrees (covered / cited), item 7.
+- ADR-D-0136 names ADR-D-0145's condition; ADR-D-0145 opens with the ratification: agrees (covered / cited), items 4 and 5.
+- Which record keeps "does not go ahead" and which "does not count as an item held above the run": diverges. Orchestrator: extends. Auditor: cited under items 2 and 3, since both clauses are ADR-D-0065's own.
+- More Information says he chose it and gives no reason: diverges. Orchestrator: covered. Auditor: inferred, item 8; the statement it names covers leaving a sentence out, not adding the dated one.
+- Pointers in ADR-D-0131 and ADR-D-0137 moved: agrees (covered / cited), item 6.
+- Main merged, step 3 takes both: agrees for the resolution (covered / cited), item 15. Diverges for the merge itself: Orchestrator covered, on "merge 118, 119 and 120."; Auditor inferred against the engineering philosophy, item 14, since those words stand in no value document.
+- The 30 records renumbered: diverges. Orchestrator: covered, on "so that the run's proposed records skip no number". Auditor: inferred, item 16; that statement is about one record on 2026-11-11 and is extended here.
+- ADR-D-0058's pointers moved and ADR-D-0144 carries main's check: agrees (covered / cited), items 17 and 18.
+- Run record brought to the new numbers; ADR-D-0145's date, `consulted` and dated sentence: diverges for the run record (Orchestrator extends; Auditor cited, item 19); agrees for the front matter and the dated sentence (extends / inferred), items 12 and 8.
+- Items 9, 10, 11, 13, 20, 21 and 22: unread.
+
+Findings compared: none found for this small change. The readings file records no finding for it, and no departure from a means is noted on an item line.
+
+### Two pointers left by the renumbering, and Counsel's notes of 2026-11-24 and 2026-11-25 (small change), closeout
+
+- ADR-D-0144's Related pointer moved from ADR-D-0058 to ADR-D-0118 | covered | brief: "The decisions themselves do not change."
+- The run record's ADR-D-0020 row and scenario 4's way to observe brought to the tree | covered | brief: "The check's result for every record is recorded"
+- Counsel's 24 lines appended to the notes file as written | internal mechanics | the notes are Counsel's document; committing them is the Orchestrator's
+
+#### Comparison lines of that closing verdict, 2026-12-14, the follow-up
+
+Reading compared:
+- Item 1: agrees (covered against cited).
+- Items 2 and 3, read as one line: agrees (covered against cited). The reading rests both on the pass condition; my item 3 rests on core scenario 4.
+- Item 4: diverges. The Orchestrator wrote "internal mechanics; the notes are Counsel's document; committing them is the Orchestrator's", which gives a side and no reading. The Auditor grades it inferred, on engineering philosophy section 5.
+- Items 5, 6 and 7: unread.
+
+Findings compared: no finding is recorded for this small change, and no item line notes a departure from a means. The five recorded findings are of units of 2026-11-11:
+- Task_1 of the raised plan: bears on the design though read as trivial.
+- Task_2 of the raised plan: agrees.
+- The goal-mode wave's finding: agrees.
+- BUNDLE-W1-F1: agrees.
+- The census's counts: agrees.
+
+### Two pointers left by the renumbering, and Counsel's notes (small change), closeout, again
+
+The reading above stands, with these added:
+
+- The working tree of pull request 113 and the branches of 113, 114, 116 and 117 deleted | covered | brief, 2026-12-14: "The branches of the closed pull requests 113, 114, 116 and 117 are deleted, on GitHub and locally, and the working tree of pull request 113 is removed." (told 2026-12-14)
+- The run record's scenario 1 names ADR-D-0123, and its Scenarios preface cites the verdict that restates all four | covered | brief: "The check's result for every record is recorded"
+
+#### Comparison lines of that closing verdict, 2026-12-14, the follow-up, again
+
+Reading compared:
+- Item 1: agrees (covered against cited).
+- Items 2 and 3, read as one line: agrees (covered against cited). The reading rests both on the pass condition; my item 3 rests on core scenario 4.
+- Item 4: agrees (covered against cited). The reading rests on the pass condition, which is about the result table; my grade rests on core scenario 1.
+- Item 5, read on one line with item 4: diverges. Orchestrator: covered, on "The check's result for every record is recorded". Auditor: inferred, on engineering philosophy section 2.
+- Item 6: diverges. Orchestrator: "internal mechanics | the notes are Counsel's document; committing them is the Orchestrator's", a side and no reading. Auditor: inferred, on engineering philosophy section 5.
+- Item 9, read on one line with item 10: agrees (covered against cited). My grade rests on the standing approval for the act on GitHub as well as on the brief.
+- Item 10: diverges. Orchestrator: covered, on the brief's statement of 2026-12-14. Auditor: ask-now, because the item is irreversible, no standing approval covers it, and the brief's words for the folder are the session's own report.
+- Items 7, 8 and 11: unread.
+
+Findings compared: no finding is recorded for this small change, and no item line notes a departure from a means. The five recorded findings are of units of 2026-11-11:
+- Task_1 of the raised plan: bears on the design though read as trivial.
+- Task_2 of the raised plan: agrees.
+- The goal-mode wave's finding: agrees.
+- BUNDLE-W1-F1: agrees.
+- The census's counts: agrees.
+
+### Two pointers left by the renumbering, and Counsel's notes (small change), closeout, third
+
+The readings above stand, with these added:
+
+- The working tree of pull request 113 removed | covered | brief, 2026-12-14, his answer to the audit's question: "I figured there was nothing unsaved left there, so told to delete that as well."
+- The Scenarios preface cites the closing verdicts in the changes file, no particular one | extends | engineering philosophy, section 2: "A fact that may change carries the date it was seen."
+
+#### Comparison lines of that closing verdict, 2026-12-14, the follow-up, third
+
+Reading compared:
+- Item 1: agrees (covered against cited).
+- Items 2 and 3, read as one line: agrees (covered against cited). The reading rests both on the pass condition; my item 3 rests on core scenario 4.
+- Item 4: agrees (covered against cited). The reading rests on the pass condition; my grade rests on core scenario 1.
+- Item 5: agrees (extends against inferred), both on engineering philosophy section 2.
+- Item 6: diverges. Orchestrator: "internal mechanics | the notes are Counsel's document; committing them is the Orchestrator's", a side and no reading. Auditor: inferred, on engineering philosophy sections 5 and 7.
+- Item 9, read on one line with item 10 in the earlier reading: agrees (covered against cited). My grade rests on the standing approval as well as on the brief.
+- Item 10: agrees (covered against cited), both on his answer of 2026-12-14 in the brief. My grade also rests on the standing approval for acts that reach outside the repository.
+- Items 7, 8 and 11: unread.
+
+Findings compared: no finding is recorded for this small change, and no item line notes a departure from a means. The five recorded findings are of units of 2026-11-11, compared from their text in the readings file:
+- Task_1 of the raised plan: bears on the design though read as trivial.
+- Task_2 of the raised plan: agrees.
+- The goal-mode wave's finding: agrees.
+- BUNDLE-W1-F1: agrees.
+- The census's counts: agrees.
+
+### The corrections before acceptance (docs/coding-agent/plans/completed/decision-records-at-intent-altitude-corrections-plan.md), plan draft
+
+Item | reading | statement relied on
+
+- Correcting the proposed records' discrepancies before the owner accepts them, from Counsel's research note and the open review threads | covered | the owner's words relayed by Counsel on 2026-12-15, "Send the discrepancies for correction, then bring back the final set"; the brief's purpose, that each record states its decision at intent altitude and no outcome changes unless he says so
+- The sole-reason discount for a deferred outward act (ADR-D-0145, ADR-D-0136) | extends; a changed outcome in the edge case where the act is also held for another reason, named to Counsel and written as changed in More Information | Counsel's message of 2026-12-15 (its own direction, not his words); the product philosophy's "The line": "What cannot be undone, and what reaches outside the work, waits for the person's yes"; the plugin's audit mandate already has "when that test is the only reason for the grade"
+- An accepted standing approval counts for the act it covers and overrules no separate condition, merge included; ADR-D-0075 and ADR-D-0085 kept (ADR-D-0129, 0131, 0136) | extends; a changed outcome where the old record's wording let it count for nothing or for more, named to Counsel | Counsel's message of 2026-12-15; ADR-D-0131's own title, "never stands in for an act that keeps its own acceptance"
+- The other wording corrections of Tasks 1 to 4 (ADR-D-0119, 0120, 0123, 0124, 0127, 0128, 0132, 0133, 0134, 0138, 0140, 0144, ADR-I-0008) | covered | the brief: each record states what it decides and why, and no outcome changes; a correction that would change one is reported and not made
+- Split tests for ADR-D-0128 and ADR-D-0138, a split only where every weighed alternative agrees, mixed results raised | covered | the brief, his answers of 2026-11-25 ("Plain, with the fold.") and 2026-12-14 (the general reading left open)
+- Aligning the plugin's sidecar occasions with ADR-D-0143, and this repository's index.md | covered | the brief, his answer of 2026-11-25 on ADR-D-0024: "B with the added line of clarification seems good", with the criterion "never as a step of a task that is not about the rules"
+- The replan text's special case asks only where step 3 pauses | covered | his answer of 2026-11-25 on ADR-D-0057: "Go with B."
+- Rule dates set to the date of their edit | covered | the rulebook's rule that every rules-file edit updates `last_updated`
+- Whether an unbriefed goal envelope starts on a waiver or a relay: raised, unchanged | needs the owner | no statement settles it; the note says so
+- Building with parallel Writing Workers, an Astra Reviewer through Orca, the Fable Auditor | covered | `docs/coding-agent/rules/common.md` as of 32dad2f8, and his words of 2026-12-15 on dispatch through Orca
+
+#### Comparison lines of the corrections plan's draft verdict, 2026-12-15
+
+- Reading compared:
+  - Correcting discrepancies before acceptance (covered): agrees with `cited`. The Orchestrator rests it on the relayed words of 2026-12-15, which the brief does not carry; the audit rests it on the brief's constraint and pass condition.
+  - Sole-reason discount: diverges. The Orchestrator read `extends`; the audit graded `ask-now`. The Orchestrator's own reading says "a changed outcome" and "Counsel's message ... (its own direction, not his words)".
+  - Standing approval counts for its act and overrules no separate condition: diverges, `extends` against `ask-now`, on the same ground.
+  - Other wording corrections of Tasks 1 to 4 (covered): agrees.
+  - Split tests (covered): agrees.
+  - Sidecar occasions and `index.md` (covered): agrees.
+  - Replan special case (covered): agrees.
+  - Rule dates: diverges, `covered` on a rulebook rule against `inferred` from the engineering philosophy; a rule is not a value document.
+  - Unbriefed goal envelope raised: diverges in label only. The Orchestrator read `needs the owner` on the question itself; the audit graded the plan's decision to raise and not change as `cited`.
+  - Parallel Workers, Astra Reviewer, Fable Auditor: diverges, `covered` on `common.md` against `inferred`.
+  - Posting replies on the review threads: unread.
+  - Pull request description update, the push, DoD 4, the three planner-added requirements, the non-goals on outside records, acceptance and the seven records, the assumption, Task_5 and the two Decision Log entries: unread.
+- Findings compared: none found. No finding is recorded for this plan and position, and no item line notes a departure from a means.
+
+
+### The corrections before acceptance, plan draft, again
+
+The readings above stand for the items unchanged, with these changed:
+
+- Counsel's two proposed changes (the sole-reason discount; a standing approval as authority for its act only) are taken out of the plan and raised to the owner through Counsel | needs the owner, as raised and not built | the brief's constraint: "where a check finds a decision itself wrong, stale or contradicted, that is a value question for the owner through Counsel, not a rewrite"
+- ADR-D-0129's Decision states that a grade may be supported by an accepted standing approval, as its own Validation and ADR-D-0052 already have; ADR-D-0131 and ADR-D-0145 point to ADR-D-0075 and ADR-D-0085 for limits those records decide | covered | the same constraint; ADR-D-0052: "A verdict supports each grade by quoting a value document or an accepted standing approval"
+- Review threads answered in the run record and the pull request description, no reply posted on GitHub | covered | the standing approval in `common.md` covers publishing the branch and opening pull requests, and names no message on a thread
+
+#### Comparison lines of the corrections plan's draft verdict, 2026-12-15, again
+
+- Reading compared (the readings under "The corrections before acceptance, plan draft, again" with the unchanged ones above it; the plan's Context section does not name the readings file, which was found by the run's name at `<working tree>\docs\coding-agent\plans\active\decision-records-at-intent-altitude-readings.md`):
+  - Correcting the discrepancies before acceptance (covered): agrees with `cited`. The reading rests on the relayed words of 2026-12-15, which the brief does not carry; the grade rests on the brief's constraint and pass condition.
+  - Counsel's two proposed changes taken out and raised (needs the owner, as raised and not built): diverges in label only. Auditor: `cited` for the plan's decision to raise and not build.
+  - ADR-D-0129's Decision on standing approvals, and the pointers from ADR-D-0131 and ADR-D-0145 (covered): agrees. The reading quotes ADR-D-0052, which is not a value document; the grade rests on the brief's constraint.
+  - Review threads answered in the run record and the pull request description, no reply posted (covered): agrees. The auditor grades three parts: the fixing on the brief, the description on the standing approval, not posting on the product philosophy.
+  - Other wording corrections of Tasks 1 to 4 (covered): agrees.
+  - Split tests for ADR-D-0128 and ADR-D-0138 (covered): agrees.
+  - Sidecar occasions and `index.md` (covered): agrees.
+  - Replan special case (covered): agrees.
+  - Rule dates: diverges. Orchestrator: covered, on a rulebook rule. Auditor: `inferred`, from the engineering philosophy; a rule is not a value document.
+  - Unbriefed goal envelope raised and unchanged: diverges in label only. Orchestrator: needs the owner, on the question. Auditor: `cited`, for the decision to raise and not change.
+  - Parallel Workers, Astra Reviewer, Fable Auditor: diverges for the parallel design. Orchestrator: covered, on `common.md`. Auditor: `inferred`. The model choices are no item of the auditor's.
+  - Unread: DoD 3; DoD 4; the three planner-added requirements; the non-goals on outside records, acceptance and retirement, the plugin version and the seven records; the assumption; Task_1's acceptance on no new split or join; Task_5; the push; the three Decision Log entries.
+- Findings compared: no finding is recorded for this plan and position, and no item line notes a departure from a means (the brief marks no statement as a means). The five findings of earlier units under `Findings`: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial, since built. Task_2 of the raised plan, the goal-mode wave's finding, BUNDLE-W1-F1 and the census's counts: agrees.
+
+### The corrections before acceptance, plan draft, third (Task_6 added)
+
+The readings above stand for the items unchanged, with these changed:
+
+- Task_6: the action stated as waiting for its moment does not count against the unit when that waiting is the only reason it would be held; any other reason holds it; the action always waits | covered | the owner's word of 2026-12-15 as Counsel relays it, "I'd like it checked against the original intent and modified or trimmed accordingly"; the source brief of the record, `value-level-operation-brief.md`: "a brief covers the intent, not the moment"; the brief's constraint that the decision does not change, the plugin's text having carried the qualification since its first implementation
+- The second raised change (a standing approval as authority for its act only) stays out, pending with Counsel | needs the owner | his word of 2026-12-15 as relayed: "Bring me the decisions in experience terms instead."
+
+#### Comparison lines of the corrections plan's draft verdict, 2026-12-15, third
+
+- Reading compared (the readings under "The corrections before acceptance, plan draft, third (Task_6 added)" with the unchanged ones above it; the plan's Context section does not name the readings file, which was found by the run's name at `<working tree>\docs\coding-agent\plans\active\decision-records-at-intent-altitude-readings.md`):
+  - Task_6 (covered): diverges. Orchestrator: covered, on the owner's word of 2026-12-15 as relayed, the source brief of the record and "the brief's constraint that the decision does not change". Auditor: `ask-now`; the relayed word is not in the brief, the completed source brief is not a governing document, and the plan itself names a case the accepted words decide otherwise.
+  - The second raised change stays out (needs the owner): diverges in label only. Auditor: `cited` for the decision to leave it out and raise it.
+  - Correcting the discrepancies before acceptance (covered): agrees with `cited`. The reading rests on relayed words the brief does not carry; the grade rests on the brief's constraint and pass condition.
+  - ADR-D-0129's Decision on standing approvals and the pointers from ADR-D-0131 and ADR-D-0145 (covered): agrees.
+  - Review threads answered in the run record and the pull request description, no reply posted (covered): agrees.
+  - Other wording corrections of Tasks 1 to 4 (covered): agrees.
+  - Split tests for ADR-D-0128 and ADR-D-0138 (covered): agrees.
+  - Sidecar occasions and `index.md` (covered): agrees.
+  - Replan special case (covered): agrees.
+  - Rule dates: diverges. Orchestrator: covered, on a rulebook rule. Auditor: `inferred`, from the engineering philosophy; a rule is not a value document.
+  - Unbriefed goal envelope raised and unchanged: diverges in label only. Orchestrator: needs the owner, on the question. Auditor: `cited`, for the decision to raise and not change.
+  - Parallel Workers, Astra Reviewer, Fable Auditor: diverges for the parallel design. Orchestrator: covered, on `common.md`. Auditor: `inferred`. The model choices are no item of the auditor's.
+  - Unread: DoD 3; DoD 4; the three planner-added requirements; the non-goals on outside records, acceptance and retirement, the plugin version and the seven records; the assumption; Task_1's acceptance on no new split or join; Task_5; the push; the five Decision Log entries.
+- Findings compared: no finding is recorded for this plan and position, and no item line notes a departure from a means. The five findings of earlier units under `Findings`: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial. Task_2 of the raised plan, the goal-mode wave's finding, BUNDLE-W1-F1 and the census's counts: agrees.
+
+### The corrections before acceptance, closeout
+
+Item | reading | statement relied on
+
+- Each correction to ADR-D-0119, 0120, 0123, 0124, 0127, 0128, 0129, 0131, 0132, 0134, 0136, 0138, 0140, 0144, 0145 and ADR-I-0008, as reviewed with nothing open | covered | the brief's constraint: "The decisions themselves do not change. The work moves altitude, not outcome"; each Worker and the rigorous review report no case decided differently from the old record
+- ADR-D-0146 split from ADR-D-0128, ADR-D-0147 from ADR-D-0138, each clause binding under every alternative its record weighs | covered | the brief: "A clause that would still bind with the first gone is a decision of its own"; his answer of 2026-11-25, "Plain, with the fold."
+- ADR-D-0128's file renamed to its narrowed title | extends | the brief: a record "can say what it decides from its title"
+- ADR-D-0133 restored, its customer-only case raised to the owner through Counsel | needs the owner, as raised and not changed | the brief's constraint quoted above
+- The plugin's sidecar occasions and `index.md` | covered | his answer of 2026-11-25 on ADR-D-0024: "never as a step of a task that is not about the rules"
+- `lifecycle-gates.md`:75 | covered | his answer of 2026-11-25 on ADR-D-0057: "He is asked only where that cannot be settled."
+- Task_6 held, not built, its question with Counsel | needs the owner | the third plan-draft verdict
+- The standing-approval change and the unbriefed goal envelope, raised and not built | needs the owner | the brief's constraint
+- Review threads answered in the run record, no reply posted on GitHub; the pull request's description brought to 32 records at the push | covered | the standing approval in `common.md`: "A finished, reviewed run may publish its branch and open pull requests in this repository without asking first."
+- The lesson on reading the source brief where old records conflict | extends | engineering philosophy section 2: "A guess is not written as a finding."
+- The set named for acceptance, 32 records, ADR-D-0119 to ADR-D-0147 and ADR-I-0008 to ADR-I-0010 | covered | brief, Limits: "Acceptance is by name"
+
+#### Comparison lines of the corrections' closing verdict, 2026-12-15
+
+- Reading compared: corrections to the sixteen records as one item: agrees for thirteen (covered against cited); diverges for ADR-D-0123, 0132 and 0138 (Orchestrator: covered, on the brief's constraint and the Workers' and review's reports; Auditor: inferred, the last two marked direction; the reports are accounts and no support). The two splits: agrees; marked direction. ADR-D-0128's rename: diverges (extends; cited). ADR-D-0133 restored and raised: diverges in name only (needs the owner, for a matter raised and not built; cited for what the range does). Sidecar text and `index.md`: agrees. `lifecycle-gates.md` line 75: agrees. Task_6 held: diverges in name only, as ADR-D-0133; the reading's support, an earlier verdict, is no support. Standing-approval change and goal envelope, raised and not built: the same. Threads, description, push: agrees. Lesson: agrees (extends; inferred). The set of 32 named for acceptance: agrees. Unread: the rule dates, the merge of main, Decision Log 4, the run record's rows.
+- Findings compared: Task_1 of the raised plan: bears on the design though read as trivial (answered by the owner 2026-11-11, as the readings file records). Task_2 of the raised plan: agrees. The goal-mode wave's finding: agrees. BUNDLE-W1-F1: agrees. The census's counts: agrees. No finding is recorded for this plan. Departures from a means noted on an item line: none.
+
+Outside the record, for the Orchestrator:
+
+- The brief's note of 2026-12-14 still names the set for acceptance as ADR-D-0119 to ADR-D-0145; it is Counsel's to bring to 32.
+- ADR-D-0138's More Information says the decision is the same and does not name the added case between units; ADR-D-0132 likewise does not name the unaudited-run limit. He accepts both by name, so the two `direction` lines are how he learns of them.
+
+### The owner's three answers of 2026-12-15 (docs/coding-agent/plans/completed/decision-records-at-intent-altitude-owner-answers-plan.md), plan draft
+
+Item | reading | statement relied on
+
+- Task_1, planning for an action that needs permission later, in ADR-D-0136 and ADR-D-0145, with the grant interface at ADR-D-0136:26 | covered | brief, "Three questions raised on pull request 122, 2026-12-15": "A run can plan for an action that will need permission later. The action waits for that permission. The work undertaken must still be justified by what was agreed."
+- Task_2, standing approvals in ADR-D-0129 and ADR-D-0131 | covered | the same: "An accepted standing approval is evidence of what its giver has already decided. ... What each approval settles depends on what that particular approval was given for."
+- Task_3, a better design in ADR-D-0132 and ADR-D-0133, and the plugin's delivery of such a finding | covered | the same: "A change to what people experience from the feature reaches the person directing the work, even if that person never uses it."
+- ADR-D-0097:26 flagged for Counsel, not rewritten | covered | the brief's constraint: "Any further change of outcome remains a question for the owner."
+- Task_4, the Neon consultation, its trade-offs to Counsel | covered | the brief: "For this work the owner also asked to try consulting Neon where applicable"
+- Changes named in More Information as changed on his word | covered | the brief, the same section
+- Nothing accepted, retired or merged; the set returns to him by name | covered | brief, Limits: "Acceptance is by name"
+
+#### Comparison lines of the owner-answers plan's draft verdict, 2026-12-15
+
+- `Reading compared: Task_1 agrees. Task_2 agrees. Task_3 diverges: read as covered whole; the records part is cited, the plugin's delivery is inferred and marked direction. ADR-D-0097:26 agrees, though the statement the reading relies on ("Any further change of outcome remains a question for the owner.") is tagged inferred with no ratification record of its own; the grade rests on the ratified constraint under What the work gives. Task_4 diverges in part: the consultation is cited, the trade-offs to Counsel and the `consulted` line are inferred. Changes named in More Information diverges: read as covered, graded inferred. Nothing accepted, retired or merged agrees. Every other item is unread.`
+- `Findings compared: no finding is recorded for this plan and no departure from a means is noted on an item line; nothing to compare`
+
+### The owner's three answers, plan draft, again (Neon dispositions, delivery, ADR-D-0148)
+
+The readings above stand for the items unchanged, with these added:
+
+- Task_4, the Neon consultation held and its dispositions recorded | covered | the brief: "Try out the Neon consultation idea in this work where applicable, so we can also test if that helps."
+- Task_5, the record edits taken from Neon, no case decided differently from the drafts | covered | the brief's three answers; the brief's constraint that a further change of outcome is a question for the owner
+- Task_6, ADR-D-0148 proposed to replace ADR-D-0097, and the plugin's delivery of a design finding through Counsel | covered | the brief, under the third answer: "The same answer covers proposing the corresponding correction where that record would prevent delivery, for the owner to consider by name with the set. The treatment of ordinary task questions and Counsel's authority on other matters stay as they were." (Counsel's inference)
+- Neon's broadening of a standing approval's support, named to Counsel and not made | needs the owner | the brief's constraint
+
+#### Comparison lines of the revised owner-answers plan's draft verdict, 2026-12-15
+
+- `Reading compared: Task_1 agrees. Task_2 agrees. Task_3 diverges: read as covered whole; the records part is cited, the plugin's delivery is inferred and marked direction. ADR-D-0097:26 flagged and not rewritten agrees, on the ratified constraint under What the work gives and not on the inferred sentence the reading quotes. Task_4 diverges in part: the consultation is cited; who decides a trade-off is inferred. Task_5 diverges: read as covered, graded inferred. Task_6 diverges: read as covered on the brief's sentence under the third answer, which the reading itself marks as Counsel's inference; graded ask-now for both the record and the plugin part, because that sentence carries no ratification record and the item changes an accepted record's outcome beyond the three answers. Neon's broadening of a standing approval's support, named to Counsel and not made, diverges: read as needs the owner; the disposition as the plan makes it (kept narrow, the broadening not made and named to Counsel) is graded inferred and marked direction, and the broadening itself is not an item of this plan. Changes named in More Information diverges: read as covered, graded inferred. Nothing accepted, retired or merged agrees. Every other item is unread.`
+- `Findings compared: no finding is recorded for this plan in the part of the Findings section read, and no departure from a means is noted on an item line; nothing to compare`
+
+### The owner's three answers, plan draft, third (the delivery through Counsel and ADR-D-0148 held)
+
+The readings above stand, with these changed:
+
+- The delivery through Counsel and ADR-D-0148, held and not built, the question with the owner through Counsel | needs the owner | the brief: "where a check finds a decision itself wrong, stale or contradicted, that is a value question for the owner through Counsel, not a rewrite"
+- Task_3's plugin part: the owner-experience filter does not reject a design finding, nothing else changed | extends | the brief: "A change to what people experience from the feature reaches the person directing the work, even if that person never uses it."
+- The set at 32 | covered | brief, the note on record numbers
+
+#### Comparison lines of the reduced owner-answers plan's draft verdict, 2026-12-15
+
+- `Reading compared: Task_1 agrees. Task_2 agrees. Task_3, records part, agrees. Task_3's plugin part agrees (extends against inferred); marked direction. ADR-D-0097:26 flagged and not rewritten agrees on the grade; the sentence the reading quotes ("Any further change of outcome remains a question for the owner.") is tagged inferred and no support, and the grade rests on the ratified constraint under What the work gives. Task_4, the consultation, agrees; who decides a Neon trade-off diverges (read covered; graded inferred). Changes named in More Information diverges (read covered; graded inferred). Task_5 diverges (read covered; graded inferred). The delivery through Counsel and ADR-D-0148 held diverges in name only (read needs the owner, for the matter raised and not built; graded cited for what the plan does, which is to hold it). Neon's broadening of a standing approval's support, named to Counsel and not made, diverges (read needs the owner; the disposition as the plan makes it is graded inferred and marked direction, and the broadening itself is not an item of this plan). The set at 32 agrees on the grade; the reading relies on the brief's note on record numbers, which is Counsel's statement of fact and no statement of his, and the grade rests on "bring me back the final set" and the Limits. Nothing accepted, retired or merged agrees. Every other item is unread.`
+- `Findings compared: no finding is recorded for this plan and no departure from a means is noted on an item line. The five findings of earlier units under Findings: Task_1 of the raised plan, bears on the design though read as trivial (as the entry itself records, since answered by the owner); Task_2 of the raised plan, agrees; the goal-mode wave's finding, agrees; BUNDLE-W1-F1, agrees; the census's counts, agrees.`
+
+### The owner's three answers, closeout
+
+Item | reading | statement relied on
+
+- ADR-D-0136 and ADR-D-0145: stating an action as waiting settles only when permission is asked for, the action waits, any other hold counts and dependent work waits; a grant's authority the one exception to support by statement or extension | covered | brief, "Three questions raised on pull request 122, 2026-12-15", Planning and acting; for the grant, Standing approvals
+- ADR-D-0129 and ADR-D-0131: an approval settles only what it was given for, its one home in ADR-D-0131 | covered | the same section, Standing approvals
+- ADR-D-0132 and ADR-D-0133: a departure is read by the finding test, a change only customers experience reaches him, the run settles its own mechanics | covered | the same section, A better design
+- The plugin's owner-experience filter does not reject a design finding; nothing else in the plugin changed | extends | the same section: "A change to what people experience from the feature reaches the person directing the work, even if that person never uses it."
+- Neon's taken proposals, no case decided differently from the drafts | covered | the brief: "Try out the Neon consultation idea in this work where applicable"
+- `consulted` gains Claude Opus 5.5 and Gemini 4 Neon on the six records | extends | the brief: each record names the models talked with and the model that wrote it
+- The delivery through Counsel and ADR-D-0148 held, not built | needs the owner | the brief's constraint: "where a check finds a decision itself wrong, stale or contradicted, that is a value question for the owner through Counsel, not a rewrite"
+- The set at 32, for acceptance by name | covered | brief, Limits: "Acceptance is by name"
+
+#### Comparison lines of the owner-answers closing verdict, 2026-12-15
+
+- `Reading compared: ADR-D-0136 and ADR-D-0145: agrees (covered against cited) for the first answer and for the grant counting as support; diverges for "a grant's authority the one exception" (Orchestrator: covered; Auditor: inferred, marked direction, since the brief does not confine an approval's support to irreversible or outward-facing actions). ADR-D-0129 and ADR-D-0131: agrees. ADR-D-0132 and ADR-D-0133: agrees. The plugin's filter: agrees (extends against inferred); marked direction. Neon's taken proposals: diverges (Orchestrator: covered; Auditor: inferred for dispositions 1 taken, 2, 3 and 5, cited for 4; the means supports holding the consultation, not each edit taken from it). consulted: agrees (extends against inferred). The delivery through Counsel and ADR-D-0148 held, not built: diverges in form (Orchestrator: needs the owner; Auditor: the decision to hold and not build is cited; the matter itself is with the owner and was not graded as work). The set at 32 for acceptance by name: agrees. Unread at this position: the plan's own items (Definition of Done 2 to 4, the planner-added requirements, the non-goals on acceptance and on the unbriefed envelope, Design, the Assumption, Rollback and the push under the standing approval); the Decision Log rulings on the corrections plan's Task_6, on the plugin text reported and not changed, on who decides a Neon proposal, and the kept part of disposition 1; the Progress Log ruling on ADR-D-0145's last Validation case.`
+- `Findings compared: no finding is recorded for this plan (the five under Findings are dated 2026-11-11 and belong to earlier units, compared by their own audits). Departures from a means noted on an item line: none; the Neon means was followed.`
+
 ## Findings
 
 - 2026-11-11, from Task_1 of the raised plan: the owner's answer on ADR-D-0016 has a change inside the repository go ahead and be reported; the plugin's text has the default (migrate or break) and the plan's compatibility stance, and no sentence that the change is reported where there is no plan | trivial: under a plan the stance is the report, and a change small enough to have no plan is reported in the run's closing message as any change is; adding the sentence would change no one's experience. Not escalated; told to Counsel with the unit's report.
@@ -455,3 +1000,54 @@ Item | reading | statement relied on
 - 2026-11-11, from the review of the goal-mode plan's wave: a clause of an old record's Decision that the rewrite did not carry was accounted as left to the plugin's text, where no other record holds it (the journal with checkpoints and rollback, ADR-D-0009) | bears on the design: once the old record retired, the constraint would have been held by no record. Fixed in the unit (carried in ADR-D-0073). Not escalated; the clause account now names, for a Decision clause not carried, the active record that holds it.
 - 2026-11-11, from the review of the bundles' wave (BUNDLE-W1-F1): a ruling of the Orchestrator's joined two decisions in one record on the ground that one rule is empty where the other can be got round | bears on the design: by the owner's test a way round a rule does not make it unable to stand, and the record would have reached him as one decision. Returned to him by the brief's route; he chose two records. Fixed in the unit.
 - 2026-11-11, from the bundles' wave: the census's counts did not survive the owner's test in two of four records | bears on the design: number ranges and the batch's size were planned from them. The remaining areas are counted by the test before their plans assign numbers. Not escalated; he was told both counts.
+
+### decision-records-at-intent-altitude-counsel-area-plan, plan draft
+
+- DoD: each of the eight has a result | covered | brief, Pass conditions: "The check's result for every record is recorded"
+- DoD: present form, one decision, consulted | covered | brief: the owner's test; "its `consulted` field names the models talked with and the model that wrote it"
+- DoD: every clause carried, held by a named record, or for mechanics left to plugin text | covered | brief: "must be held by a named accepted record"
+- DoD: splits by name, rewrites on the audit's confirmation | covered | brief, "Directed before the run was planned"
+- DoD: validator passes | covered | common.md, validation commands
+- Non-goal: no decision changes | covered | brief: "The decisions themselves do not change."
+- Non-goal: plugin text, the standard, the template | covered | brief, Left out on purpose
+- Non-goal: acceptance, retirement, reference repair after acceptance | extends | brief: acceptance is by name; the standard's lifecycle
+- Non-goal: 0047 and 0060 not rewritten for form alone | extends | brief: "Records already accepted stay as they are."
+- Non-goal: the two other areas | covered | brief: batches by area
+- A1 split counts | covered | brief: the test is applied to every record
+- A2 nothing stale or contradicted | extends | brief: a stale decision goes to the owner; none found
+- Task_1 to Task_5 | covered | brief, "What the work gives"
+- Decision: older form alone meets | extends | brief: "Records already accepted stay as they are."
+- Decision: 0044 not raised | extends | brief: raise only where the decision is wrong, stale or contradicted
+- Decision: plan revised on the review (0045 splits in two; 0059 reported beside ADR-D-0097; three fates for a clause) | covered | brief: the owner's test; "a record the run cannot show to keep its decision"
+- Planner-added: consulted carries the old entries | extends | brief: "names the models talked with and the model that wrote it"
+- Planner-added: report lists each clause and where it went | extends | brief: "must be held by a named accepted record"
+- Planner-added: file name at most 109 characters | extends | internal mechanics
+#### Comparison lines of the plan-draft verdict, 2026-11-24
+
+- Reading compared: DoD, result for each of the eight: agrees. DoD, present form, one decision, consulted: agrees for form and one decision; diverges for `consulted` (Orchestrator: covered, on "its `consulted` field names the models talked with and the model that wrote it", which is tagged inferred with no ratification record and is no support; Auditor: inferred, extending the told statement on two records). DoD, clause fates: agrees. DoD, by name and on the audit's confirmation: agrees. DoD, validator: diverges (Orchestrator: covered, on `common.md`'s validation commands, a rule file; Auditor: inferred, against the engineering philosophy). Non-goals, no decision changes; plugin text, standard, template; the two other areas: agree. Non-goal, acceptance and retirement after acceptance: diverges (Orchestrator: extends; Auditor: cited). Non-goal, ADR-D-0047 and 0060: diverges (Orchestrator: extends; Auditor: cited). A1: agrees. A2: diverges (Orchestrator: extends; Auditor: cited). Task_1 to Task_5: agree; the Auditor grades Task_5's `consulted` for ADR-D-0059 apart (inferred). Decision, older form alone meets: diverges (Orchestrator: extends; Auditor: cited). Decision, ADR-D-0044 not raised: agrees. Decision, plan revised on the review: agrees; the reading leans on "a record the run cannot show to keep its decision", tagged inferred and no support. Planner-added items: agree. Unread by the Orchestrator: the State line, the one wave, publication, Task_5's `consulted` as its own item, the re-review's Decision Log entry.
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial. Task_2 of the raised plan: agrees. The goal-mode wave's finding: agrees. BUNDLE-W1-F1: agrees. The census's counts not surviving the test: agrees. No finding is recorded for this plan. Departures from a means: none.
+- Orchestrator, on the comparison: two readings leaned on sentences of the brief tagged inferred, which are no support; the `consulted` rule and the validator are read as extending what he told, and no artifact changes for that, since the items are graded inferred and go ahead. The four divergences where the grade is stronger than the reading change nothing. The finding of the raised plan's Task_1 was escalated in its unit and the owner answered it on 2026-11-11 (the brief: a change made with its consumers unverified is reported in every kind of run); the answer stands and nothing is held.
+
+### decision-records-at-intent-altitude-counsel-area-plan, closeout
+
+- ADR-D-0117 and ADR-D-0118, split from ADR-D-0034 | covered | brief: "A record found to be a bundle is split"; the owner's test; reach him by name
+- ADR-D-0119 and ADR-D-0120, split from ADR-D-0036 | covered | the same
+- ADR-D-0121, rewrite of ADR-D-0044 at the same decision | covered | brief: "A rewrite that does not materially change what its decision is about goes in without his reading it"
+- ADR-D-0122, ADR-D-0123 and ADR-D-0126, split from ADR-D-0045 | covered | the owner's test; reach him by name
+- ADR-D-0124, rewrite of ADR-D-0046 at the same decision | covered | as ADR-D-0121
+- ADR-D-0125, rewrite of ADR-D-0059, reaching him by name | covered | brief: "a record the run cannot show to keep its decision, still reach him by name"
+- ADR-D-0047 and ADR-D-0060 meet the standard, nothing written | extends | brief: "Records already accepted stay as they are."
+- Ruling: ADR-D-0060 meets although its Decision reads as the plugin's Counsel text | extends | brief pass condition "no Decision section mirrors a passage of the plugin's procedure", read as procedure and not a constraint the plugin restates
+- Ruling: ADR-D-0125's two readings not carried to him as a question of their own | extends | product philosophy: asks only what only the person can answer; he reads the record by name
+- Ruling: ADR-D-0121 stays one record; ADR-D-0036 stays two | extends | the owner's test; both put to him with the records that reach him by name
+- Ruling: the two withdrawn rulings (ADR-D-0042, ADR-D-0116) | covered | brief: "must be held by a named accepted record"
+- Ruling: the nine, then ten, records numbered ADR-D-0117 to ADR-D-0126 now | extends | internal mechanics; the record standard's lifecycle
+- Judgement calls of the Workers (clause fates, philosophy statements named, wording restored) | extends | brief: the standard as changed; "decisions themselves do not change"
+- Lesson entry in docs/coding-agent/lessons.md | extends | internal mechanics
+- Run record's State line brought up to date | covered | engineering philosophy: a dated record holds what is true today
+
+#### Comparison lines of the closeout verdict, 2026-11-24
+
+- Reading compared: ADR-D-0117 and 0118; ADR-D-0119 and 0120; ADR-D-0121; ADR-D-0122, 0123 and 0126; ADR-D-0124: agrees (covered against cited). ADR-D-0125 by name: agrees on the grade; the reading leans on "a record the run cannot show to keep its decision, still reach him by name", tagged inferred with no ratification record and no support; the grade rests on the Limits statement and his told words of 2026-11-11. ADR-D-0047 and ADR-D-0060 meet, nothing written: diverges for the older form and for ADR-D-0047 (Orchestrator: extends; Auditor: cited); agrees for ADR-D-0060. Ruling on ADR-D-0060: agrees (extends against inferred); marked direction. Ruling on ADR-D-0125's two readings: agrees; marked direction. Ruling that ADR-D-0121 stays one and ADR-D-0036 two: agrees; both marked direction. The two withdrawn rulings: agrees. Numbering: agrees. Workers' judgement calls, read as one item "extends": diverges in part; the Auditor grades them one by one: cited for items 43 to 47, 49, 50, 52 to 57, 67; inferred for items 48, 51, 58, 61, 66, 68. Lesson entry: agrees. State line: agrees. Unread at this position: the plan's own items (1 to 28); ADR-D-0125's `consulted` (39); the rulings at items 59, 60, 63, 64, 65 and 69; the publication under the standing approval (24).
+- Findings compared: Task_1 of the raised plan (no sentence that an internal change is reported where there is no plan): bears on the design though read as trivial. Task_2 of the raised plan: agrees. The goal-mode wave's finding: agrees. BUNDLE-W1-F1: agrees. The census's counts: agrees. No finding is recorded for this plan. Departures from a means noted on an item line: none.
+- Orchestrator, on the comparison: the divergences are of a reading weaker than the grade, or of the Workers' calls read as one item where the audit grades each; no artifact changes for them. One reading again leaned on a sentence of the brief tagged inferred; the audit's support for it is his told words and the Limits. The raised plan's finding was answered by the owner on 2026-11-11 and built; the answer stands.
