@@ -39,6 +39,7 @@ Track enough state to avoid losing, duplicating, or misrouting background work:
 
 ## Report Integration
 
+- For an open choice, keep the author and independent reader available through their respective checkpoints in `orchestration-harness/references/design-cycle.md`, First reading. If the runtime ends a session at a checkpoint, use the hand-off there.
 - A final report means the assigned work is complete.
 - Validate the report against the expected output contract.
 - Integrate findings, changed-file summaries, validation evidence, blockers, and candidates into the plan or wave state.

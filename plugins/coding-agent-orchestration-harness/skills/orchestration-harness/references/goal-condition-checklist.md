@@ -4,6 +4,7 @@ Complete this checklist before starting a goal loop. A Reviewer must record a pa
 
 ## Required Pre-Loop Review
 
+- [ ] For an open choice, the independent design reading supports this approach or the next bounded test. Check the actual response and any unresolved warnings before assessing the envelope.
 - [ ] The target states an objectively checkable end state.
 - [ ] The condition defines a countable gap reading where possible: the numeric distance from the current state to the target. If no countable reading is workable, it is explicitly marked `epistemic-only` and flagged as weaker because progress depends entirely on judged learning.
 - [ ] Every untouchable invariant — a protected part of the condition that may not be weakened to reach the target — is enumerated, including:

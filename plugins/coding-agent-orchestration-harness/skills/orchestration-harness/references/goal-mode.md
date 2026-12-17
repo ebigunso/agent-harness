@@ -51,6 +51,8 @@ Under a governing brief (`references/value-level-operation.md` Goal-Mode Runs), 
 
 ## Iteration Lifecycle
 
+Keep the original need and any required first design reading in the goal file. Record raw observations and the reason to continue or pivot in the journal so the independent assessor can check the route to that need. Apply `design-cycle.md` Decide from results within the envelope. A change to the envelope follows its authorization route.
+
 With no per-decision human gate, the evidence trail is the oversight surface. Each iteration:
 
 1. Attempt: act on the current hypothesis within the envelope.
@@ -86,6 +88,7 @@ A goal condition is never just "the target is met": it is "the target is met, OR
 An independent assessor (a fresh-context Auditor dispatch; mandate and fixed dispatch template: `references/goal-assessor-mandate.md`) judges the trajectory — the optimizer never judges its own stall. Cadence is uncertainty-adaptive, driven by the journal's own events, not a fixed interval:
 
 - early iterations of a fresh goal;
+- a failed premise, broken constraint or inconclusive comparison, before dependent work proceeds.
 - the iterations immediately after a major pivot (approach change, goal re-scoping, surprising evidence);
 - a suspected stall;
 - a slow heartbeat as the maximum gap, so assessment never stops entirely.

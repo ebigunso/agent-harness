@@ -11,6 +11,8 @@ Logical roles are stable. Physical agent names may vary by runtime.
 | Auditor | Auditor | harness-auditor | harness_auditor |
 | Counsel | Counsel | harness-counsel | main Codex thread following `$counsel` |
 
+Use the Researcher for investigation and design. A separate Researcher can supply independent evidence or critique. Keep the Reviewer independent of the proposal. See `design-cycle.md`.
+
 ## How A Session Gets Its Role
 
 A session's role is set when it is opened, by the opener's choice or by default, and does not change while the session lives: another role is another session.

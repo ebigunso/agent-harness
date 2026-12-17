@@ -231,6 +231,25 @@ def run_clean_split_prose_smoke() -> bool:
     return ok
 
 
+def run_design_routing_smoke() -> bool:
+    with tempfile.TemporaryDirectory() as tmp:
+        plugin = Path(tmp) / "repo" / "plugins" / ROOT.name
+        shutil.copytree(ROOT, plugin)
+        cmd = [PY, str(plugin / "scripts" / "validate_harness_package.py")]
+        ok = run(cmd, 0)
+        for adapter in (
+            plugin / "agents" / "Researcher.md",
+            plugin / "claude" / "agents" / "harness-reviewer.md",
+            plugin / "codex" / "agent-templates" / "harness_researcher.toml",
+        ):
+            original = adapter.read_text(encoding="utf-8")
+            adapter.write_text(original.replace("references/design-cycle.md", "wrong/design-cycle.md"), encoding="utf-8")
+            ok &= run(cmd, 3)
+            adapter.write_text(original, encoding="utf-8")
+        (plugin / "skills" / "orchestration-harness" / "references" / "design-cycle.md").unlink()
+        return run(cmd, 3) and ok
+
+
 def run_claude_default_agent_smoke() -> bool:
     cases = [
         ("missing settings", None),
@@ -294,6 +313,7 @@ def main() -> int:
     ok &= run_adr_supersession_smoke()
     ok &= run_latent_risk_snippet_smoke()
     ok &= run_clean_split_prose_smoke()
+    ok &= run_design_routing_smoke()
     ok &= run_claude_default_agent_smoke()
     return 0 if ok else 3
 

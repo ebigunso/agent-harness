@@ -73,8 +73,8 @@ Design assumptions:
 12) Planner-added requirements: a `planner-added requirement` is a Definition of Done item, acceptance bullet, or constraint that entered the plan during drafting rather than from the request, a document the request names, or the repository's rule suite and lessons. Every planner-added requirement is listed in the plan's `Planner-added requirements` section with the reason the request cannot be met without it under the chosen design; the section is present on every plan drafted under this rule and reads `- None` when nothing was added. An addition found anywhere else in the plan but not in that section is a plan defect.
 
 13) Design comparison:
-- The plan's `Design` section, present on every plan drafted under this rule, states the design chosen and at least one alternative that differs from it on a lens, with what each changes on every lens group (consumers stay in the Compatibility stance, rule 8), and, outside the proportional form below, why the chosen one wins.
-- Lens groups and their members (each lens is its name with at most one short clause):
+- In `Design` record the choice, evidence and any required reading with the disposition of objections or applicable waiver. For open work compare the simplest viable alternative, including leaving things as they are, and say why the choice wins. For an experiment give the comparison, the observation that would change direction and the limits of the test.
+- Consider the following costs. Write only differences that matter to the decision.
   - `structure`: dependencies; duplicated state; conversions; one owner per piece of state; coupling direction (volatile depends on stable); boundary crossings (representation, process, trust level).
   - `evolution`: technical debt; blast radius of the next change; fit with the project's stated direction; concept count (abstractions, knobs, vocabulary); deletion path.
   - `verification`: test seam (clear of network, clock, filesystem, UI); cost to run the tests; cost to change the tests when the design changes; tests pin the contract, not the implementation; determinism (randomness, time, ordering, concurrency injectable); failure observability.
@@ -82,7 +82,7 @@ Design assumptions:
   - `human`: cognitive load (names predict behavior); debuggability (reproducible locally).
   - `safety`: trust boundary handling; least privilege (permissions, secrets, reach); data exposure (logs, caches, errors).
 - A fit claim (a statement that a design fits or conflicts with the project's stated direction) names the document where the repository states that direction: a decision record, roadmap, README or contributing guide, rule file, or a reference document the rule suite lists.
-- Proportional form: when the change touches no responsibility, contract, persisted state, new component, trust boundary, or hot path, the section may be the one-line form the template shows, and no alternative is required.
+- For a clear change one line can capture the premise check, choice and evidence. Keep consequences for consumers in the Compatibility stance (rule 8).
 
 ---
 

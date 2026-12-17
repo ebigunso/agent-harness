@@ -18,6 +18,7 @@ This skill standardizes how the Orchestrator uses subagents to:
 1) Delegate to preserve Orchestrator context
 - Use Workers for implementation tasks.
 - Use Researcher for read-only exploration and plan-fill inputs; which option a Researcher runs on (by which relay, on which model, at which setting) is chosen as references/model-routing.md "Choosing where research goes" states.
+- For open work continue with the same Researcher through design where possible. Obtain independent evidence or critique as needed per `orchestration-harness/references/design-cycle.md`. The dispatcher relays follow-ups. Keep the Reviewer independent.
 - Use Reviewer for read-only review + E2E/visual evidence when required.
 - Use Auditor for the value audit and the in-loop goal assessment, dispatched with its fixed template only.
 
@@ -26,8 +27,8 @@ This skill standardizes how the Orchestrator uses subagents to:
 - If a call would require multiple independent objectives, split into multiple invocations.
 
 3) Parallelize analysis for complex problems
-- For complex or high-ambiguity work, run multiple Researcher calls in parallel.
-- Each Researcher call must have a narrow focus (e.g., validation/CI mapping only).
+- Parallelize independent questions. Send dependent questions after the evidence they need arrives.
+- Scope each inquiry to one decision. Let the Researcher redirect the investigation as evidence changes.
 
 4) Keep prompts bounded AND properly framed (short rationale is allowed; an Auditor dispatch is the exception: its fixed template is the whole prompt)
 
@@ -42,7 +43,7 @@ This skill standardizes how the Orchestrator uses subagents to:
 - Context / Rationale: what the dispatcher knows and the subagent could not find, with sources pointed at and not restated, as `references/dispatch-checklists.md` (Every dispatch) states.
 
 5) Consolidate results deterministically
-- The Orchestrator must reconcile parallel Researcher outputs into one coherent plan.
+- Pass findings and warnings through intact. The Orchestrator reconciles execution inputs and returns design conflicts to the Researcher who proposed the choice.
 
 6) Any relay, and the dispatcher looks after what it sent the work to
 - The session that dispatches work is free to send it to a sub-agent by any relay the environment offers. A relay that lets the sub-agent message the dispatcher in the middle of the work is preferred and not required.
