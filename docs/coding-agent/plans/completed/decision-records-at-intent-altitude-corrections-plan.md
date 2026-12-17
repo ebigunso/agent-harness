@@ -199,14 +199,14 @@
 ## Progress Log (append-only)
 - 2026-12-15: Plan drafted; main 32dad2f8 merged in.
 - 2026-12-15: Plan review by a Codex session on GPT-6.3 Astra (high, standard speed) started through Orca: six open, then two, then one, each taken in; closed with nothing open at 66ddd505. The Orchestrator's reading written to the readings file before the plan-draft audit.
-- 2026-12-15: Plan-draft audit dispatched to `coding-agent-orchestration-harness:harness-auditor`, Fable 5.2 at high reasoning effort, verbatim: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: plan draft. Plan: <working tree>/docs/coding-agent/plans/completed/decision-records-at-intent-altitude-corrections-plan.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md. Changes since: none.`
+- 2026-12-15: Plan-draft audit dispatched to `coding-agent-orchestration-harness:harness-auditor`, Fable 5.2 at high reasoning effort, verbatim: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: plan draft. Plan: <working tree>/docs/coding-agent/plans/active/decision-records-at-intent-altitude-corrections-plan.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md. Changes since: none.`
 - 2026-12-15: Plan-draft audit returned, two items `ask-now`. The Auditor's account and the verdict record, as returned, without its comparison lines, local absolute paths written as placeholders:
 
   > Verdict: two items are `ask-now`; everything else is `cited` or `inferred`. The dispatch matched the fixed template. No notes file was opened, and the readings file was opened once, after the grades were fixed. The value documents and the Standing Approvals section match HEAD (bc2c4b66) in `<working tree>`.
   >
   > - Position: plan draft
   > - Documents read (all under `<working tree>\`):
-  >   - `docs\coding-agent\plans\completed\decision-records-at-intent-altitude-corrections-plan.md`
+  >   - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-corrections-plan.md`
   >   - `docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md`
   >   - `docs\product-philosophy.md` and `docs\product-philosophy-companion.md`
   >   - `docs\engineering-philosophy.md` and `docs\engineering-philosophy-companion.md`
@@ -259,7 +259,7 @@
   >
   > - Position: plan draft
   > - Documents read (all under `<working tree>\`):
-  >   - `docs\coding-agent\plans\completed\decision-records-at-intent-altitude-corrections-plan.md`
+  >   - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-corrections-plan.md`
   >   - `docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md`
   >   - `docs\product-philosophy.md` and `docs\product-philosophy-companion.md`
   >   - `docs\engineering-philosophy.md` and `docs\engineering-philosophy-companion.md`
@@ -320,7 +320,7 @@
   >
   > - Position: plan draft
   > - Documents read (all under `<working tree>\`):
-  >   - `docs\coding-agent\plans\completed\decision-records-at-intent-altitude-corrections-plan.md`
+  >   - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-corrections-plan.md`
   >   - `docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md`
   >   - `docs\product-philosophy.md` and `docs\product-philosophy-companion.md`
   >   - `docs\engineering-philosophy.md` and `docs\engineering-philosophy-companion.md`
@@ -371,14 +371,14 @@
   > - Human-only conditions pending: none marked. The brief's two pass conditions carry neither an agent-checkable nor a human-only mark. Acceptance of the set by name stays the owner's (brief, Limits), and the plan lets no proxy stand in for it.
   > - Scenarios: none
 
-- 2026-12-15: Re-review of the seven fixes closed with nothing open at c405feca. Closeout reading written. Closing audit dispatched, verbatim: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: closeout. Plan: <working tree>/docs/coding-agent/plans/completed/decision-records-at-intent-altitude-corrections-plan.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md. Changes since: e33d5c0f.`
+- 2026-12-15: Re-review of the seven fixes closed with nothing open at c405feca. Closeout reading written. Closing audit dispatched, verbatim: `You are the value auditor. Read references/value-audit-mandate.md of the orchestration-harness skill and follow it exactly. Position: closeout. Plan: <working tree>/docs/coding-agent/plans/active/decision-records-at-intent-altitude-corrections-plan.md. Governing brief: <working tree>/docs/coding-agent/briefs/active/decision-records-at-intent-altitude-brief.md. Changes since: e33d5c0f.`
 - 2026-12-15: Closing value audit returned, nothing held: no item `ask-now`; four judgement calls marked `direction` (the two splits, ADR-D-0132 scoped to runs an audit judges, ADR-D-0138 limited to a report or notice due at that time). The Auditor's account and the verdict record, as returned, without its comparison lines, local absolute paths written as placeholders:
 
   > Verdict: no item is `ask-now`. Every item is `cited` or `inferred`; four judgement calls are marked `direction`. The dispatch matched the fixed template. No notes file was opened. The readings file was opened once, after the grades were fixed. The machine's record of obstacles was read. Working tree `<working tree>` is clean at HEAD 157527df, 18 commits ahead of its remote, nothing pushed; e33d5c0f resolves.
   >
   > - Position: closeout
   > - Documents read (all under `<working tree>\`):
-  >   - `docs\coding-agent\plans\completed\decision-records-at-intent-altitude-corrections-plan.md` (whole)
+  >   - `docs\coding-agent\plans\active\decision-records-at-intent-altitude-corrections-plan.md` (whole)
   >   - `docs\coding-agent\briefs\active\decision-records-at-intent-altitude-brief.md`
   >   - `docs\product-philosophy.md`, `docs\engineering-philosophy.md`, and the Ratification lines of both companions
   >   - `docs\coding-agent\rules\common.md` (pointer lines and Standing Approvals)
