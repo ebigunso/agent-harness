@@ -1865,7 +1865,7 @@ Prevention:
 - Where old records disagree on a point a correction touches, the source brief the record names is read before either reading is taken; if they still disagree, the case is reported and the record is not edited.
 
 Evidence:
-- `docs/coding-agent/plans/active/decision-records-at-intent-altitude-corrections-plan.md`, Progress Log of 2026-12-15; commit c405feca.
+- `docs/coding-agent/plans/completed/decision-records-at-intent-altitude-corrections-plan.md`, Progress Log of 2026-12-15; commit c405feca.
 
 ## Promotion drain note (2026-10-16)
 

@@ -821,7 +821,7 @@ Findings compared: no finding is recorded for this small change, and no item lin
 - BUNDLE-W1-F1: agrees.
 - The census's counts: agrees.
 
-### The corrections before acceptance (decision-records-at-intent-altitude-corrections-plan.md), plan draft
+### The corrections before acceptance (docs/coding-agent/plans/completed/decision-records-at-intent-altitude-corrections-plan.md), plan draft
 
 Item | reading | statement relied on
 
@@ -930,7 +930,7 @@ Outside the record, for the Orchestrator:
 - The brief's note of 2026-12-14 still names the set for acceptance as ADR-D-0119 to ADR-D-0145; it is Counsel's to bring to 32.
 - ADR-D-0138's More Information says the decision is the same and does not name the added case between units; ADR-D-0132 likewise does not name the unaudited-run limit. He accepts both by name, so the two `direction` lines are how he learns of them.
 
-### The owner's three answers of 2026-12-15 (decision-records-at-intent-altitude-owner-answers-plan.md), plan draft
+### The owner's three answers of 2026-12-15 (docs/coding-agent/plans/completed/decision-records-at-intent-altitude-owner-answers-plan.md), plan draft
 
 Item | reading | statement relied on
 
